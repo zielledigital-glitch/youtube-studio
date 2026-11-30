@@ -1,0 +1,369 @@
+[
+ {
+  "niche": "FORK [long]",
+  "format": "FORK",
+  "language": "mixed (mostly en)",
+  "verdict": "VALIDATED",
+  "why": "16 distinct channels with 3x outliers, 5 small channels growing",
+  "opportunity": 79,
+  "scores": {
+   "demand": 62,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 64,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 17,
+   "median_of_channel_medians": 74000,
+   "channels_with_3x_outlier": [
+    "Survive History",
+    "Paint Professor",
+    "POVThruTime",
+    "Kit vs The End",
+    "K12",
+    "Wild Instinct",
+    "Species | Documenting AGI",
+    "Galactic Highway",
+    " Jeremy Bearimy",
+    "IFNation",
+    "Your Other Life",
+    "Nobody Gets In",
+    "IfYou Films",
+    "What If Effect",
+    "Beanie Survives",
+    "Zack Mils"
+   ],
+   "channels_with_2x_outlier": 16,
+   "small_growing": [
+    "POVThruTime",
+    "Kit vs The End",
+    "Galactic Highway",
+    "Your Other Life",
+    "Zack Mils"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    " Jeremy Bearimy",
+    "IFNation",
+    "Nobody Gets In",
+    "IfYou Films",
+    "What If Effect",
+    "Beanie Survives"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 12,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "3/17",
+   "median_share_videos_8min_plus": 0.95,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: adult history/survival. difficulty 3. risk medium: deaths and disasters must stay non-graphic (advertiser violence rules)."
+  },
+  "excluded": [
+   "Your Other Life: reach 28.14 > 3x sample median, left out of Openness",
+   "DoodleSurvivals: reach 23.01 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "HORROR [long]",
+  "format": "HORROR",
+  "language": "mixed (mostly en)",
+  "verdict": "VALIDATED",
+  "why": "20 distinct channels with 3x outliers, 8 small channels growing",
+  "opportunity": 76,
+  "scores": {
+   "demand": 67,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 42,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 24,
+   "median_of_channel_medians": 102750,
+   "channels_with_3x_outlier": [
+    "The Noctuary",
+    "Thriller Teller",
+    "Horror Homies",
+    "Mik",
+    "Noite Animada ",
+    "Kris Archives",
+    "Wansee Entertainment",
+    "Mort",
+    "Martin Animations",
+    "Broccoli Animations",
+    "SSG Animations",
+    "MJV Animations",
+    "Horror Shorts Party",
+    "Foxymations",
+    "StickBait",
+    "Arandano 13 (Animado)",
+    "MomentoCreepy",
+    "Kairox",
+    "Lunita Storytime",
+    "Lullorin"
+   ],
+   "channels_with_2x_outlier": 23,
+   "small_growing": [
+    "The Noctuary",
+    "Mik",
+    "Noite Animada ",
+    "Kris Archives",
+    "Father Time",
+    "StickBait",
+    "Lunita Storytime",
+    "Lullorin"
+   ],
+   "channels_over_1M_subs": 4,
+   "fading": [
+    "Foxymations"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 16,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "8/24",
+   "median_share_videos_8min_plus": 0.98,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: teen-skewing horror that some advertisers avoid (same call as the first run). difficulty 3: 2D character animation. risk medium: violence/shock rules, kid-appeal risk if the art looks childish."
+  },
+  "excluded": [
+   "The Noctuary: reach 16.52 > 3x sample median, left out of Openness",
+   "Father Time: reach 235.6 > 3x sample median, left out of Openness",
+   "StickBait: reach 24.34 > 3x sample median, left out of Openness",
+   "Kairox: reach 6.75 > 3x sample median, left out of Openness",
+   "Lullorin: reach 9.19 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "MYST [long]",
+  "format": "MYST",
+  "language": "mixed (mostly en)",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 7<8",
+  "opportunity": 76,
+  "scores": {
+   "demand": 67,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 42,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 7,
+   "median_of_channel_medians": 99000,
+   "channels_with_3x_outlier": [
+    "Blue Ryai",
+    "Dr Bob",
+    "Chase Liminal",
+    "Horrified",
+    "Jade Cris Beltrán"
+   ],
+   "channels_with_2x_outlier": 6,
+   "small_growing": [
+    "Chase Liminal",
+    "Horrified",
+    "Serial Clips"
+   ],
+   "channels_over_1M_subs": 2,
+   "fading": [
+    "Jade Cris Beltrán"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "2/6",
+   "median_share_videos_8min_plus": 1.0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: fiction entertainment. difficulty 3: 3D/2D environments (backrooms, liminal). risk medium: horror rules; reused-asset risk in liminal compilations."
+  },
+  "excluded": [
+   "Chase Liminal: reach 45.62 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "SHIFT [long]",
+  "format": "SHIFT",
+  "language": "mixed (mostly en)",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: demand 45<50",
+  "opportunity": 76,
+  "scores": {
+   "demand": 45,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 69,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 14,
+   "median_of_channel_medians": 22250,
+   "channels_with_3x_outlier": [
+    "Ancient Life",
+    "Ink Explainer",
+    "Axen",
+    "quack doc",
+    "Folks of Yore",
+    "MedievalMadness",
+    "Basically Primitive",
+    "Joe Bartolozzi",
+    "Bernard",
+    "Worlds Before Us",
+    "Brass & Blood",
+    "ANIMATED LIFE LINES",
+    "TimeWarp Cities"
+   ],
+   "channels_with_2x_outlier": 13,
+   "small_growing": [
+    "Axen",
+    "Folks of Yore",
+    "Worlds Before Us",
+    "Grim Ledger"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Ancient Life",
+    "Ink Explainer",
+    "Basically Primitive",
+    "Bernard"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 14,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "6/14",
+   "median_share_videos_8min_plus": 1.0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult history/general interest. difficulty 3: custom 2D or AI stills with consistent style. risk low: everyday work, educational framing."
+  },
+  "excluded": [
+   "Ancient Life: reach 6.17 > 3x sample median, left out of Openness",
+   "Ink Explainer: reach 7.87 > 3x sample median, left out of Openness",
+   "Grim Ledger: reach 23.01 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "TWIST [long]",
+  "format": "TWIST",
+  "language": "mixed (mostly en)",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 7<8, small growing 1<2, opportunity 51<60, demand 13<50, openness 38<50",
+  "opportunity": 51,
+  "scores": {
+   "demand": 13,
+   "breakout": 95,
+   "openness": 38,
+   "money_signal": 41,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 7,
+   "median_of_channel_medians": 2400,
+   "channels_with_3x_outlier": [
+    "Thousand Tales",
+    "wisdom Tales animated",
+    "Aura tales",
+    "TerraFury Legends",
+    "Cosmic Dreadnoughts"
+   ],
+   "channels_with_2x_outlier": 5,
+   "small_growing": [
+    "wisdom Tales animated"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 38,
+   "openness_median_reach": 69,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 31,
+   "channels_showing_non_ad_income": "2/7",
+   "median_share_videos_8min_plus": 1.0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 2,
+   "policy_risk": "medium",
+   "notes": "tier: fiction entertainment, no buying intent. difficulty 2: narration over stills. risk medium: comments on sampled channels flag AI narration and stories recycled across channels."
+  },
+  "excluded": [
+   "wisdom Tales animated: reach 7.97 > 3x sample median, left out of Openness",
+   "TerraFury Legends: reach 7.49 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "HFY [long]",
+  "format": "HFY",
+  "language": "mixed (mostly en)",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 4 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 63,
+  "scores": {
+   "demand": 31,
+   "breakout": 80,
+   "openness": 100,
+   "money_signal": 35,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 4,
+   "median_of_channel_medians": 8475,
+   "channels_with_3x_outlier": [
+    "Tony Locke HFY Stories",
+    "HFY Zenith",
+    "Starbreakers HFY",
+    "GalacticEcho HFYy"
+   ],
+   "channels_with_2x_outlier": 4,
+   "small_growing": [
+    "Tony Locke HFY Stories"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "GalacticEcho HFYy"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 1,
+   "tubelab_market_size_formula": 16,
+   "channels_showing_non_ad_income": "0/4",
+   "median_share_videos_8min_plus": 1.0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 2,
+   "policy_risk": "high",
+   "notes": "tier: fiction entertainment. difficulty 2: one still + AI voice for 30-90 min. risk high: TubeLab comments on the sampled outlier say the stories are \"copied and recycled on different channels\" and criticise AI narration; this is the mass-produced pattern the inauthentic-content policy names."
+  },
+  "excluded": [],
+  "notes": []
+ }
+]

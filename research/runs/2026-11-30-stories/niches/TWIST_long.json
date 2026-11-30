@@ -1,0 +1,16 @@
+{
+ "niche": "TWIST [long]",
+ "format": "TWIST",
+ "language": "mixed (mostly en)",
+ "profiles": "TWIST_long_profiles.json",
+ "money": "TWIST_long_money.json",
+ "trends": "../../2026-11-30-full/raw/trends_en.json",
+ "trend_term": "no medido",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 2,
+  "policy_risk": "medium",
+  "notes": "tier: fiction entertainment, no buying intent. difficulty 2: narration over stills. risk medium: comments on sampled channels flag AI narration and stories recycled across channels."
+ }
+}

@@ -1,0 +1,882 @@
+[
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Brass & Blood",
+  "channel_id": "UCigQjjnERbK4TAjpfK5-Nzg",
+  "handle": "@BrassBlood",
+  "url": "https://www.youtube.com/channel/UCigQjjnERbK4TAjpfK5-Nzg",
+  "videos_sampled": 60,
+  "median_views": 141,
+  "average_views": 2144,
+  "cv": 1.9,
+  "max_views": 19000,
+  "subscribers": 30900,
+  "reach_avg_views_per_sub": 0.07,
+  "reach_median_views_per_sub": 0.0,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.94,
+  "outliers": [
+   {
+    "id": "OKucs7X2F6U",
+    "title": "Comfort Station: A Name for a Nightmare",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OKucs7X2F6U",
+    "neighbour_ratio": 36.71
+   },
+   {
+    "id": "5j8kOxD5-DU",
+    "title": "Long Walk Home: Broken and Alone After Freedom",
+    "views": 9900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5j8kOxD5-DU",
+    "neighbour_ratio": 10.44
+   },
+   {
+    "id": "m_af-IMVfxc",
+    "title": "Kamikaze Pilot: The Lie in My Last Letter",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=m_af-IMVfxc",
+    "neighbour_ratio": 8.33
+   },
+   {
+    "id": "dd4ezHJQi9I",
+    "title": "13 and Pregnant: The Deadly Price of a Child Bride's Womb",
+    "views": 9400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dd4ezHJQi9I",
+    "neighbour_ratio": 7.23
+   },
+   {
+    "id": "kxiV-01ysBI",
+    "title": "Kamikaze Pilot: The Terrifying Truth I Can't Say",
+    "views": 9700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kxiV-01ysBI",
+    "neighbour_ratio": 6.93
+   },
+   {
+    "id": "qiOsK3pZXL8",
+    "title": "Nightmares and Silence: The Unforgettable Trauma",
+    "views": 8700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qiOsK3pZXL8",
+    "neighbour_ratio": 5.61
+   },
+   {
+    "id": "WiHfvPkn4Ng",
+    "title": "Woman vs 200 Soldiers: The Impossible Battle!",
+    "views": 479,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WiHfvPkn4Ng",
+    "neighbour_ratio": 3.29
+   },
+   {
+    "id": "fqBSAnX2jOA",
+    "title": "What If? The Crushing End of a Stolen Life",
+    "views": 125,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fqBSAnX2jOA",
+    "neighbour_ratio": 2.94
+   },
+   {
+    "id": "ucWuGj6BWIU",
+    "title": "First Kill: Naginata Cuts Like Butter",
+    "views": 157,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ucWuGj6BWIU",
+    "neighbour_ratio": 2.23
+   },
+   {
+    "id": "4n7apb_G5qk",
+    "title": "Endless Hell: No Breaks, No Rest, Just Men",
+    "views": 11000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4n7apb_G5qk",
+    "neighbour_ratio": 2.08
+   },
+   {
+    "id": "Cfu15AeU47E",
+    "title": "Your life is a transaction: The price of child marriage",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Cfu15AeU47E",
+    "neighbour_ratio": 2.0
+   },
+   {
+    "id": "DdW1tQ24o7w",
+    "title": "When Religion Justifies Exploitation",
+    "views": 72,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DdW1tQ24o7w",
+    "neighbour_ratio": 2.0
+   }
+  ],
+  "videos": [
+   {
+    "id": "x95aq2FPUzM",
+    "title": "Kamikaze Pilot: The Commander's Speech",
+    "views": 9200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=x95aq2FPUzM"
+   },
+   {
+    "id": "YvzHTbeFrEs",
+    "title": "Kamikaze Pilot: Training for a One-Way Mission",
+    "views": 8300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YvzHTbeFrEs"
+   },
+   {
+    "id": "hSk-xXCrij4",
+    "title": "Kamikaze Pilot: Writing My Last Letters at 19",
+    "views": 9000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=hSk-xXCrij4"
+   },
+   {
+    "id": "kxiV-01ysBI",
+    "title": "Kamikaze Pilot: The Terrifying Truth I Can't Say",
+    "views": 9700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kxiV-01ysBI"
+   },
+   {
+    "id": "m_af-IMVfxc",
+    "title": "Kamikaze Pilot: The Lie in My Last Letter",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=m_af-IMVfxc"
+   },
+   {
+    "id": "iXbNGbEfejI",
+    "title": "Kamikaze Pilot: Not Landing. Ever Again.",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iXbNGbEfejI"
+   },
+   {
+    "id": "Cfu15AeU47E",
+    "title": "Your life is a transaction: The price of child marriage",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Cfu15AeU47E"
+   },
+   {
+    "id": "qR3wTRnyBco",
+    "title": "A 12-Year-Old Bride's Wedding Day: Terror and Tradition",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qR3wTRnyBco"
+   },
+   {
+    "id": "FC64Ibf4s14",
+    "title": "Childhood Over: The Tragic Cycle of Child Brides",
+    "views": 612,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FC64Ibf4s14"
+   },
+   {
+    "id": "wWfIDMhGzPg",
+    "title": "Widowed at 20: Homeless, Childless, and Cursed",
+    "views": 695,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wWfIDMhGzPg"
+   },
+   {
+    "id": "DyVwDSL6PoA",
+    "title": "Married at 12? A Child Bride's Horrifying Reality",
+    "views": 696,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DyVwDSL6PoA"
+   },
+   {
+    "id": "2JZ6QDJ9U7o",
+    "title": "Torment from In-laws: The Child Bride's Daily Hell",
+    "views": 580,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2JZ6QDJ9U7o"
+   },
+   {
+    "id": "dd4ezHJQi9I",
+    "title": "13 and Pregnant: The Deadly Price of a Child Bride's Womb",
+    "views": 9400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dd4ezHJQi9I"
+   },
+   {
+    "id": "5j8kOxD5-DU",
+    "title": "Long Walk Home: Broken and Alone After Freedom",
+    "views": 9900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5j8kOxD5-DU"
+   },
+   {
+    "id": "tk144wdGxfQ",
+    "title": "Days of Despair: Losing Track on the Road to Hell",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tk144wdGxfQ"
+   },
+   {
+    "id": "qiOsK3pZXL8",
+    "title": "Nightmares and Silence: The Unforgettable Trauma",
+    "views": 8700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qiOsK3pZXL8"
+   },
+   {
+    "id": "e_u6mUIzsxo",
+    "title": "Mother's Scream: Abducted in Broad Daylight",
+    "views": 9300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=e_u6mUIzsxo"
+   },
+   {
+    "id": "4n7apb_G5qk",
+    "title": "Endless Hell: No Breaks, No Rest, Just Men",
+    "views": 11000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4n7apb_G5qk"
+   },
+   {
+    "id": "ZWV5EPLspD8",
+    "title": "Faking Survival: The Art of Disappearing Mentally",
+    "views": 621,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZWV5EPLspD8"
+   },
+   {
+    "id": "9eLQEQT5pwQ",
+    "title": "Unmarked Grave: The Cost of Trying to Escape",
+    "views": 1900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9eLQEQT5pwQ"
+   },
+   {
+    "id": "E8K7ztak_74",
+    "title": "Infection and Abortion: The Hidden Toll of Abuse",
+    "views": 414,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=E8K7ztak_74"
+   },
+   {
+    "id": "OKucs7X2F6U",
+    "title": "Comfort Station: A Name for a Nightmare",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OKucs7X2F6U"
+   },
+   {
+    "id": "nw2CDP8rTNE",
+    "title": "Not Their Fight: A Warrior's Tough Decision",
+    "views": 774,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nw2CDP8rTNE"
+   },
+   {
+    "id": "aHOL7yKlnIY",
+    "title": "Wounded But Unbroken: Fighting Through the Pain",
+    "views": 385,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aHOL7yKlnIY"
+   },
+   {
+    "id": "nTU8OkYJe4Y",
+    "title": "Anabugasia: Generations of Female Samurai",
+    "views": 309,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nTU8OkYJe4Y"
+   },
+   {
+    "id": "jETnqKyU05Y",
+    "title": "Female Samurai: Speed Over Defense, No Mercy",
+    "views": 228,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jETnqKyU05Y"
+   },
+   {
+    "id": "7QO8v2kFKdw",
+    "title": "No Mercy: A Samurai's Brutal Efficiency",
+    "views": 203,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7QO8v2kFKdw"
+   },
+   {
+    "id": "uu73VtIIusE",
+    "title": "Lone Woman Faces 200: Battle Stance Ready!",
+    "views": 168,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uu73VtIIusE"
+   },
+   {
+    "id": "WiHfvPkn4Ng",
+    "title": "Woman vs 200 Soldiers: The Impossible Battle!",
+    "views": 479,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WiHfvPkn4Ng"
+   },
+   {
+    "id": "OeOw5_Nq9uY",
+    "title": "Mother to Daughter: The Warrior Legacy Lives On",
+    "views": 115,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OeOw5_Nq9uY"
+   },
+   {
+    "id": "MkTgmQp2L7s",
+    "title": "Big Mistake: They Underestimated the Woman",
+    "views": 123,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MkTgmQp2L7s"
+   },
+   {
+    "id": "HU_qoaUyXBw",
+    "title": "Samurai Don't Beg: Opening the Gates Alone",
+    "views": 63,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HU_qoaUyXBw"
+   },
+   {
+    "id": "4JQkC22eTWc",
+    "title": "Trained Warrior: Not Just a Terrified Woman",
+    "views": 66,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4JQkC22eTWc"
+   },
+   {
+    "id": "2rahrHe8dsQ",
+    "title": "Know Your Truth: What Are You Capable Of?",
+    "views": 64,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2rahrHe8dsQ"
+   },
+   {
+    "id": "ucWuGj6BWIU",
+    "title": "First Kill: Naginata Cuts Like Butter",
+    "views": 157,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ucWuGj6BWIU"
+   },
+   {
+    "id": "UJXEcFD35iA",
+    "title": "Woman? Samurai! Disrespect an Enemy Leader",
+    "views": 81,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=UJXEcFD35iA"
+   },
+   {
+    "id": "uKfjTrT5pMo",
+    "title": "Before the Storm: Rome's Betrayal of a Peaceful Queen",
+    "views": 112,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uKfjTrT5pMo"
+   },
+   {
+    "id": "ZXtTm62s6_8",
+    "title": "Rome's Shock: A Woman's Army Grows to 100,000",
+    "views": 40,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZXtTm62s6_8"
+   },
+   {
+    "id": "YSHxmjpW6FY",
+    "title": "No Mercy for Rome: Boudicca's Plan to Erase Them",
+    "views": 34,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YSHxmjpW6FY"
+   },
+   {
+    "id": "GeGCQrgR-ek",
+    "title": "Boudicca's Oath: Rome's Worst Nightmare Begins",
+    "views": 75,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GeGCQrgR-ek"
+   },
+   {
+    "id": "fY6g6z_ahRg",
+    "title": "The Fatal Flaw: How Boudicca's Own Wagons Trapped Her",
+    "views": 71,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fY6g6z_ahRg"
+   },
+   {
+    "id": "SXg-YtKqXQs",
+    "title": "Trap or Vengeance? Boudicca Charges Rome's Best Legions",
+    "views": 20,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=SXg-YtKqXQs"
+   },
+   {
+    "id": "Ex3gU5OWf_U",
+    "title": "Rome's Unforgettable Nightmare: Boudicca's Lasting Impact",
+    "views": 22,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ex3gU5OWf_U"
+   },
+   {
+    "id": "tiTnmCcuWhg",
+    "title": "Unstoppable Rome? Boudicca's Defiance Changes Everything",
+    "views": 18,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tiTnmCcuWhg"
+   },
+   {
+    "id": "GCxszIuRH_w",
+    "title": "When Rome Destroyed My Family: A Queen's Revenge",
+    "views": 47,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GCxszIuRH_w"
+   },
+   {
+    "id": "Lxl-M_7k2uk",
+    "title": "Boudicca: The Woman Who Made Rome Bleed Like Never Before",
+    "views": 36,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Lxl-M_7k2uk"
+   },
+   {
+    "id": "cTPcvjYvvXg",
+    "title": "Defiance to the End: Boudicca Chooses Death Over Shame",
+    "views": 21,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=cTPcvjYvvXg"
+   },
+   {
+    "id": "NnGF5rvnCUg",
+    "title": "London Burns: 70,000 Romans Die in Boudicca's Fire",
+    "views": 14,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=NnGF5rvnCUg"
+   },
+   {
+    "id": "vY4_JL9a_q4",
+    "title": "30 Years Old, Feeling 60: The Toll of Abuse",
+    "views": 50,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vY4_JL9a_q4"
+   },
+   {
+    "id": "fqBSAnX2jOA",
+    "title": "What If? The Crushing End of a Stolen Life",
+    "views": 125,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fqBSAnX2jOA"
+   },
+   {
+    "id": "IVYH3VtLC_Q",
+    "title": "From Priestess Dreams to Brutal Reality",
+    "views": 71,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=IVYH3VtLC_Q"
+   },
+   {
+    "id": "8vu9bIgpPPI",
+    "title": "You're 14, Standing in a Temple. This is Your Life Now.",
+    "views": 42,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8vu9bIgpPPI"
+   },
+   {
+    "id": "icwG3gul1ck",
+    "title": "Dissociation: The Mind's Escape From Horror",
+    "views": 43,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=icwG3gul1ck"
+   },
+   {
+    "id": "pu3NudJYLHw",
+    "title": "How Did You End Up as a Temple Prostitute?",
+    "views": 79,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pu3NudJYLHw"
+   },
+   {
+    "id": "lh7HBSRkWMo",
+    "title": "Trauma Bonds: Family in the Face of Despair",
+    "views": 28,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lh7HBSRkWMo"
+   },
+   {
+    "id": "I7dOPnI51eg",
+    "title": "The Harsh Reality of Escaping Temple Life",
+    "views": 36,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=I7dOPnI51eg"
+   },
+   {
+    "id": "C5inzSLYTSc",
+    "title": "Released From the Temple: A Life Without Hope",
+    "views": 31,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=C5inzSLYTSc"
+   },
+   {
+    "id": "DdW1tQ24o7w",
+    "title": "When Religion Justifies Exploitation",
+    "views": 72,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DdW1tQ24o7w"
+   },
+   {
+    "id": "kF5BEXnIGfg",
+    "title": "Agoge Lottery: Drill Sergeants for Second Graders",
+    "views": 50,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kF5BEXnIGfg"
+   },
+   {
+    "id": "h7TQ7zVKdQo",
+    "title": "Spartan Winter: One Cloak, Endless Suffering",
+    "views": 24,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=h7TQ7zVKdQo"
+   }
+  ],
+  "age_months": 18.8,
+  "outliers_2x": 12,
+  "outliers_3x": 7,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": false,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20250508",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Grim Ledger",
+  "channel_id": "UC0n45uOFmFbJyhmOvotyUHg",
+  "handle": "@grimledgerfilms",
+  "url": "https://www.youtube.com/channel/UC0n45uOFmFbJyhmOvotyUHg",
+  "videos_sampled": 41,
+  "median_views": 1200,
+  "average_views": 1067,
+  "cv": 0.28,
+  "max_views": 1500,
+  "subscribers": 2920,
+  "reach_avg_views_per_sub": 0.37,
+  "reach_median_views_per_sub": 0.41,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.95,
+  "outliers": [],
+  "videos": [
+   {
+    "id": "iNy5gEUejdA",
+    "title": "Part 4 · The Bell | Your Life as a Commissar",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iNy5gEUejdA"
+   },
+   {
+    "id": "IIbytRWWKBg",
+    "title": "Part 3 · The Rope | Your Life as a Commissar",
+    "views": 955,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=IIbytRWWKBg"
+   },
+   {
+    "id": "Ss5v-u6XqFw",
+    "title": "Part 2 · The Handkerchief | Your Life as a Commissar",
+    "views": 993,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ss5v-u6XqFw"
+   },
+   {
+    "id": "5CGLBmuMRBA",
+    "title": "Part 32 · Thirty-One Lamps | Your Life as a Commissar",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5CGLBmuMRBA"
+   },
+   {
+    "id": "D4pbDuohXdA",
+    "title": "Part 19 · Four Reloads | Your Life as a Commissar",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=D4pbDuohXdA"
+   },
+   {
+    "id": "c8OjiPdCdqY",
+    "title": "Part 11 · Ten Minutes | Your Life as a Commissar",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=c8OjiPdCdqY"
+   },
+   {
+    "id": "fKAE_fQ7dAg",
+    "title": "Part 10 · Seven Paces | Your Life as a Commissar",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fKAE_fQ7dAg"
+   },
+   {
+    "id": "PMjfwR3S-7o",
+    "title": "Part 1 · 212 Paces | Your Life as a Commissar",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PMjfwR3S-7o"
+   },
+   {
+    "id": "tuidqmtmYnQ",
+    "title": "Part 29 · Through the Wall | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tuidqmtmYnQ"
+   },
+   {
+    "id": "MzCosG84BYY",
+    "title": "Part 28 · The Dead Man's Cap | Your Life as an Imperial Guardsman",
+    "views": 902,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MzCosG84BYY"
+   },
+   {
+    "id": "feONDfZeqHI",
+    "title": "Part 27 · The Gun You Counted | Your Life as an Imperial Guardsman",
+    "views": 1100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=feONDfZeqHI"
+   },
+   {
+    "id": "n_1N8sz4oRg",
+    "title": "Part 26 · Twelve and Eight | Your Life as an Imperial Guardsman",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=n_1N8sz4oRg"
+   },
+   {
+    "id": "4DG5t_GxW1U",
+    "title": "Part 25 · Whose Habit | Your Life as an Imperial Guardsman",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4DG5t_GxW1U"
+   },
+   {
+    "id": "ab0G5qVZ0W8",
+    "title": "Part 24 · Brave, and Quick | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ab0G5qVZ0W8"
+   },
+   {
+    "id": "upzSy_QO-NI",
+    "title": "Part 23 · The First Day | Your Life as an Imperial Guardsman",
+    "views": 971,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=upzSy_QO-NI"
+   },
+   {
+    "id": "xB5MFG1S55k",
+    "title": "Part 22 · Five Come Back | Your Life as an Imperial Guardsman",
+    "views": 950,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xB5MFG1S55k"
+   },
+   {
+    "id": "u0r8vfG_kNY",
+    "title": "Part 21 · A Boy in a Red Scarf | Your Life as an Imperial Guardsman",
+    "views": 979,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=u0r8vfG_kNY"
+   },
+   {
+    "id": "PNYiQQnmNtU",
+    "title": "Part 20 · Hour Fourteen | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PNYiQQnmNtU"
+   },
+   {
+    "id": "_A7OkeUJzYs",
+    "title": "Part 18 · Hour Three | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_A7OkeUJzYs"
+   },
+   {
+    "id": "ExCzC3j7xTQ",
+    "title": "Part 16 · A Room Full of People | Your Life as an Imperial Guardsman",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ExCzC3j7xTQ"
+   },
+   {
+    "id": "ccJaTd76mhY",
+    "title": "Part 19 · Count Them | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ccJaTd76mhY"
+   },
+   {
+    "id": "FD9Xq3SGbzM",
+    "title": "Part 14 · Over the Top | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FD9Xq3SGbzM"
+   },
+   {
+    "id": "45LoBnv-vAw",
+    "title": "Part 13 · The Bigger Half, Tonight | Your Life as an Imperial Guardsman",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=45LoBnv-vAw"
+   },
+   {
+    "id": "kDPbGqB9038",
+    "title": "Part 12 · The Whistle | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kDPbGqB9038"
+   },
+   {
+    "id": "qQgIzTUdQMM",
+    "title": "Part 11 · The Best Number in the Book | Your Life as an Imperial Guardsman",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qQgIzTUdQMM"
+   },
+   {
+    "id": "ny9fkWqMffQ",
+    "title": "Part 10 · The Boy at the Fence | Your Life as an Imperial Guardsman",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ny9fkWqMffQ"
+   },
+   {
+    "id": "XPgWwX80Oeo",
+    "title": "Part 9 · Twelve in the Squad | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XPgWwX80Oeo"
+   },
+   {
+    "id": "BRKXvetBD00",
+    "title": "Part 8 · Fifteen Hours | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BRKXvetBD00"
+   },
+   {
+    "id": "pTML1-DT9Og",
+    "title": "You will be dead by morning.You have one line left to write.Every line in your book is correct.",
+    "views": 278,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pTML1-DT9Og"
+   },
+   {
+    "id": "f-CodWe8K_8",
+    "title": "Part 7 · She Would Have Found You | Your Life as an Imperial Guardsman",
+    "views": 1100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=f-CodWe8K_8"
+   },
+   {
+    "id": "0Ms8OXHObos",
+    "title": "Part 6 · The Sky Comes Down the Shaft | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0Ms8OXHObos"
+   },
+   {
+    "id": "5uT3Geyk9dM",
+    "title": "Part 5 · Count the Lamps | Your Life as an Imperial Guardsman",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5uT3Geyk9dM"
+   },
+   {
+    "id": "M25u3ML6KlY",
+    "title": "Part 4 · Two Hundred and Six Marks | Your Life as an Imperial Guardsman",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=M25u3ML6KlY"
+   },
+   {
+    "id": "1O1lTZLIQ_I",
+    "title": "One piece of bread. Never broken evenly. The bigger half goes to whoever needs it more. Part 3 of 61",
+    "views": 86,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1O1lTZLIQ_I"
+   },
+   {
+    "id": "jTzpF8tKVJ4",
+    "title": "Part 2 · Born Under No Sky | Your Life as an Imperial Guardsman",
+    "views": 1100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jTzpF8tKVJ4"
+   },
+   {
+    "id": "qUVegCOwfTs",
+    "title": "Part 1 · The Sum | Your Life as an Imperial Guardsman",
+    "views": 126,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qUVegCOwfTs"
+   },
+   {
+    "id": "ZuQ_AYTcjNE",
+    "title": "Part 17 · Twenty-Three Years | Your Life as an Imperial Guardsman",
+    "views": 831,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZuQ_AYTcjNE"
+   },
+   {
+    "id": "BxZi25OSnao",
+    "title": "Part 34 · The Notebook | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BxZi25OSnao"
+   },
+   {
+    "id": "lsYLxonFeuM",
+    "title": "Part 3 · Bread and a Scarf | Your Life as an Imperial Guardsman",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lsYLxonFeuM"
+   },
+   {
+    "id": "UgQZoxmGBuQ",
+    "title": "Part 15 · Eighty Paces | Your Life as an Imperial Guardsman",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=UgQZoxmGBuQ"
+   },
+   {
+    "id": "2nnmutoOPSQ",
+    "title": "Part 1 · The Sum | Your Life as an Imperial Guardsman",
+    "views": 1500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2nnmutoOPSQ"
+   }
+  ],
+  "age_months": 0.5,
+  "outliers_2x": 0,
+  "outliers_3x": 0,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20261114",
+  "total_long_videos": null
+ }
+]

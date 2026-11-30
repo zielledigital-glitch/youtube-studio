@@ -1,0 +1,53 @@
+
+  Ancient Life  @ancientlivesHQ  (yt-dlp public channel page (videos tab))
+    subs      16800  median      18000  reach 6.17  cv 2.03  momentum 0.36
+    age 4.0 mo  first 20260730  newest 20261109  long videos 38  >=8min share 1.0
+    outliers 2x: 7  3x: 7  small & growing: False  [FADING]
+      40.57x     426,000  What Did People in Ancient Greece Actually Do All Day?
+      14.82x     452,000  Why Did Ancient Egyptians Have Kids at 12?
+       9.17x     477,000  How Did Ancient Egyptians Kill Boredom?
+
+  Ink Explainer  @Inkexplainer96  (yt-dlp public channel page (videos tab))
+    subs     184000  median     315000  reach 7.87  cv 2.68  momentum 0.23
+    age 7.1 mo  first 20260427  newest 20261118  long videos 22  >=8min share 0.86
+    outliers 2x: 6  3x: 1  small & growing: False  [ONE HIT CARRIES IT]  [FADING]
+      66.55x  19,000,000  What Did Ancient Humans Actually Do All Day?
+       2.58x   1,900,000  Why Are We the Only Human Species Left? What happened to oth
+       2.44x   1,800,000  The Disturbing Ways Ancient Humans Survived Winter
+  yt-dlp failed on https://www.youtube.com/watch?v=4jwNwFsvh1E: ERROR: [youtube] 4jwNwFsvh1E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Axen  @AxenCool  (yt-dlp public channel page (videos tab))
+    subs      66000  median      12500  reach 3.27  cv 3.04  momentum 0.81
+    age 7.1 mo  first 20260428  newest None  long videos 30  >=8min share 0.8
+    outliers 2x: 9  3x: 5  small & growing: True
+      117.24x   3,400,000  What Did Ancient Humans Do all Day Before Jobs Existed?
+      33.55x     973,000  How Did Ancient Humans Survive Deadly Winters?
+       8.47x     161,000  Why Does the OCEAN Get Creepier the Deeper You Go?
+
+  quack doc  @quackdoc  (yt-dlp public channel page (videos tab))
+    subs     193000  median      88500  reach 2.01  cv 2.76  momentum 0.9
+    age 32.8 mo  first 20240309  newest 20261129  long videos 141  >=8min share 1.0
+    outliers 2x: 20  3x: 16  small & growing: False
+      190.36x   7,900,000  What Dying From Every Deadly Disease Feels Like
+      26.76x     883,000  The Worst Serial Killers From Every Country
+      19.77x     682,000  What it Feels Like to Die from Every Cult
+  yt-dlp failed on https://www.youtube.com/watch?v=50ygDhQSOVg: ERROR: [youtube] 50ygDhQSOVg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Folks of Yore  @folksofyore  (yt-dlp public channel page (videos tab))
+    subs      21800  median       7550  reach 2.48  cv 2.68  momentum 1.05
+    age 20.2 mo  first 20250326  newest None  long videos 24  >=8min share 1.0
+    outliers 2x: 5  3x: 4  small & growing: True
+      81.45x     672,000  Your "Busy" Life Would Disgust an Ancient Roman
+      35.56x     320,000  Why Friendship Today Looks Nothing Like It Did for the Ancie
+      12.05x     106,000  Why Ancients Treasured Sadness and Modernity Forbids It
+  yt-dlp failed on https://www.youtube.com/watch?v=gSw6lzyAlF8: ERROR: [youtube] gSw6lzyAlF8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  MedievalMadness  @medievalmadnesss  (yt-dlp public channel page (videos tab))
+    subs     509000  median      43500  reach 0.17  cv 1.63  momentum 1.38
+    age None mo  first None  newest 20261127  long videos 274  >=8min share 1.0
+    outliers 2x: 13  3x: 7  small & growing: False
+      23.52x     941,000  The WORST Medieval Time Period to Be Born Into...
+      14.26x     663,000  Let's Talk About Medieval Hygiene...
+       4.26x     162,000  Let's Talk About Cannibalism In The Middle Ages...
+
+  6 profiles -> prof/long_c_00.json

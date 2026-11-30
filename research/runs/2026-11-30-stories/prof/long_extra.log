@@ -1,0 +1,54 @@
+  yt-dlp failed on https://www.youtube.com/watch?v=OGXhTJyRFkQ: ERROR: [youtube] OGXhTJyRFkQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+  yt-dlp failed on https://www.youtube.com/watch?v=wU_PUYMs5Bo: ERROR: [youtube] wU_PUYMs5Bo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Lullorin  @Lullorin  (yt-dlp public channel page (videos tab))
+    subs      40900  median     218000  reach 9.19  cv 1.82  momentum 0.76
+    age None mo  first None  newest None  long videos 27  >=8min share 0.96
+    outliers 2x: 7  3x: 2  small & growing: True
+      10.91x   3,700,000  If Your Mom Ever Says Goodnight to You Twice... LOCK YOUR DO
+       3.14x     516,000  If Your Dad Ever Takes the Long Way Home... DON'T ASK WHY
+       2.95x   1,000,000  If Your Sibling Ever Asks What Your Name Is... LIE
+
+  Mr. Creeps  @MrCreeps  (yt-dlp public channel page (videos tab))
+    subs    1030000  median      66000  reach 0.07  cv 0.42  momentum 0.66
+    age 118.8 mo  first 20170108  newest 20261129  long videos 2759  >=8min share 1.0
+    outliers 2x: 1  3x: 0  small & growing: False
+       2.89x     176,000  "I’m a Fire Lookout. These Are My Reports From Tower 8." Cre
+  yt-dlp failed on https://www.youtube.com/watch?v=-44tOHnqwi8: ERROR: [youtube] -44tOHnqwi8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Tony Locke HFY Stories  @TonyLockeHFYStories  (yt-dlp public channel page (videos tab))
+    subs      17400  median      32500  reach 4.48  cv 1.33  momentum 7.58
+    age None mo  first None  newest 20260819  long videos 32  >=8min share 0.97
+    outliers 2x: 9  3x: 6  small & growing: True
+      10.81x     146,000  They Threw the Alien Princess Into the Canyon Where NO ONE S
+       9.38x     183,000  "You Removed My Collar, Human—By Our Law, You're My HUSBAND!
+       9.02x     442,000  They Buried the Alien Princess Up to Her NECK—The Human Who 
+  yt-dlp failed on https://www.youtube.com/watch?v=RHLb50S5a8s: ERROR: [youtube] RHLb50S5a8s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+  yt-dlp failed on https://www.youtube.com/watch?v=x0A0QqnIv5M: ERROR: [youtube] x0A0QqnIv5M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  HFY Zenith  @HFYZenith  (yt-dlp public channel page (videos tab))
+    subs      51100  median      11000  reach 0.29  cv 0.89  momentum 1.0
+    age None mo  first None  newest None  long videos 2252  >=8min share 1.0
+    outliers 2x: 7  3x: 3  small & growing: False
+       9.53x      82,000  The Galactic Aliens Thought Earth Was Defenseless—Then The H
+       4.35x      50,000  The Alien Empire Launched Its Biggest Attack—Humanity Answer
+       3.20x      35,000  Humanity Was Losing The Galactic War—Until An Unknown Earth 
+  yt-dlp failed on https://www.youtube.com/watch?v=5vvKnD2G9Kk: ERROR: [youtube] 5vvKnD2G9Kk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Starbreakers HFY  @StarbreakersHFY  (yt-dlp public channel page (videos tab))
+    subs      14300  median        674  reach 0.2  cv 3.79  momentum 1.57
+    age None mo  first None  newest 20260515  long videos 773  >=8min share 1.0
+    outliers 2x: 22  3x: 19  small & growing: False
+      350.52x      85,000  Galactic Soldiers Threw a Human Girl into the Arena | Then F
+      28.57x       2,900  They Fired on a Hospital Ship… So Earth Answered with a Flee
+      26.09x       3,600  The Bar Fight That Made Aliens Rethink Everything About Huma
+
+  GalacticEcho HFYy  @GalacticEchoHFYy  (yt-dlp public channel page (videos tab))
+    subs       1560  median       5950  reach 6.28  cv 1.04  momentum 0.3
+    age 0.4 mo  first 20261117  newest 20261130  long videos 70  >=8min share 1.0
+    outliers 2x: 18  3x: 11  small & growing: False  [FADING]
+      14.62x      19,000  Every Extinct Race Left One Warning: Earth Only Pretends To 
+       7.69x      35,000  They Destroyed a Human Colony. Earth’s Response Erased a Sta
+       6.73x      37,000  When Humans Declared War — The Galactic Realized It Had Gone
+
+  6 profiles -> prof/long_extra.json

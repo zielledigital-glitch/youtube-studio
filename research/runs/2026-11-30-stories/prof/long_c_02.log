@@ -1,0 +1,42 @@
+  yt-dlp failed on https://www.youtube.com/watch?v=-9BJdZTHp4o: ERROR: [youtube] -9BJdZTHp4o: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  K12  @k12  (yt-dlp public channel page (videos tab))
+    subs      23900  median      36000  reach 15.76  cv 1.45  momentum 1.82
+    age None mo  first None  newest 20261119  long videos 109  >=8min share 0.15
+    outliers 2x: 15  3x: 11  small & growing: False
+      28.37x   2,000,000  Even Napoleon Couldn’t Win This Battle
+      10.67x     272,000  Yoda Was Almost a Monkey?! What Star Wars Can Teach Us About
+       7.81x      25,000  Can You Teach Us, Episode 1: Science With Matt | K12
+  yt-dlp failed on https://www.youtube.com/watch?v=lBHoPsY97PQ: ERROR: [youtube] lBHoPsY97PQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  The Noctuary  @thenoctuaryfilms  (yt-dlp public channel page (videos tab))
+    subs      43000  median     407000  reach 16.52  cv 1.35  momentum None
+    age 4.1 mo  first 20260728  newest None  long videos 12  >=8min share 0.42
+    outliers 2x: 2  3x: 1  small & growing: True
+       9.65x   3,700,000  MIMIC | A Short Horror Film
+       2.17x   1,000,000  That's Not Me | Horror Short Film
+
+  Thriller Teller  @thrillerteller  (yt-dlp public channel page (videos tab))
+    subs     408000  median     473000  reach 2.11  cv 1.65  momentum 0.6
+    age 97.5 mo  first 20181019  newest 20260623  long videos 51  >=8min share 0.53
+    outliers 2x: 11  3x: 8  small & growing: False
+      44.15x  10,000,000  WRONG TURN | A Psychological Horror Short Film
+       8.66x   2,000,000  DOPPELGANGER | A Psychological Horror Short Film
+       8.29x   2,300,000  HE'S INSIDE| A Terrifying Psychological Horror Short Film
+
+  Horror Homies  @horrorhomies2609  (yt-dlp public channel page (videos tab))
+    subs     231000  median     728000  reach 4.68  cv 0.78  momentum 0.86
+    age 22.2 mo  first 20250125  newest 20261114  long videos 22  >=8min share 1.0
+    outliers 2x: 6  3x: 1  small & growing: False
+       5.78x   2,700,000  Bride Horror Story | Bride | Horror Homies | Horror Story in
+       2.75x   2,000,000  Masaan Horror Story | Horror Stories in Hindi | Horror Homie
+       2.67x   1,900,000  Jantar Mantar Horror Story | A Dark Secret | Horror Stories 
+
+  Mik  @mik_jsr  (yt-dlp public channel page (videos tab))
+    subs      10000  median      25000  reach 4.43  cv 1.46  momentum None
+    age 0.9 mo  first 20261103  newest 20261129  long videos 13  >=8min share 0.54
+    outliers 2x: 2  3x: 1  small & growing: True
+      10.24x     261,000  LA FLACA · Capítulos 1 al 4 · Película de terror animada: la
+       2.96x      74,000  THE SKINNY ONE · Full movie (chapters 1 to 8) · Animated hor
+
+  5 profiles -> prof/long_c_02.json

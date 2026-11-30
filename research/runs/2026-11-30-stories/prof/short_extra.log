@@ -1,0 +1,21 @@
+  yt-dlp failed on https://www.youtube.com/channel/UCdgIMUacfx6cyAGD8miZesw/shorts: ERROR: [youtube:tab] UCdgIMUacfx6cyAGD8miZesw: This channel does not have a shorts tab
+  could not read UCdgIMUacfx6cyAGD8miZesw
+
+  Mr. Creeps  @MrCreeps  (yt-dlp public channel page (shorts tab))
+    subs    1030000  median      37000  reach 0.04  cv 0.64  momentum None
+    age None mo  first None  newest None  long videos 6  >=8min share None
+    outliers 2x: 1  3x: 1  small & growing: False
+       3.22x      95,000  Don't Go To Walmart At Night... #shorts #horrorstories #cree
+  yt-dlp failed on https://www.youtube.com/channel/UCX5A9ORxsDjjvP3_IuvhwIQ/shorts: ERROR: [youtube:tab] UCX5A9ORxsDjjvP3_IuvhwIQ: This channel does not have a shorts tab
+  could not read UCX5A9ORxsDjjvP3_IuvhwIQ
+  yt-dlp failed on https://www.youtube.com/channel/UCBUbe-L3JI9U2BR-KmmnutA/shorts: ERROR: [youtube:tab] UCBUbe-L3JI9U2BR-KmmnutA: This channel does not have a shorts tab
+  could not read UCBUbe-L3JI9U2BR-KmmnutA
+
+  Starbreakers HFY  @StarbreakersHFY  (yt-dlp public channel page (shorts tab))
+    subs      14300  median       3800  reach 0.27  cv 0.0  momentum None
+    age None mo  first None  newest None  long videos 1  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+  yt-dlp failed on https://www.youtube.com/channel/UCB7GLDrmawLR-4_o6l-jK8Q/shorts: ERROR: [youtube:tab] UCB7GLDrmawLR-4_o6l-jK8Q: This channel does not have a shorts tab
+  could not read UCB7GLDrmawLR-4_o6l-jK8Q
+
+  2 profiles -> prof/short_extra.json

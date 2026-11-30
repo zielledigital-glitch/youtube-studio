@@ -1,0 +1,6 @@
+SHIFT	medium	3	low	medieval	tier: adult history/general interest. difficulty 3: custom 2D or AI stills with consistent style. risk low: everyday work, educational framing.
+FORK	medium	3	medium	survival	tier: adult history/survival. difficulty 3. risk medium: deaths and disasters must stay non-graphic (advertiser violence rules).
+HORROR	low	3	medium	horror story	tier: teen-skewing horror that some advertisers avoid (same call as the first run). difficulty 3: 2D character animation. risk medium: violence/shock rules, kid-appeal risk if the art looks childish.
+TWIST	low	2	medium	no medido	tier: fiction entertainment, no buying intent. difficulty 2: narration over stills. risk medium: comments on sampled channels flag AI narration and stories recycled across channels.
+MYST	low	3	medium	no medido	tier: fiction entertainment. difficulty 3: 3D/2D environments (backrooms, liminal). risk medium: horror rules; reused-asset risk in liminal compilations.
+HFY	low	2	high	no medido	tier: fiction entertainment. difficulty 2: one still + AI voice for 30-90 min. risk high: TubeLab comments on the sampled outlier say the stories are "copied and recycled on different channels" and criticise AI narration; this is the mass-produced pattern the inauthentic-content policy names.

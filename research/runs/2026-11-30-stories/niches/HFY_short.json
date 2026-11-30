@@ -1,0 +1,16 @@
+{
+ "niche": "HFY [short]",
+ "format": "HFY",
+ "language": "mixed (mostly en)",
+ "profiles": "HFY_short_profiles.json",
+ "money": "HFY_short_money.json",
+ "trends": "../../2026-11-30-full/raw/trends_en.json",
+ "trend_term": "no medido",
+ "channels_from_relevance_search": 1,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 2,
+  "policy_risk": "high",
+  "notes": "tier: fiction entertainment. difficulty 2: one still + AI voice for 30-90 min. risk high: TubeLab comments on the sampled outlier say the stories are \"copied and recycled on different channels\" and criticise AI narration; this is the mass-produced pattern the inauthentic-content policy names."
+ }
+}

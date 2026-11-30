@@ -1,0 +1,16 @@
+{
+ "niche": "HORROR [long]",
+ "format": "HORROR",
+ "language": "mixed (mostly en)",
+ "profiles": "HORROR_long_profiles.json",
+ "money": "HORROR_long_money.json",
+ "trends": "../../2026-11-30-full/raw/trends_en.json",
+ "trend_term": "horror story",
+ "channels_from_relevance_search": 16,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: teen-skewing horror that some advertisers avoid (same call as the first run). difficulty 3: 2D character animation. risk medium: violence/shock rules, kid-appeal risk if the art looks childish."
+ }
+}

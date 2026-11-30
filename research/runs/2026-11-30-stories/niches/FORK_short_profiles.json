@@ -1,0 +1,2040 @@
+[
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Survive History",
+  "channel_id": "UC-zlg_p6LoYwVoCtCJt7sZA",
+  "handle": "@survivehistory",
+  "url": "https://www.youtube.com/channel/UC-zlg_p6LoYwVoCtCJt7sZA",
+  "videos_sampled": 60,
+  "median_views": 121000,
+  "average_views": 458166,
+  "cv": 1.89,
+  "max_views": 3700000,
+  "subscribers": 416000,
+  "reach_avg_views_per_sub": 1.1,
+  "reach_median_views_per_sub": 0.29,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.69,
+  "outliers": [
+   {
+    "id": "w36OvtgsEIg",
+    "title": "British Redcoats Weren't Dressed For the American Frontier",
+    "views": 3700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=w36OvtgsEIg",
+    "neighbour_ratio": 27.51
+   },
+   {
+    "id": "MW13WqLSrTo",
+    "title": "German Razor Wire in WW1 Was Nasty Stuff",
+    "views": 1600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MW13WqLSrTo",
+    "neighbour_ratio": 23.88
+   },
+   {
+    "id": "YGgBQnj3ZjQ",
+    "title": "You Wouldn't Want to be Wounded in an Ancient Greek Hoplite Battle",
+    "views": 918000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YGgBQnj3ZjQ",
+    "neighbour_ratio": 17.65
+   },
+   {
+    "id": "Y4kSMlUzL_Q",
+    "title": "This Was a Very Dangerous Job During WW1",
+    "views": 3300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y4kSMlUzL_Q",
+    "neighbour_ratio": 13.75
+   },
+   {
+    "id": "gVU19FoSd8k",
+    "title": "The Ancient Greek Diet Wasn't All That Tasty",
+    "views": 391000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gVU19FoSd8k",
+    "neighbour_ratio": 6.26
+   },
+   {
+    "id": "-QpEvfhWodo",
+    "title": "Could You Actually Survive a Hoplite Battle?",
+    "views": 341000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-QpEvfhWodo",
+    "neighbour_ratio": 5.46
+   },
+   {
+    "id": "dhv0gpFZDhg",
+    "title": "This Was the Worst Job in an Ancient Greek Army",
+    "views": 494000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dhv0gpFZDhg",
+    "neighbour_ratio": 5.46
+   },
+   {
+    "id": "B3seVEwEy-o",
+    "title": "These Pistol Holes Were Very Useful in a WW1 Tank",
+    "views": 1300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=B3seVEwEy-o",
+    "neighbour_ratio": 5.42
+   },
+   {
+    "id": "c9kH9eJ6OM0",
+    "title": "How the Ancient Greek Phalanx Formation Actually Worked",
+    "views": 822000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=c9kH9eJ6OM0",
+    "neighbour_ratio": 5.39
+   },
+   {
+    "id": "pHQpdekVLEc",
+    "title": "Why Was the German Maxim Machine Gun So Effective in WW1?",
+    "views": 243000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pHQpdekVLEc",
+    "neighbour_ratio": 4.58
+   },
+   {
+    "id": "8jeKuc6JpZg",
+    "title": "This British Expedition to North America Was a Pretty Bad Idea",
+    "views": 594000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8jeKuc6JpZg",
+    "neighbour_ratio": 4.42
+   },
+   {
+    "id": "BqT63-zKEYw",
+    "title": "These Trenches Would Be Pointless at the Battle of Austerlitz",
+    "views": 218000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BqT63-zKEYw",
+    "neighbour_ratio": 4.11
+   },
+   {
+    "id": "fzLChqPTZxg",
+    "title": "This Is How You’d Tell Friend From Foe During a Hoplite Battle",
+    "views": 553000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fzLChqPTZxg",
+    "neighbour_ratio": 3.63
+   },
+   {
+    "id": "0xkV9amGSQ8",
+    "title": "Ancient Spartans Sometimes Got Drunk at Breakfast",
+    "views": 349000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0xkV9amGSQ8",
+    "neighbour_ratio": 3.56
+   },
+   {
+    "id": "FtzdoWt9GxY",
+    "title": "It Wasn’t Easy for British Redcoats to Desert on the American Frontier",
+    "views": 385000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FtzdoWt9GxY",
+    "neighbour_ratio": 3.18
+   },
+   {
+    "id": "L7GYdcGo_PY",
+    "title": "How WW1 Tanks and Cavalry Worked Together",
+    "views": 166000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=L7GYdcGo_PY",
+    "neighbour_ratio": 2.96
+   },
+   {
+    "id": "-2hoTsD3oIg",
+    "title": "How You'd Go To The Toilet in a WW1 Tank",
+    "views": 3500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-2hoTsD3oIg",
+    "neighbour_ratio": 2.69
+   },
+   {
+    "id": "8BxiQEqNLcY",
+    "title": "Your Survival Chances Inside a WW1 Tank Weren't Great",
+    "views": 352000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8BxiQEqNLcY",
+    "neighbour_ratio": 2.52
+   },
+   {
+    "id": "l1-mdNQCY34",
+    "title": "How Much Armour Did an Ancient Greek Hoplite Need?",
+    "views": 156000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=l1-mdNQCY34",
+    "neighbour_ratio": 2.21
+   },
+   {
+    "id": "frq29v_cnQA",
+    "title": "Germans Used These Rudimentary Tactics Against British WW1 Tanks",
+    "views": 129000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=frq29v_cnQA",
+    "neighbour_ratio": 2.15
+   }
+  ],
+  "videos": [
+   {
+    "id": "X2XxKQOjsJo",
+    "title": "Did Soldiers Fall into a Frozen Lake at the Battle of Austerlitz?",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=X2XxKQOjsJo"
+   },
+   {
+    "id": "3FeyaqfFGkE",
+    "title": "Napoleonic Cavalry Wasn't Used Like This",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=3FeyaqfFGkE"
+   },
+   {
+    "id": "yvLgJqtvhZ8",
+    "title": "No One Was Attacking Like This at the Battle of Austerlitz",
+    "views": 70000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yvLgJqtvhZ8"
+   },
+   {
+    "id": "BqT63-zKEYw",
+    "title": "These Trenches Would Be Pointless at the Battle of Austerlitz",
+    "views": 218000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BqT63-zKEYw"
+   },
+   {
+    "id": "1VlKc5JArVU",
+    "title": "Napoleon Ordering This Bayonet Charge is Utterly Ridiculous",
+    "views": 53000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1VlKc5JArVU"
+   },
+   {
+    "id": "-F-OOslpXjY",
+    "title": "How You'd Hide Your WW1 Tank From German Planes",
+    "views": 37000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-F-OOslpXjY"
+   },
+   {
+    "id": "iekI2DiAlIY",
+    "title": "‘Tank Dread’ Was a Real Condition for German WW1 Soldiers",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iekI2DiAlIY"
+   },
+   {
+    "id": "pHQpdekVLEc",
+    "title": "Why Was the German Maxim Machine Gun So Effective in WW1?",
+    "views": 243000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pHQpdekVLEc"
+   },
+   {
+    "id": "frq29v_cnQA",
+    "title": "Germans Used These Rudimentary Tactics Against British WW1 Tanks",
+    "views": 129000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=frq29v_cnQA"
+   },
+   {
+    "id": "8ojUPfN61tE",
+    "title": "How You’d Be Recruited into the Tank Corps in WW1",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8ojUPfN61tE"
+   },
+   {
+    "id": "jOuNA4ORqLQ",
+    "title": "How WW1 Tanks and Infantry Communicated in Battle",
+    "views": 16000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jOuNA4ORqLQ"
+   },
+   {
+    "id": "L7GYdcGo_PY",
+    "title": "How WW1 Tanks and Cavalry Worked Together",
+    "views": 166000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=L7GYdcGo_PY"
+   },
+   {
+    "id": "MW13WqLSrTo",
+    "title": "German Razor Wire in WW1 Was Nasty Stuff",
+    "views": 1600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MW13WqLSrTo"
+   },
+   {
+    "id": "PzxWY4j_dAI",
+    "title": "The Dangerous Role of a WW1 Tank Commander",
+    "views": 67000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PzxWY4j_dAI"
+   },
+   {
+    "id": "o3eAQ81aU8w",
+    "title": "WW1 Tanks Crews Wore These Bizarre Items for Protection",
+    "views": 73000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=o3eAQ81aU8w"
+   },
+   {
+    "id": "X18hXuwqyGI",
+    "title": "This British Expedition in North America Was Warned About Ambushes",
+    "views": 45000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=X18hXuwqyGI"
+   },
+   {
+    "id": "gFxVK-d9MSM",
+    "title": "How Greek Warriors Really Fought During the Age of Heroes",
+    "views": 39000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gFxVK-d9MSM"
+   },
+   {
+    "id": "0QQvvKE4yAA",
+    "title": "Most Ancient Greek Hoplites Weren't Professional Soldiers",
+    "views": 67000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0QQvvKE4yAA"
+   },
+   {
+    "id": "ClIwkxCUMQI",
+    "title": "You’d Do This To Enter Manhood in Ancient Greece",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ClIwkxCUMQI"
+   },
+   {
+    "id": "-QpEvfhWodo",
+    "title": "Could You Actually Survive a Hoplite Battle?",
+    "views": 341000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-QpEvfhWodo"
+   },
+   {
+    "id": "YGgBQnj3ZjQ",
+    "title": "You Wouldn't Want to be Wounded in an Ancient Greek Hoplite Battle",
+    "views": 918000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YGgBQnj3ZjQ"
+   },
+   {
+    "id": "CduiiGOAbEU",
+    "title": "Getting the Gods on Side Before Battle in Ancient Greece",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CduiiGOAbEU"
+   },
+   {
+    "id": "gVU19FoSd8k",
+    "title": "The Ancient Greek Diet Wasn't All That Tasty",
+    "views": 391000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gVU19FoSd8k"
+   },
+   {
+    "id": "nd24oyNV4vQ",
+    "title": "Training for War in the Ancient Greek Phalanx",
+    "views": 58000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nd24oyNV4vQ"
+   },
+   {
+    "id": "l1-mdNQCY34",
+    "title": "How Much Armour Did an Ancient Greek Hoplite Need?",
+    "views": 156000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=l1-mdNQCY34"
+   },
+   {
+    "id": "RqRw3QK7hzc",
+    "title": "Some Hoplite Armour Was Made of This Surprising Material",
+    "views": 46000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RqRw3QK7hzc"
+   },
+   {
+    "id": "RLSxeZLMNr4",
+    "title": "Was This Iconic Greek Helmet Effective in Battle?",
+    "views": 72000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RLSxeZLMNr4"
+   },
+   {
+    "id": "DacvcU8VVPE",
+    "title": "Could You Win an Ancient Greek 'Hoplite Race'?",
+    "views": 47000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DacvcU8VVPE"
+   },
+   {
+    "id": "VNWmPIbUUoM",
+    "title": "Getting Ready for the Gym in Ancient Greece",
+    "views": 69000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VNWmPIbUUoM"
+   },
+   {
+    "id": "0xkV9amGSQ8",
+    "title": "Ancient Spartans Sometimes Got Drunk at Breakfast",
+    "views": 349000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0xkV9amGSQ8"
+   },
+   {
+    "id": "dhv0gpFZDhg",
+    "title": "This Was the Worst Job in an Ancient Greek Army",
+    "views": 494000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dhv0gpFZDhg"
+   },
+   {
+    "id": "olc5B1TFi_U",
+    "title": "You’d Never Want To Drop Your Shield as an Ancient Greek Hoplite",
+    "views": 124000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=olc5B1TFi_U"
+   },
+   {
+    "id": "fzLChqPTZxg",
+    "title": "This Is How You’d Tell Friend From Foe During a Hoplite Battle",
+    "views": 553000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fzLChqPTZxg"
+   },
+   {
+    "id": "c9kH9eJ6OM0",
+    "title": "How the Ancient Greek Phalanx Formation Actually Worked",
+    "views": 822000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=c9kH9eJ6OM0"
+   },
+   {
+    "id": "07irh71hBxs",
+    "title": "You've Just Been Dropped Into a Hoplite Battle in Ancient Greece",
+    "views": 59000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=07irh71hBxs"
+   },
+   {
+    "id": "ngp7_lMiWhM",
+    "title": "British Redcoats Found This Macabre Site During an Expedition in North America",
+    "views": 109000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ngp7_lMiWhM"
+   },
+   {
+    "id": "FtzdoWt9GxY",
+    "title": "It Wasn’t Easy for British Redcoats to Desert on the American Frontier",
+    "views": 385000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FtzdoWt9GxY"
+   },
+   {
+    "id": "R1uGb2bwSkw",
+    "title": "Your Survival Chances at the Battle of the Monongahela 1755",
+    "views": 181000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=R1uGb2bwSkw"
+   },
+   {
+    "id": "Kfschy-3OEc",
+    "title": "The Toughest Part of an 18th Century Campaign in the American Wilderness",
+    "views": 111000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Kfschy-3OEc"
+   },
+   {
+    "id": "aZxy_Mx3FA4",
+    "title": "How the British Army Dealt With Drunken Soldiers in 1755",
+    "views": 164000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aZxy_Mx3FA4"
+   },
+   {
+    "id": "LIbLCglU_i8",
+    "title": "What British General Braddock Really Thought of Americans in 1755",
+    "views": 82000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LIbLCglU_i8"
+   },
+   {
+    "id": "sKhAmrF9Ltc",
+    "title": "British Redcoats Weren’t Ready for the Weather in North America",
+    "views": 118000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sKhAmrF9Ltc"
+   },
+   {
+    "id": "w36OvtgsEIg",
+    "title": "British Redcoats Weren't Dressed For the American Frontier",
+    "views": 3700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=w36OvtgsEIg"
+   },
+   {
+    "id": "-Ft_vl_RF3c",
+    "title": "George Washington Took Charge of a British Army After the General Was Shot",
+    "views": 93000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-Ft_vl_RF3c"
+   },
+   {
+    "id": "qPcibFOdNDE",
+    "title": "This Friendly Fire Incident Didn't Help British-American Relations",
+    "views": 134000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qPcibFOdNDE"
+   },
+   {
+    "id": "A4tmpeudKCo",
+    "title": "The Sly Reason Britain Sent This General to Fight in North America",
+    "views": 180000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=A4tmpeudKCo"
+   },
+   {
+    "id": "X7lGWDYVLwQ",
+    "title": "What Did 18th Century Brits and Americans Really Think of Each Other?",
+    "views": 135000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=X7lGWDYVLwQ"
+   },
+   {
+    "id": "-jit_cSqJpo",
+    "title": "Lots of Americans Served As Redcoats During the French and Indian War",
+    "views": 144000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-jit_cSqJpo"
+   },
+   {
+    "id": "8jeKuc6JpZg",
+    "title": "This British Expedition to North America Was a Pretty Bad Idea",
+    "views": 594000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8jeKuc6JpZg"
+   },
+   {
+    "id": "8BxiQEqNLcY",
+    "title": "Your Survival Chances Inside a WW1 Tank Weren't Great",
+    "views": 352000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8BxiQEqNLcY"
+   },
+   {
+    "id": "5z63OSaeJLA",
+    "title": "Why You Wouldn’t Want To Stand Next to a Tank in WW1",
+    "views": 53000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5z63OSaeJLA"
+   },
+   {
+    "id": "Psps56QtVIQ",
+    "title": "Crossing No Man's Land Was Terrifying in a WW1 Tank",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Psps56QtVIQ"
+   },
+   {
+    "id": "WCoETL_9_Ng",
+    "title": "Eight Crew Would Have To Squeeze Inside a WW1 Tank",
+    "views": 55000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WCoETL_9_Ng"
+   },
+   {
+    "id": "B3seVEwEy-o",
+    "title": "These Pistol Holes Were Very Useful in a WW1 Tank",
+    "views": 1300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=B3seVEwEy-o"
+   },
+   {
+    "id": "Y4kSMlUzL_Q",
+    "title": "This Was a Very Dangerous Job During WW1",
+    "views": 3300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y4kSMlUzL_Q"
+   },
+   {
+    "id": "PaWynL7sOd0",
+    "title": "You Wouldn’t Want To Be Stuck in No Man’s Land in a WW1 Tank",
+    "views": 58000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PaWynL7sOd0"
+   },
+   {
+    "id": "2cPQo2HzJcI",
+    "title": "How You'd See Where You Were Going in a WW1 Tank",
+    "views": 128000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2cPQo2HzJcI"
+   },
+   {
+    "id": "-2hoTsD3oIg",
+    "title": "How You'd Go To The Toilet in a WW1 Tank",
+    "views": 3500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-2hoTsD3oIg"
+   },
+   {
+    "id": "voBQuKCcYEA",
+    "title": "Working Conditions Weren’t Great in a WW1 Tank",
+    "views": 2300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=voBQuKCcYEA"
+   },
+   {
+    "id": "EDTrNnuJkxE",
+    "title": "You’d Need One of These Medieval-Looking Masks in a WW1 Tank",
+    "views": 2800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=EDTrNnuJkxE"
+   }
+  ],
+  "age_months": 37.5,
+  "outliers_2x": 20,
+  "outliers_3x": 15,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20231018",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "K12",
+  "channel_id": "UCk3_MRqYDBGzuZEK2HFfd1g",
+  "handle": "@k12",
+  "url": "https://www.youtube.com/channel/UCk3_MRqYDBGzuZEK2HFfd1g",
+  "videos_sampled": 60,
+  "median_views": 1350,
+  "average_views": 34186,
+  "cv": 2.7,
+  "max_views": 523000,
+  "subscribers": 23900,
+  "reach_avg_views_per_sub": 1.43,
+  "reach_median_views_per_sub": 0.06,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.29,
+  "outliers": [
+   {
+    "id": "KDX7wG6S55g",
+    "title": "What if the Strongest Argument for Aliens is Math?",
+    "views": 279000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KDX7wG6S55g",
+    "neighbour_ratio": 199.29
+   },
+   {
+    "id": "LcjgNApxqvM",
+    "title": "Are Bats Actually Blind? 🦇",
+    "views": 197000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LcjgNApxqvM",
+    "neighbour_ratio": 198.79
+   },
+   {
+    "id": "a304Qf5y0oo",
+    "title": "Are Deleted Photos Really Gone Forever? 👀",
+    "views": 196000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=a304Qf5y0oo",
+    "neighbour_ratio": 163.33
+   },
+   {
+    "id": "R3cpjlUYBc0",
+    "title": "Should You Pee on a Jellyfish Sting? 🪼",
+    "views": 221000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=R3cpjlUYBc0",
+    "neighbour_ratio": 133.94
+   },
+   {
+    "id": "w4zyCzFDq_g",
+    "title": "Incognito Mode Explained: Are You Really Anonymous Online?",
+    "views": 211000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=w4zyCzFDq_g",
+    "neighbour_ratio": 114.05
+   },
+   {
+    "id": "cFdJ26Jp4eA",
+    "title": "Why “All-Natural” Doesn’t Mean Healthy 👀",
+    "views": 151000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=cFdJ26Jp4eA",
+    "neighbour_ratio": 107.86
+   },
+   {
+    "id": "LflFcfh8dQU",
+    "title": "Does a Full Moon Really Affect Human Behavior?",
+    "views": 187000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LflFcfh8dQU",
+    "neighbour_ratio": 83.11
+   },
+   {
+    "id": "4C2MJiDZoiM",
+    "title": "Anne of Cleves: The Queen Who Won the Breakup 👑",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4C2MJiDZoiM",
+    "neighbour_ratio": 12.0
+   },
+   {
+    "id": "yM3417Axp4U",
+    "title": "How to Make Homemade Butter | The Science Explained",
+    "views": 3100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yM3417Axp4U",
+    "neighbour_ratio": 3.48
+   },
+   {
+    "id": "vlyRA6fLsLU",
+    "title": "Balancing Horseback Riding and Highschool With Online Learning",
+    "views": 222,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vlyRA6fLsLU",
+    "neighbour_ratio": 3.36
+   },
+   {
+    "id": "YBcwhK94bUE",
+    "title": "Can You Make a Tornado Out of Fire? 🔥🌪️",
+    "views": 3900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YBcwhK94bUE",
+    "neighbour_ratio": 3.25
+   },
+   {
+    "id": "WGB3NASWQPs",
+    "title": "The Real Story of Medusa 🐍",
+    "views": 3800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WGB3NASWQPs",
+    "neighbour_ratio": 2.83
+   },
+   {
+    "id": "5HcESxbsOYo",
+    "title": "Can Chemistry Carve a Pumpkin? 🎃",
+    "views": 6000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5HcESxbsOYo",
+    "neighbour_ratio": 2.67
+   },
+   {
+    "id": "PeiJ4_Z7rms",
+    "title": "Frida Kahlo Never Needed a Beauty Filter | Her Self-Portrait Story",
+    "views": 3200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PeiJ4_Z7rms",
+    "neighbour_ratio": 2.67
+   },
+   {
+    "id": "jKd3NqW1Kv4",
+    "title": "What If Farts Were Actually Ghosts? 👻💨",
+    "views": 2900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jKd3NqW1Kv4",
+    "neighbour_ratio": 2.16
+   }
+  ],
+  "videos": [
+   {
+    "id": "aXeifS6ttVE",
+    "title": "The Titanic Butterfly Effect: Could Saving It Have Caused a Bigger Disaster? 👀",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aXeifS6ttVE"
+   },
+   {
+    "id": "kKFYXhRmJhk",
+    "title": "Does Turkey Really Make You Sleepy? 😴",
+    "views": 523000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kKFYXhRmJhk"
+   },
+   {
+    "id": "JOzlB26kan4",
+    "title": "This Math Lesson Just Made You a Smarter Shopper!",
+    "views": 386,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JOzlB26kan4"
+   },
+   {
+    "id": "vlyRA6fLsLU",
+    "title": "Balancing Horseback Riding and Highschool With Online Learning",
+    "views": 222,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vlyRA6fLsLU"
+   },
+   {
+    "id": "F6uB9l0Yg9c",
+    "title": "Online School Makes Room for Learning and Play",
+    "views": 66,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=F6uB9l0Yg9c"
+   },
+   {
+    "id": "104s4yGnHjQ",
+    "title": "Online School Gives This 1st Grader More Time for Gymnastics",
+    "views": 54,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=104s4yGnHjQ"
+   },
+   {
+    "id": "QPxdB3NDpXE",
+    "title": "How This 4th Grader Makes Online School Her Own",
+    "views": 43,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=QPxdB3NDpXE"
+   },
+   {
+    "id": "4C2MJiDZoiM",
+    "title": "Anne of Cleves: The Queen Who Won the Breakup 👑",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4C2MJiDZoiM"
+   },
+   {
+    "id": "NtJiWPKEzuA",
+    "title": "This Thanksgiving Tradition is Ancient 🦃",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=NtJiWPKEzuA"
+   },
+   {
+    "id": "x76LYGJ0d1g",
+    "title": "Why your stomach growls at the WORST time 😂 #Shorts",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=x76LYGJ0d1g"
+   },
+   {
+    "id": "yM3417Axp4U",
+    "title": "How to Make Homemade Butter | The Science Explained",
+    "views": 3100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yM3417Axp4U"
+   },
+   {
+    "id": "EJVSaG_5cF8",
+    "title": "This Turkey Inflates Itself! | Easy Thanksgiving Science Activity",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=EJVSaG_5cF8"
+   },
+   {
+    "id": "cFdJ26Jp4eA",
+    "title": "Why “All-Natural” Doesn’t Mean Healthy 👀",
+    "views": 151000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=cFdJ26Jp4eA"
+   },
+   {
+    "id": "iS0gX9QVguc",
+    "title": "Not all reactions are chemical…🥲 | Science Puns",
+    "views": 289,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iS0gX9QVguc"
+   },
+   {
+    "id": "0m8OGbr92iI",
+    "title": "DIY Density Tower! 🍂 Will These Objects Float or Sink?",
+    "views": 784,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0m8OGbr92iI"
+   },
+   {
+    "id": "YJl40dtSho0",
+    "title": "This #DadJoke’s In Its Element ⚛️",
+    "views": 248,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YJl40dtSho0"
+   },
+   {
+    "id": "xmzO7_Z11os",
+    "title": "Can we break down black holes in 15 seconds?",
+    "views": 1900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xmzO7_Z11os"
+   },
+   {
+    "id": "LflFcfh8dQU",
+    "title": "Does a Full Moon Really Affect Human Behavior?",
+    "views": 187000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LflFcfh8dQU"
+   },
+   {
+    "id": "jKd3NqW1Kv4",
+    "title": "What If Farts Were Actually Ghosts? 👻💨",
+    "views": 2900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jKd3NqW1Kv4"
+   },
+   {
+    "id": "WGB3NASWQPs",
+    "title": "The Real Story of Medusa 🐍",
+    "views": 3800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WGB3NASWQPs"
+   },
+   {
+    "id": "yWNKybLii6M",
+    "title": "Glowing Ghost Guts 👻 | Halloween Oobleck Slime Experiment",
+    "views": 2600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yWNKybLii6M"
+   },
+   {
+    "id": "5HcESxbsOYo",
+    "title": "Can Chemistry Carve a Pumpkin? 🎃",
+    "views": 6000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5HcESxbsOYo"
+   },
+   {
+    "id": "0FTeYR2t514",
+    "title": "Why do scary things give you goosebumps?",
+    "views": 326,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0FTeYR2t514"
+   },
+   {
+    "id": "Nm2Ubf5FvWc",
+    "title": "G.O.A.T. lore, explained",
+    "views": 481,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Nm2Ubf5FvWc"
+   },
+   {
+    "id": "qu0IYmlDzYI",
+    "title": "Archaeologist Unearths a Cringey Dad Joke!",
+    "views": 324,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qu0IYmlDzYI"
+   },
+   {
+    "id": "LcjgNApxqvM",
+    "title": "Are Bats Actually Blind? 🦇",
+    "views": 197000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LcjgNApxqvM"
+   },
+   {
+    "id": "V15SeRDGQbo",
+    "title": "Can salt turn ONE color into TWO?",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=V15SeRDGQbo"
+   },
+   {
+    "id": "fxepUNlIA6w",
+    "title": "A Halloween Joke for #MathLovers 😂🎃",
+    "views": 197,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fxepUNlIA6w"
+   },
+   {
+    "id": "PeiJ4_Z7rms",
+    "title": "Frida Kahlo Never Needed a Beauty Filter | Her Self-Portrait Story",
+    "views": 3200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PeiJ4_Z7rms"
+   },
+   {
+    "id": "P7xNrxnIBS8",
+    "title": "Why Do Old Books Smell So Good? 📚👀",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=P7xNrxnIBS8"
+   },
+   {
+    "id": "uhxjcPKxTCM",
+    "title": "Why Can Your Brain Read Misspelled Words?",
+    "views": 782,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uhxjcPKxTCM"
+   },
+   {
+    "id": "YBcwhK94bUE",
+    "title": "Can You Make a Tornado Out of Fire? 🔥🌪️",
+    "views": 3900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YBcwhK94bUE"
+   },
+   {
+    "id": "E3EBSr98Gbw",
+    "title": "Can Water Bend Light? 🤯 | STEM Experiment",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=E3EBSr98Gbw"
+   },
+   {
+    "id": "8lG5aJ1_I24",
+    "title": "Why Do We Say Hello Instead of…Ahoy?!",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8lG5aJ1_I24"
+   },
+   {
+    "id": "a304Qf5y0oo",
+    "title": "Are Deleted Photos Really Gone Forever? 👀",
+    "views": 196000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=a304Qf5y0oo"
+   },
+   {
+    "id": "aq87Ix-Yho0",
+    "title": "The Weird History of the Eraser ✏️🍞",
+    "views": 249,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aq87Ix-Yho0"
+   },
+   {
+    "id": "RR85WpwY3bA",
+    "title": "Chemistry students will get this joke! 😂🧪",
+    "views": 315,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RR85WpwY3bA"
+   },
+   {
+    "id": "w4zyCzFDq_g",
+    "title": "Incognito Mode Explained: Are You Really Anonymous Online?",
+    "views": 211000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=w4zyCzFDq_g"
+   },
+   {
+    "id": "5M-vCMW4R7s",
+    "title": "Can You Make a Drawing Float? | Dry Erase Marker Experiment",
+    "views": 4200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5M-vCMW4R7s"
+   },
+   {
+    "id": "ftGGvgYSdDU",
+    "title": "Why Protractors Make Great Models | Geometry Joke",
+    "views": 286,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ftGGvgYSdDU"
+   },
+   {
+    "id": "dfC-0wlFMwU",
+    "title": "Lightning vs Thunder: Which Happens First? ⚡",
+    "views": 2000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dfC-0wlFMwU"
+   },
+   {
+    "id": "R3cpjlUYBc0",
+    "title": "Should You Pee on a Jellyfish Sting? 🪼",
+    "views": 221000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=R3cpjlUYBc0"
+   },
+   {
+    "id": "B5p6XA7IqMc",
+    "title": "How is the Leaning Tower of Pisa still standing?",
+    "views": 2900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=B5p6XA7IqMc"
+   },
+   {
+    "id": "pbyyJ_PsQiI",
+    "title": "Can you grow your own candy?",
+    "views": 2500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pbyyJ_PsQiI"
+   },
+   {
+    "id": "Cro9wyxZQfo",
+    "title": "The Surprising Reason Air Conditioning Was Invented",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Cro9wyxZQfo"
+   },
+   {
+    "id": "7XsJA2fqRnw",
+    "title": "How Earth’s Oceans Became Salty",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7XsJA2fqRnw"
+   },
+   {
+    "id": "J6Q8y2ldsvY",
+    "title": "Joan of Arc Saved France. Why Did the King Betray Her?",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=J6Q8y2ldsvY"
+   },
+   {
+    "id": "eH2TlUePp_E",
+    "title": "DIY Magnetic Levitating Pencil | Science Experiment for Teens",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=eH2TlUePp_E"
+   },
+   {
+    "id": "8llrtLHmNCA",
+    "title": "This #MathJoke really divided the room…",
+    "views": 595,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8llrtLHmNCA"
+   },
+   {
+    "id": "-waPaP48qq4",
+    "title": "Invisible Ink Science Experiment! Watch Chemistry Reveal a Hidden Handprint",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-waPaP48qq4"
+   },
+   {
+    "id": "KDX7wG6S55g",
+    "title": "What if the Strongest Argument for Aliens is Math?",
+    "views": 279000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KDX7wG6S55g"
+   },
+   {
+    "id": "c5D4L-I2Low",
+    "title": "Back-to-school jokes that stick 🫧",
+    "views": 1600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=c5D4L-I2Low"
+   },
+   {
+    "id": "nhsnAnaj4dM",
+    "title": "How Do Liquids Stack? | Colorful Science Activity for Kids",
+    "views": 1500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nhsnAnaj4dM"
+   },
+   {
+    "id": "fctTFZ50zvc",
+    "title": "Did Paul Revere Really Say, “The British Are Coming”? 👀",
+    "views": 874,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fctTFZ50zvc"
+   },
+   {
+    "id": "PpAJVE4GQHU",
+    "title": "Why Do We Love Squishy Toys? 🧸",
+    "views": 2500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PpAJVE4GQHU"
+   },
+   {
+    "id": "hT8ecbmOqhI",
+    "title": "What Makes an Airplane Fly? | Learn the Physics of Flight",
+    "views": 2200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=hT8ecbmOqhI"
+   },
+   {
+    "id": "XKz3yQzVAdQ",
+    "title": "Can We Make Venom Slime? 🦠",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XKz3yQzVAdQ"
+   },
+   {
+    "id": "IQIipBqNZhI",
+    "title": "Why did the black hole break up with the nebula?",
+    "views": 420,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=IQIipBqNZhI"
+   },
+   {
+    "id": "-ssg01T03xw",
+    "title": "Deborah Sampson | America's Mulan",
+    "views": 1900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-ssg01T03xw"
+   },
+   {
+    "id": "PH4rRBzDtVE",
+    "title": "Can you really smell rain before it happens? 🌧️",
+    "views": 535,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PH4rRBzDtVE"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 15,
+  "outliers_3x": 11,
+  "single_hit": false,
+  "fading": true,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": true,
+   "single_hit": false
+  },
+  "first_upload": null,
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Wild Instinct",
+  "channel_id": "UCWFU0nduzjxrNeIuCENC7qA",
+  "handle": "@Wild_Instinct-MVP",
+  "url": "https://www.youtube.com/channel/UCWFU0nduzjxrNeIuCENC7qA",
+  "videos_sampled": 56,
+  "median_views": 1550,
+  "average_views": 2376,
+  "cv": 1.2,
+  "max_views": 15000,
+  "subscribers": 6900,
+  "reach_avg_views_per_sub": 0.34,
+  "reach_median_views_per_sub": 0.22,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 1.2,
+  "outliers": [
+   {
+    "id": "StfWvLfbagU",
+    "title": "The Biggest Problem With Zombie Islands! #Shorts #ZombieApocalypse #Survival",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=StfWvLfbagU",
+    "neighbour_ratio": 54.64
+   },
+   {
+    "id": "2B8DC1HshWU",
+    "title": "Your Zombie Base Could Become a Coffin 💀 #ZombieSurvival #ApocalypseBase #SurvivalMistakes",
+    "views": 15000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2B8DC1HshWU",
+    "neighbour_ratio": 8.48
+   },
+   {
+    "id": "ahAYUx403mE",
+    "title": "The Safest Zombie Base Is Actually a Trap! #Shorts #Zombies #Survival",
+    "views": 7100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ahAYUx403mE",
+    "neighbour_ratio": 6.61
+   },
+   {
+    "id": "avPHMrpFakQ",
+    "title": "You've Been Preparing for the WRONG Zombies #ZombieApocalypse #Survival #Zombies",
+    "views": 6200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=avPHMrpFakQ",
+    "neighbour_ratio": 4.13
+   },
+   {
+    "id": "FHWuL7qvdAs",
+    "title": "The Ultimate Zombie Apocalypse Base Revealed ⚡ #ZombieFortress #HydroelectricDam #ApocalypseSurvival",
+    "views": 9800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FHWuL7qvdAs",
+    "neighbour_ratio": 2.97
+   },
+   {
+    "id": "GOdti3m54eA",
+    "title": "Walking Might SAVE You in a Zombie Apocalypse #ZombieApocalypse #SurvivalTips #SHTF",
+    "views": 4000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GOdti3m54eA",
+    "neighbour_ratio": 2.5
+   },
+   {
+    "id": "oPZHHcqC3hM",
+    "title": "These Zombies Are Setting a TRAP for You #SmartZombies #ZombieOutbreak #SurvivalHorror",
+    "views": 3000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=oPZHHcqC3hM",
+    "neighbour_ratio": 2.0
+   }
+  ],
+  "videos": [
+   {
+    "id": "KhF7BfYw7F0",
+    "title": "A Parasite That Can Affect the Brain? 🧠 #Toxoplasma #Parasites #ZombieScience",
+    "views": 2300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KhF7BfYw7F0"
+   },
+   {
+    "id": "bberXpU8cp8",
+    "title": "This Fungus Turns Ants Into Zombies 🧟 #ZombieAnts #Cordyceps #ZombieApocalypse",
+    "views": 363,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bberXpU8cp8"
+   },
+   {
+    "id": "GRz_rdWcS4U",
+    "title": "Why Your Zombie Survival Plan Fails After 6 Months #zombieapocalypse #zombiesurvival",
+    "views": 1500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GRz_rdWcS4U"
+   },
+   {
+    "id": "G8pLLTlWFnE",
+    "title": "Why a Huge Warehouse Is a Terrible Zombie Base #zombieapocalypse #zombiesurvival #survival",
+    "views": 308,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=G8pLLTlWFnE"
+   },
+   {
+    "id": "LTQDXc3XIwE",
+    "title": "Your Perfect Zombie Base Is Actually a Trap",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LTQDXc3XIwE"
+   },
+   {
+    "id": "ughL8OuJq10",
+    "title": "Best House to Survive a Horror Movie? 🏠",
+    "views": 2600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ughL8OuJq10"
+   },
+   {
+    "id": "EEowjWSKzk4",
+    "title": "Why Your Survival Vehicle FAILS in an Alien Invasion",
+    "views": 228,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=EEowjWSKzk4"
+   },
+   {
+    "id": "Ve71uDchaBM",
+    "title": "Something Was Knocking Inside the Bunker… #BunkerSurvival #Apocalypse #Shorts",
+    "views": 2100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ve71uDchaBM"
+   },
+   {
+    "id": "qZc2kdpFAQc",
+    "title": "The #1 Zombie Apocalypse Base Is NOT a Bunker! #Shorts #Zombies #Survival",
+    "views": 2900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qZc2kdpFAQc"
+   },
+   {
+    "id": "oPZHHcqC3hM",
+    "title": "These Zombies Are Setting a TRAP for You #SmartZombies #ZombieOutbreak #SurvivalHorror",
+    "views": 3000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=oPZHHcqC3hM"
+   },
+   {
+    "id": "QeysnKY5MG8",
+    "title": "This Zombie Can TRICK You Into Opening the Door #MimicZombie #Horror #ZombieTypes",
+    "views": 1600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=QeysnKY5MG8"
+   },
+   {
+    "id": "1AwirUwshO8",
+    "title": "Your Zombie Bunker Has a Fatal Flaw #ZombieBunker #ZombieSurvival #SHTF",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1AwirUwshO8"
+   },
+   {
+    "id": "avPHMrpFakQ",
+    "title": "You've Been Preparing for the WRONG Zombies #ZombieApocalypse #Survival #Zombies",
+    "views": 6200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=avPHMrpFakQ"
+   },
+   {
+    "id": "ET6T-M0aWIg",
+    "title": "Why Medieval Castles Are Zombie Death Traps #ZombieApocalypse #ZombieSurvival #Shorts",
+    "views": 151,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ET6T-M0aWIg"
+   },
+   {
+    "id": "m2914Le-dCw",
+    "title": "Could You Survive in a Hardware Store? #ZombieSurvival #Apocalypse #Shorts",
+    "views": 1100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=m2914Le-dCw"
+   },
+   {
+    "id": "Dzh-nhcpvXQ",
+    "title": "The Hardware Store Apocalypse Trap! #ZombieApocalypse #Survival #Shorts",
+    "views": 2700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Dzh-nhcpvXQ"
+   },
+   {
+    "id": "uH2k7Bir-dA",
+    "title": "8 Billion People Vanish Overnight… You're the Last One 😳 #Shorts #LastHuman #WhatIf",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uH2k7Bir-dA"
+   },
+   {
+    "id": "zTvKVTtnkZw",
+    "title": "The Zombie Safe Zone Sent a Terrifying Warning #ZombieApocalypse #ZombieSurvival #Shorts",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zTvKVTtnkZw"
+   },
+   {
+    "id": "GOdti3m54eA",
+    "title": "Walking Might SAVE You in a Zombie Apocalypse #ZombieApocalypse #SurvivalTips #SHTF",
+    "views": 4000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GOdti3m54eA"
+   },
+   {
+    "id": "n_rL-niRQEU",
+    "title": "The Biggest LIE About Zombie Escape Vehicles #ZombieSurvival #Prepping #SHTF",
+    "views": 1800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=n_rL-niRQEU"
+   },
+   {
+    "id": "Ck951njVmzY",
+    "title": "Your Zombie Escape Truck Has ONE Fatal Flaw #ZombieApocalypse #Survival #SHTF",
+    "views": 3400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ck951njVmzY"
+   },
+   {
+    "id": "QW0GsEsUpE8",
+    "title": "The Ocean Became a Zombie Survival Trap! #IslandTrap #ZombieOutbreak #ApocalypseIsland",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=QW0GsEsUpE8"
+   },
+   {
+    "id": "9I7Zp1ggg7k",
+    "title": "Surrounded by Water, Dying of Thirst 💀 #Saltwater #Desalination #WaterCrisis",
+    "views": 3900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9I7Zp1ggg7k"
+   },
+   {
+    "id": "-fvyeEtsNWY",
+    "title": "Why Leave a Zombie-Proof Island? 🧟 #ZombieIsland #SurvivalBase #ZombieEscape",
+    "views": 1500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-fvyeEtsNWY"
+   },
+   {
+    "id": "nA4nstZn1JI",
+    "title": "Finland Has 50,000+ Survival Shelters  #FinlandBunkers #CivilDefense #ShelterNetwork",
+    "views": 4900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nA4nstZn1JI"
+   },
+   {
+    "id": "55btRpFA4XQ",
+    "title": "Why America Fails in a Zombie Apocalypse 🇺🇸 #ZombieOutbreak #USASurvival #ApocalypseUSA",
+    "views": 5600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=55btRpFA4XQ"
+   },
+   {
+    "id": "4hRacz3KHsY",
+    "title": "Chile Is a Natural Zombie Fortress 🇨🇱 #ChileSurvival #ZombieGeography #AndesDefense",
+    "views": 3400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4hRacz3KHsY"
+   },
+   {
+    "id": "FHWuL7qvdAs",
+    "title": "The Ultimate Zombie Apocalypse Base Revealed ⚡ #ZombieFortress #HydroelectricDam #ApocalypseSurvival",
+    "views": 9800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FHWuL7qvdAs"
+   },
+   {
+    "id": "E0GdCHkKrCQ",
+    "title": "Why Medieval Monasteries Beat Military Bases 🏰 #ZombieApocalypse #MedievalFortress #ZombieBase",
+    "views": 3200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=E0GdCHkKrCQ"
+   },
+   {
+    "id": "2B8DC1HshWU",
+    "title": "Your Zombie Base Could Become a Coffin 💀 #ZombieSurvival #ApocalypseBase #SurvivalMistakes",
+    "views": 15000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2B8DC1HshWU"
+   },
+   {
+    "id": "vA33NxfJh84",
+    "title": "Two Radio Signals. Which One Do You Trust? #SurvivalStory #NuclearFallout #Bunker",
+    "views": 336,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vA33NxfJh84"
+   },
+   {
+    "id": "Ap7CNnu8qp4",
+    "title": "The Deadly Truth About Bunker Survival #SurvivalFacts #DoomsdayBunker #SHTF",
+    "views": 183,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ap7CNnu8qp4"
+   },
+   {
+    "id": "yyGTnWS3_eQ",
+    "title": "Something Is Inside the Bunker Vent… #BunkerSurvival #Underground #Apocalypse",
+    "views": 281,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yyGTnWS3_eQ"
+   },
+   {
+    "id": "Ivz3iiJtzSk",
+    "title": "Why Farms Fail After SHTF #SHTF #Survival #shortstory",
+    "views": 157,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ivz3iiJtzSk"
+   },
+   {
+    "id": "QXEbvYokmn8",
+    "title": "Alaska Is a Survival Trap? #SHTF #Prepping #Shorts",
+    "views": 146,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=QXEbvYokmn8"
+   },
+   {
+    "id": "JQIH7L2U5sw",
+    "title": "Why Texas Could Fail After SHTF #SHTF #Survival #Shorts",
+    "views": 145,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JQIH7L2U5sw"
+   },
+   {
+    "id": "ApSqSe1nZrU",
+    "title": "She Might Be Infected… Would You Trust Her?  #ZombieApocalypse #Infected #shortstory",
+    "views": 250,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ApSqSe1nZrU"
+   },
+   {
+    "id": "722irIw3vck",
+    "title": "Your First Zombie Survival Mistake Could Kill You!  #ZombieSurvival #Apocalypse #Shorts",
+    "views": 97,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=722irIw3vck"
+   },
+   {
+    "id": "VogrISJQIRc",
+    "title": "The First Day of a Zombie Apocalypse Is Terrifying! 🧟 #ZombieApocalypse #DayOne #Shorts",
+    "views": 144,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VogrISJQIRc"
+   },
+   {
+    "id": "xCD75TzkqRY",
+    "title": "Don't Open the Door During a Zombie Apocalypse!  #zombieapocalypse  #ZombieSurvival #shortsfeed",
+    "views": 216,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xCD75TzkqRY"
+   },
+   {
+    "id": "XjDRNEF6l0Y",
+    "title": "Zombies Can't Reach This City? #ZombieApocalypse #Alaska #Shorts",
+    "views": 113,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XjDRNEF6l0Y"
+   },
+   {
+    "id": "7z-8ONNtCqA",
+    "title": "Houston's Zombie Apocalypse Trap  #ZombieApocalypse #Survival #Shorts",
+    "views": 49,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7z-8ONNtCqA"
+   },
+   {
+    "id": "SybfIWnvj3Y",
+    "title": "NYC Is a Death Trap in a Zombie Apocalypse  #ZombieApocalypse #NYC #Shorts",
+    "views": 119,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=SybfIWnvj3Y"
+   },
+   {
+    "id": "YEU95qgEhQs",
+    "title": "Iceland's BIG Apocalypse Problem 🇮🇸 #Shorts #Survival #SHTF",
+    "views": 59,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YEU95qgEhQs"
+   },
+   {
+    "id": "fy8guohTXvw",
+    "title": "Alaska Is an Apocalypse Trap!   #SurvivalTips  #zombieapocalypse #zombiesurvival",
+    "views": 64,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fy8guohTXvw"
+   },
+   {
+    "id": "PP4lfFM7Vro",
+    "title": "Your $500,000 Bunker Could Kill You  #Survival #SHTF #zombieapocalypse",
+    "views": 114,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PP4lfFM7Vro"
+   },
+   {
+    "id": "StfWvLfbagU",
+    "title": "The Biggest Problem With Zombie Islands! #Shorts #ZombieApocalypse #Survival",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=StfWvLfbagU"
+   },
+   {
+    "id": "ahAYUx403mE",
+    "title": "The Safest Zombie Base Is Actually a Trap! #Shorts #Zombies #Survival",
+    "views": 7100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ahAYUx403mE"
+   },
+   {
+    "id": "jXGLI41-oWU",
+    "title": "Why Skyscrapers Are Zombie Death Traps! #Shorts #ZombieApocalypse #Survival",
+    "views": 1900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jXGLI41-oWU"
+   },
+   {
+    "id": "yina4r-eqg4",
+    "title": "Why Treehouses Fail in a Zombie Apocalypse #ZombieApocalypse #ZombieSurvival #Treehouse",
+    "views": 247,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yina4r-eqg4"
+   },
+   {
+    "id": "pMKnoNco_w8",
+    "title": "The Deadly Problem With Zombie Bunkers 💀#ZombieApocalypse #ZombieBunker #ZombieSurvival",
+    "views": 4600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pMKnoNco_w8"
+   },
+   {
+    "id": "-foCwmP60Eo",
+    "title": "Why a $20M Mansion Could Get You Killed #ZombieApocalypse #ZombieSurvival #SurvivalTips",
+    "views": 3900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-foCwmP60Eo"
+   },
+   {
+    "id": "ZrhxP58w6Bw",
+    "title": "The monster truck apocalypse trap",
+    "views": 2600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZrhxP58w6Bw"
+   },
+   {
+    "id": "RGtBawHw5kc",
+    "title": "The ultimate apocalypse armor",
+    "views": 4200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RGtBawHw5kc"
+   },
+   {
+    "id": "PSZotFuufxQ",
+    "title": "The blister that gets you killed",
+    "views": 3100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PSZotFuufxQ"
+   },
+   {
+    "id": "UKDLvpWrAE4",
+    "title": "Why you wont survive the apocalypse",
+    "views": 2700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=UKDLvpWrAE4"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 7,
+  "outliers_3x": 4,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": null,
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Species | Documenting AGI",
+  "channel_id": "UCEENWVBdvDy-QWfuQoXC9HQ",
+  "handle": "@AISpecies",
+  "url": "https://www.youtube.com/channel/UCEENWVBdvDy-QWfuQoXC9HQ",
+  "videos_sampled": 16,
+  "median_views": 21500,
+  "average_views": 41500,
+  "cv": 1.47,
+  "max_views": 270000,
+  "subscribers": 475000,
+  "reach_avg_views_per_sub": 0.09,
+  "reach_median_views_per_sub": 0.05,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "outliers": [
+   {
+    "id": "nG9djgxJ5rE",
+    "title": "Enslaved AI God Is The Only Good Future",
+    "views": 270000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nG9djgxJ5rE",
+    "neighbour_ratio": 12.86
+   },
+   {
+    "id": "ZlLqozeVj2o",
+    "title": "How could an AI, actually, take over the world? #agi #chatgpt",
+    "views": 71000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZlLqozeVj2o",
+    "neighbour_ratio": 3.38
+   },
+   {
+    "id": "P7irp22uy5M",
+    "title": "Why not just unplug a rogue AI?",
+    "views": 49000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=P7irp22uy5M",
+    "neighbour_ratio": 2.33
+   }
+  ],
+  "videos": [
+   {
+    "id": "GNomXRillaA",
+    "title": "Thousands Of AI Attacked Another Company",
+    "views": 8000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GNomXRillaA"
+   },
+   {
+    "id": "a3yr99QuqKI",
+    "title": "AI Already Escaped The Lab",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=a3yr99QuqKI"
+   },
+   {
+    "id": "XXfsALtXTBA",
+    "title": "Researchers Put AI Inside Video Games",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XXfsALtXTBA"
+   },
+   {
+    "id": "Q_44C-W_gNA",
+    "title": "AI Will Enslave Us As Pets If We're Lucky",
+    "views": 27000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Q_44C-W_gNA"
+   },
+   {
+    "id": "gaDPER7FW6s",
+    "title": "Why You Can't Escape AI",
+    "views": 42000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gaDPER7FW6s"
+   },
+   {
+    "id": "nG9djgxJ5rE",
+    "title": "Enslaved AI God Is The Only Good Future",
+    "views": 270000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nG9djgxJ5rE"
+   },
+   {
+    "id": "SpkGHVl7Fmk",
+    "title": "Why Would AI Respect Our Rights?",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=SpkGHVl7Fmk"
+   },
+   {
+    "id": "D-GnqVOWDc4",
+    "title": "MIT Simulated AI Civilization In Minecraft",
+    "views": 21000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=D-GnqVOWDc4"
+   },
+   {
+    "id": "o1AurawwIuk",
+    "title": "AI Scarier Than Nukes",
+    "views": 16000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=o1AurawwIuk"
+   },
+   {
+    "id": "Lekn_taxaPU",
+    "title": "AI Extinction 100x More Likely Than Nuclear War",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Lekn_taxaPU"
+   },
+   {
+    "id": "mtmzW6DKXFg",
+    "title": "Why AI Will Treat Us Like Insects",
+    "views": 21000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=mtmzW6DKXFg"
+   },
+   {
+    "id": "lZQA4J1Pw7U",
+    "title": "AI Scientists Worry They Might Kill Everyone",
+    "views": 9000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lZQA4J1Pw7U"
+   },
+   {
+    "id": "Yx_gOlwET1c",
+    "title": "You Have No Idea How Scared AI CEOs are of Human Extinction",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Yx_gOlwET1c"
+   },
+   {
+    "id": "fOxQXrUlUpU",
+    "title": "Humans Are Building The Next Apex Species",
+    "views": 21000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fOxQXrUlUpU"
+   },
+   {
+    "id": "ZlLqozeVj2o",
+    "title": "How could an AI, actually, take over the world? #agi #chatgpt",
+    "views": 71000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZlLqozeVj2o"
+   },
+   {
+    "id": "P7irp22uy5M",
+    "title": "Why not just unplug a rogue AI?",
+    "views": 49000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=P7irp22uy5M"
+   }
+  ],
+  "age_months": 32.5,
+  "outliers_2x": 3,
+  "outliers_3x": 2,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20240316",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Galactic Highway",
+  "channel_id": "UCyXAbzVT0HzkuhntnxaP1Ow",
+  "handle": "@galactichighway3000",
+  "url": "https://www.youtube.com/channel/UCyXAbzVT0HzkuhntnxaP1Ow",
+  "videos_sampled": 19,
+  "median_views": 3000,
+  "average_views": 5529,
+  "cv": 1.2,
+  "max_views": 30000,
+  "subscribers": 100000,
+  "reach_avg_views_per_sub": 0.06,
+  "reach_median_views_per_sub": 0.03,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "outliers": [
+   {
+    "id": "pQ2ihBjxsz8",
+    "title": "WWZ SURVIVAL ? #wwz #zombie #scary #lore #galactichighway",
+    "views": 7800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pQ2ihBjxsz8",
+    "neighbour_ratio": 4.88
+   }
+  ],
+  "videos": [
+   {
+    "id": "yXpJFgUb0dg",
+    "title": "It Knocked Back… (Bunker Survival Part 2) Full video on the channel 🪐 #bunker #survival #horror",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yXpJFgUb0dg"
+   },
+   {
+    "id": "bcAV4SjGdaI",
+    "title": "@galactichighway3000 is my ONLY official account. Report fakes! #galactichighway3000 #orangehatguy",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bcAV4SjGdaI"
+   },
+   {
+    "id": "_P-pg2kSWNg",
+    "title": "How To Survive In A Bunker For 1 Year. Full Video On The Channel ! #bunker #survival #fallout",
+    "views": 30000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_P-pg2kSWNg"
+   },
+   {
+    "id": "MgAhd5I_shw",
+    "title": "Open Any Can Without a Can Opener (full video on the channel). #survival #educational #grid #down",
+    "views": 6500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MgAhd5I_shw"
+   },
+   {
+    "id": "90VM2Uozhyk",
+    "title": "How To Survive When The Grid Goes Down #survival #grid #down #tips",
+    "views": 7100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=90VM2Uozhyk"
+   },
+   {
+    "id": "sTx_ppo3QPk",
+    "title": "The Shepherd: How It Started, How It Ended. #chainsaw #robot #apocalypse #creepy",
+    "views": 6700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sTx_ppo3QPk"
+   },
+   {
+    "id": "9Idtum3NlJw",
+    "title": "Best weapons to destroy a shepherd ? #survival #chainsaw #robot #creepy",
+    "views": 4800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9Idtum3NlJw"
+   },
+   {
+    "id": "Wbevjk-4_Is",
+    "title": "How To Survive The Shepherd ? #chainsaw #robot #centar #evil #creepy",
+    "views": 5500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Wbevjk-4_Is"
+   },
+   {
+    "id": "9LJelgK4hpg",
+    "title": "Kelly Kentucky 1955 Alien Encounter #aliens #ufoキャッチャー #creepy #encounter",
+    "views": 3000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9LJelgK4hpg"
+   },
+   {
+    "id": "Q7ZcFfAAlYo",
+    "title": "5 Alien Encounters Nobody Can Explain #alien #aliens #paranormal #ufoキャッチャー",
+    "views": 2400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Q7ZcFfAAlYo"
+   },
+   {
+    "id": "B_pIqdGRGwY",
+    "title": "Deepest underwater animals ? #educational #deepsea #life #animals #squid",
+    "views": 805,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=B_pIqdGRGwY"
+   },
+   {
+    "id": "nVbcMgBCrVc",
+    "title": "Best Homemade Zombie Survival Weapons ? #zombie #survival #weapons #lore #apocalypse ￼",
+    "views": 2400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nVbcMgBCrVc"
+   },
+   {
+    "id": "pQ2ihBjxsz8",
+    "title": "WWZ SURVIVAL ? #wwz #zombie #scary #lore #galactichighway",
+    "views": 7800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pQ2ihBjxsz8"
+   },
+   {
+    "id": "c0zhCH-gn5s",
+    "title": "History of inbred royalty? #history #educational #galactichighway #shocking",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=c0zhCH-gn5s"
+   },
+   {
+    "id": "lv6Lsvd5tbU",
+    "title": "The Dancing plague of 1518 #history #education #medieval #dance",
+    "views": 543,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lv6Lsvd5tbU"
+   },
+   {
+    "id": "JnG6hpBR_XM",
+    "title": "Craziest ancient roman emperors Part 2 #history #rome #ancient #educational",
+    "views": 1500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JnG6hpBR_XM"
+   },
+   {
+    "id": "HqdTIfMg4A4",
+    "title": "The life of Sporus #roman #history #educational #stories #galactichighway",
+    "views": 1100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HqdTIfMg4A4"
+   },
+   {
+    "id": "3XVSip10q4A",
+    "title": "Reptilian bipedal beings living in Antarctica? #reptile #agartha #lore #creepy",
+    "views": 504,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=3XVSip10q4A"
+   },
+   {
+    "id": "0qg1NTQ_0_A",
+    "title": "Surviving nuclear war ? #nuclear #war #survival #educational",
+    "views": 715,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0qg1NTQ_0_A"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 1,
+  "outliers_3x": 1,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": null,
+  "total_long_videos": null
+ }
+]

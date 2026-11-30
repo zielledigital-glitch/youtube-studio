@@ -3,12 +3,20 @@
 Research workspace for choosing a niche for a **faceless animated YouTube channel** (3D,
 stories, curiosities, science, mysteries, visual explainers, or whatever the data shows).
 
-## Current phase: research tooling only
-- The research tool is built and tested. **Do not create a channel, write scripts or produce
-  videos** until the user explicitly starts that phase.
+## Current phase: niche and concept research DONE; next is studio infrastructure
+- Niche and concept research is finished (three stages, see `research/STATUS.md`): full niche run,
+  competitive intelligence on three niches, and stage 3 with a 42-concept ranking. All 42 concepts, all
+  video ideas, raw data, sources and reports stay in the repo and stay in play.
+- **Next stage:** build the technical and creative infrastructure of the AI animation studio (skills,
+  free tools, agents, pipeline, small neutral tests). It starts only when the user asks for it.
+- **Do not create a channel, publish anything or produce an official episode** until the user approves
+  a concept and a creative direction. The user has not chosen a concept.
 - Do not start a new research run unless the user asks for one.
-- Next step when the user asks: a full run of `youtube-niche-finder-free` with the complete seed list
-  (`.claude/skills/youtube-niche-finder-free/references/seed-queries.md`), not just the 3 test niches.
+- The user's current preferences (not final, other concepts stay in play): One Shift, Fork in History,
+  animated psychological horror, twist-ending stories, fictional mysteries, Night Shift Logs, Wrong Century,
+  Rules of the Place, The Last Archivist.
+- Never change scores in `research/runs/2026-11-30-stories/concepts_scores.tsv` or `ranking.md` to favor
+  these preferences. The ranking is a judgment score set before the preferences were recorded.
 
 ## Start of every session
 1. `bash scripts/setup.sh` - installs or upgrades yt-dlp, pytrends and Pillow, then runs the gate
@@ -50,6 +58,7 @@ permissions, unless the user explicitly asks.
 | `reference/tubelab-research-skills/` | TubeLabHQ/youtube-research-skills (MIT), read-only source of the method |
 | `research/runs/YYYY-MM-DD/` | One folder per research run: raw data, profiles, scores, report |
 | `research/STATUS.md` | Checkpoint: what is done, what is open, next action |
+| `research/runs/*/POLICY*.md` | Official YouTube rules read (monetization, AI, inauthentic/reused, violence, kids) |
 | `templates/voice.md` | Voice profile template used by the yt-* skills |
 | `scripts/setup.sh` | Tool install / upgrade + tests |
 
@@ -59,5 +68,9 @@ permissions, unless the user explicitly asks.
 - Google Trends via pytrends often returns 429 from cloud IPs. Retry later or read
   trends.google.com by hand; never guess a direction.
 - TubeLab `get_channel` responses are ~75K characters and get saved to a file: parse, never echo.
+- yt-dlp search cannot isolate Shorts; Shorts are measured with `channel_profile.py --tab shorts` on
+  channels found by search.
+- Public RSS (`https://www.youtube.com/feeds/videos.xml?channel_id=...`) gives the last 15 upload dates
+  without the bot check; use it for cadence and as a date fallback.
 - Run `python3 .claude/skills/youtube-niche-finder-free/tests/test_gates.py` after editing
   `score_niche.py`. Every gate must PASS.
