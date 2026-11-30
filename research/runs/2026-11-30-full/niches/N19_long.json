@@ -1,0 +1,16 @@
+{
+ "niche": "3D crash and disaster reconstructions",
+ "format": "3D crash and disaster reconstructions",
+ "language": "en",
+ "profiles": "N19_long_profiles.json",
+ "money": "N19_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "plane crash",
+ "channels_from_relevance_search": 9,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: adult aviation/safety. difficulty 4: 3D aircraft scenes + research. risk medium: recent real victims (tragedy)."
+ }
+}

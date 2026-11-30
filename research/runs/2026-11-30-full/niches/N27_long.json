@@ -1,0 +1,16 @@
+{
+ "niche": "3D animal comparisons and facts",
+ "format": "3D animal comparisons and facts",
+ "language": "en",
+ "profiles": "N27_long_profiles.json",
+ "money": "N27_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "animal facts",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: kid appeal. difficulty 3: reused 3D creature comparisons. risk medium: made-for-kids risk."
+ }
+}

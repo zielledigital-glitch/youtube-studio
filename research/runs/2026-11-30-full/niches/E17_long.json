@@ -1,0 +1,16 @@
+{
+ "niche": "mitología e historia animada (ES)",
+ "format": "mitología e historia animada (ES)",
+ "language": "es",
+ "profiles": "E17_long_profiles.json",
+ "money": "E17_long_money.json",
+ "trends": "../raw/trends_es.json",
+ "trend_term": "historia",
+ "channels_from_relevance_search": 3,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult history/mythology. difficulty 3. risk low."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "niche": "corpo humano 3D (PT) [SHORTS]",
+ "format": "corpo humano 3D (PT)",
+ "language": "pt",
+ "profiles": "P02_short_profiles.json",
+ "money": "P02_short_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "curiosidades",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: anatomy curiosity. difficulty 4: 3D. risk medium: medical claims."
+ }
+}

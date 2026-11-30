@@ -1,0 +1,531 @@
+[
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Zack D. Films",
+  "channel_id": "UCvz84_Q0BbvZThy75mbd-Dg",
+  "handle": "@zackdfilms",
+  "url": "https://www.youtube.com/channel/UCvz84_Q0BbvZThy75mbd-Dg",
+  "videos_sampled": 60,
+  "median_views": 5050000,
+  "average_views": 6713066,
+  "cv": 0.75,
+  "max_views": 26000000,
+  "subscribers": 29900000,
+  "reach_avg_views_per_sub": 0.22,
+  "reach_median_views_per_sub": 0.17,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.58,
+  "outliers": [
+   {
+    "id": "XlN1Ms4T6NU",
+    "title": "The Stray Bullet That Changed Direction 😰",
+    "views": 26000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XlN1Ms4T6NU",
+    "neighbour_ratio": 5.65
+   },
+   {
+    "id": "ZQnJl6rQs50",
+    "title": "The Potter And The Mug 🤔 (fable)",
+    "views": 26000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZQnJl6rQs50",
+    "neighbour_ratio": 4.19
+   },
+   {
+    "id": "buxxsDdLtP8",
+    "title": "The Elephant That Walked Up To A Vet 😮",
+    "views": 16000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=buxxsDdLtP8",
+    "neighbour_ratio": 3.14
+   },
+   {
+    "id": "wavxRZZNgaQ",
+    "title": "How To Sneak Thanksgiving Into A Movie Theater 🤔",
+    "views": 16000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wavxRZZNgaQ",
+    "neighbour_ratio": 3.02
+   },
+   {
+    "id": "2ll9ClpJ3x8",
+    "title": "How Mouth Breathing Can Change Your Face 😬",
+    "views": 17000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2ll9ClpJ3x8",
+    "neighbour_ratio": 2.79
+   },
+   {
+    "id": "a2nLHF3vF0k",
+    "title": "Trapped In A Car With No Brakes 😱",
+    "views": 8700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=a2nLHF3vF0k",
+    "neighbour_ratio": 2.49
+   },
+   {
+    "id": "fhpFTshEXAc",
+    "title": "Turning Your Finger Into A Gun 😨",
+    "views": 13000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fhpFTshEXAc",
+    "neighbour_ratio": 2.45
+   },
+   {
+    "id": "8R9-se0PJmQ",
+    "title": "Why Revolving Doors Have Side Doors 🤔",
+    "views": 9900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8R9-se0PJmQ",
+    "neighbour_ratio": 2.15
+   },
+   {
+    "id": "RwYfQpbhpi0",
+    "title": "How To Cut A Bagel Into Linked Halves 🤔",
+    "views": 9300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RwYfQpbhpi0",
+    "neighbour_ratio": 2.02
+   }
+  ],
+  "videos": [
+   {
+    "id": "AGxMWqexnIc",
+    "title": "The Reflection 😨 (fiction)",
+    "views": 484000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AGxMWqexnIc"
+   },
+   {
+    "id": "JP9am9UYRUo",
+    "title": "Why Half-Done Tasks Stay In Your Mind 😮",
+    "views": 1100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JP9am9UYRUo"
+   },
+   {
+    "id": "YB79U9rIeqc",
+    "title": "How Deflation Traps The Economy 😟",
+    "views": 4900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YB79U9rIeqc"
+   },
+   {
+    "id": "HxXAdJ8cs58",
+    "title": "Stephen Hawking’s Party For Time Travelers 😮",
+    "views": 3000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HxXAdJ8cs58"
+   },
+   {
+    "id": "he_E1qVOgtg",
+    "title": "How Far Could Your DNA Stretch? 🤯",
+    "views": 5000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=he_E1qVOgtg"
+   },
+   {
+    "id": "TFApf2r7wY0",
+    "title": "He Faked A Robbery To Propose 😉",
+    "views": 1800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TFApf2r7wY0"
+   },
+   {
+    "id": "eElZvNR8kuk",
+    "title": "How Microwaves Work 🤔",
+    "views": 2700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=eElZvNR8kuk"
+   },
+   {
+    "id": "W7YZuxs3psk",
+    "title": "How Gamers Ruined A Virtual Funeral 😢",
+    "views": 3800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=W7YZuxs3psk"
+   },
+   {
+    "id": "a2nLHF3vF0k",
+    "title": "Trapped In A Car With No Brakes 😱",
+    "views": 8700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=a2nLHF3vF0k"
+   },
+   {
+    "id": "p_Sw0ZGn_rw",
+    "title": "How Your Eyes Trick You Into Eating More 🤨",
+    "views": 2300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=p_Sw0ZGn_rw"
+   },
+   {
+    "id": "ZnwD43n3G2s",
+    "title": "The Dog That Didn't Growl 🤐 (murder mystery)",
+    "views": 5300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZnwD43n3G2s"
+   },
+   {
+    "id": "ZDO3Ua21xds",
+    "title": "How The Cheerleader Effect Works 😮",
+    "views": 3200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZDO3Ua21xds"
+   },
+   {
+    "id": "8R9-se0PJmQ",
+    "title": "Why Revolving Doors Have Side Doors 🤔",
+    "views": 9900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8R9-se0PJmQ"
+   },
+   {
+    "id": "XlN1Ms4T6NU",
+    "title": "The Stray Bullet That Changed Direction 😰",
+    "views": 26000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XlN1Ms4T6NU"
+   },
+   {
+    "id": "RwYfQpbhpi0",
+    "title": "How To Cut A Bagel Into Linked Halves 🤔",
+    "views": 9300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RwYfQpbhpi0"
+   },
+   {
+    "id": "1Tdmv3pWopU",
+    "title": "Artist Puts Golden Horseshoes On A Flea 🧐",
+    "views": 4600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1Tdmv3pWopU"
+   },
+   {
+    "id": "2QIBEpASFJQ",
+    "title": "How A Cold War Spy Hid His Camera 😮",
+    "views": 3300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2QIBEpASFJQ"
+   },
+   {
+    "id": "IBstPhjKTJs",
+    "title": "The Kangaroo Pouch ☺️ (patent pending)",
+    "views": 4600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=IBstPhjKTJs"
+   },
+   {
+    "id": "UjhTobLcDio",
+    "title": "Baseball Hired A 3-Foot-7 Batter 😮",
+    "views": 4400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=UjhTobLcDio"
+   },
+   {
+    "id": "ZQob0-WKtR0",
+    "title": "Creating A Lamp Using A Balloon 😮",
+    "views": 8600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZQob0-WKtR0"
+   },
+   {
+    "id": "COyHk-qhq8k",
+    "title": "The Turkey That Woke Up In The Fridge 😬",
+    "views": 4700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=COyHk-qhq8k"
+   },
+   {
+    "id": "wavxRZZNgaQ",
+    "title": "How To Sneak Thanksgiving Into A Movie Theater 🤔",
+    "views": 16000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wavxRZZNgaQ"
+   },
+   {
+    "id": "9k_UeVDf-0Y",
+    "title": "Why Ducks Sleep With One Eye Open 🤨",
+    "views": 8300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9k_UeVDf-0Y"
+   },
+   {
+    "id": "ZNoPrmtfgkw",
+    "title": "Two Boys Get Trapped In Wet Sand 😨",
+    "views": 6500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZNoPrmtfgkw"
+   },
+   {
+    "id": "GkDxDD3Apn4",
+    "title": "How Old Drive-Through Banks Worked 🤔",
+    "views": 5900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GkDxDD3Apn4"
+   },
+   {
+    "id": "ZQnJl6rQs50",
+    "title": "The Potter And The Mug 🤔 (fable)",
+    "views": 26000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZQnJl6rQs50"
+   },
+   {
+    "id": "-ylPOVJJvws",
+    "title": "How Spies Listen Through A Light Bulb 😮",
+    "views": 3200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-ylPOVJJvws"
+   },
+   {
+    "id": "fhB5a9iUpQY",
+    "title": "Researchers Discovered Crows Can Count 😮",
+    "views": 11000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fhB5a9iUpQY"
+   },
+   {
+    "id": "obgIrhxv4bs",
+    "title": "The Best Way To Make Mac And Cheese 🤤",
+    "views": 9200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=obgIrhxv4bs"
+   },
+   {
+    "id": "TdGDRyh_OQU",
+    "title": "Caregiver Took A Patient’s House For $5 🤨",
+    "views": 3300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TdGDRyh_OQU"
+   },
+   {
+    "id": "FbJsxhgeDyU",
+    "title": "How Electricity Reveals Hidden Fingerprints 😮",
+    "views": 2100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FbJsxhgeDyU"
+   },
+   {
+    "id": "4_lgpy787Lc",
+    "title": "Rat Chews Off Hibernating Tortoise’s Legs 😟",
+    "views": 9200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4_lgpy787Lc"
+   },
+   {
+    "id": "xwbMYkN3YO4",
+    "title": "She Found A Bomb Under Her Bed 😱",
+    "views": 5100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xwbMYkN3YO4"
+   },
+   {
+    "id": "obfPsvB-A9U",
+    "title": "How To Solve The Ten Penny Puzzle 🤔",
+    "views": 4600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=obfPsvB-A9U"
+   },
+   {
+    "id": "4fp5vMtRZuE",
+    "title": "The Boy And The Farm 😨 (fiction)",
+    "views": 6500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4fp5vMtRZuE"
+   },
+   {
+    "id": "ofLgYMeZIEQ",
+    "title": "Weird Gadgets That Got Patented 🤯",
+    "views": 10000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ofLgYMeZIEQ"
+   },
+   {
+    "id": "svklOGGaIoY",
+    "title": "Skydiver Knocked Unconscious Midair 😨",
+    "views": 4400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=svklOGGaIoY"
+   },
+   {
+    "id": "3V9auyYJP1s",
+    "title": "Could A Banana Peel Make A Car Spin? 🤔",
+    "views": 5700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=3V9auyYJP1s"
+   },
+   {
+    "id": "JvDSzyOQOew",
+    "title": "Artist Drills 45,863 Holes In An Egg 😮",
+    "views": 7900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JvDSzyOQOew"
+   },
+   {
+    "id": "2ll9ClpJ3x8",
+    "title": "How Mouth Breathing Can Change Your Face 😬",
+    "views": 17000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2ll9ClpJ3x8"
+   },
+   {
+    "id": "hAO06IPCgco",
+    "title": "She Was Trapped Underground For 3 Days 😵",
+    "views": 3800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=hAO06IPCgco"
+   },
+   {
+    "id": "buxxsDdLtP8",
+    "title": "The Elephant That Walked Up To A Vet 😮",
+    "views": 16000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=buxxsDdLtP8"
+   },
+   {
+    "id": "GuP6yLaeTr4",
+    "title": "How Bad Situations Slowly Exhaust You 😵",
+    "views": 2700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GuP6yLaeTr4"
+   },
+   {
+    "id": "9vhvXAM6xEs",
+    "title": "She Pretended To Be A 9/11 Survivor 🤨",
+    "views": 8300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9vhvXAM6xEs"
+   },
+   {
+    "id": "HRz5dffu4hY",
+    "title": "The New Android 🤖 (fiction)",
+    "views": 4900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HRz5dffu4hY"
+   },
+   {
+    "id": "i7XPsNKTbpM",
+    "title": "His Podium Celebration Ended His Race 😣",
+    "views": 2700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=i7XPsNKTbpM"
+   },
+   {
+    "id": "NAayFUMhVSI",
+    "title": "Researcher Uses Ants To Make Yogurt 🤢",
+    "views": 5300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=NAayFUMhVSI"
+   },
+   {
+    "id": "G6FBnH5ggQs",
+    "title": "Ancestry DNA Exposed Grandma’s Secret 😱",
+    "views": 5300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=G6FBnH5ggQs"
+   },
+   {
+    "id": "gpZstBrMiF0",
+    "title": "Dumping Yellowstone’s Magma On NYC 🤯",
+    "views": 6300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gpZstBrMiF0"
+   },
+   {
+    "id": "TLmmiI1CiaA",
+    "title": "Orangutan Nearly Drowns Getting Food 😥",
+    "views": 8400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TLmmiI1CiaA"
+   },
+   {
+    "id": "qOweqqb79KI",
+    "title": "How An Etch A Sketch Works 🤔",
+    "views": 3100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qOweqqb79KI"
+   },
+   {
+    "id": "fhpFTshEXAc",
+    "title": "Turning Your Finger Into A Gun 😨",
+    "views": 13000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fhpFTshEXAc"
+   },
+   {
+    "id": "AMlsGz_YJD8",
+    "title": "The Tsunami Baby Claimed By Nine Families 🤨",
+    "views": 9600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AMlsGz_YJD8"
+   },
+   {
+    "id": "k_d7SwESXhk",
+    "title": "How To Make Sea Salt At Home 🤔",
+    "views": 2900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=k_d7SwESXhk"
+   },
+   {
+    "id": "GEvgMF9j5Xc",
+    "title": "The Firefighter Who Never Gave Up 😢",
+    "views": 4900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GEvgMF9j5Xc"
+   },
+   {
+    "id": "jORaARvCJrI",
+    "title": "How An Echo Chamber Works 🤔",
+    "views": 3400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jORaARvCJrI"
+   },
+   {
+    "id": "BpZE5qKWjuk",
+    "title": "How A Corked Baseball Bat Works 🤔",
+    "views": 5300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BpZE5qKWjuk"
+   },
+   {
+    "id": "_uJidVIQmIA",
+    "title": "He Found Skeletons In His New House 😱",
+    "views": 4700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_uJidVIQmIA"
+   },
+   {
+    "id": "Zsr6EQdWNjA",
+    "title": "When You Should Replace Your Toothbrush 🤔",
+    "views": 8100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Zsr6EQdWNjA"
+   },
+   {
+    "id": "bL-1U7weMUg",
+    "title": "Bork In GTA 🦖",
+    "views": 4500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bL-1U7weMUg"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 9,
+  "outliers_3x": 4,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  }
+ }
+]

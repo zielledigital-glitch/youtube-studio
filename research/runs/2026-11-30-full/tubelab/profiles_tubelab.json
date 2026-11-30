@@ -1,0 +1,2621 @@
+[
+ {
+  "source": "TubeLab get_channel (free read)",
+  "channel": "Mr Space Explainer",
+  "channel_id": "UCc7IMfnTzHqqOAr3VLHVsXw",
+  "handle": "@MrSpaceExplainer",
+  "url": "https://www.youtube.com/channel/UCc7IMfnTzHqqOAr3VLHVsXw",
+  "videos_sampled": 96,
+  "median_views": 24500,
+  "average_views": 57861,
+  "cv": 2.0,
+  "max_views": 1000000,
+  "subscribers": 24800,
+  "reach_avg_views_per_sub": 2.33,
+  "reach_median_views_per_sub": 0.99,
+  "median_duration_s": 1490,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.63,
+  "total_long_videos": 98,
+  "newest_upload": "2026-11-29",
+  "tubelab_positive_outliers": 11,
+  "tubelab_views_monthly_estimate": 3006000,
+  "outliers": [
+   {
+    "id": "IL78q6ByKLY",
+    "title": "8 Terrifying Theories About What Exists Outside of The Universe",
+    "views": 123000,
+    "duration": 743,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 2.13,
+    "url": "https://www.youtube.com/watch?v=IL78q6ByKLY",
+    "neighbour_ratio": 377.3
+   },
+   {
+    "id": "iDTjfQoNCUc",
+    "title": "9 Terrifying Physics Paradoxes Scientists Still Can't Explain",
+    "views": 25000,
+    "duration": 723,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.43,
+    "url": "https://www.youtube.com/watch?v=iDTjfQoNCUc",
+    "neighbour_ratio": 78.62
+   },
+   {
+    "id": "oW9Htt_QSXw",
+    "title": "The 9 Scariest Space Theories Ever",
+    "views": 13000,
+    "duration": 796,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.22,
+    "url": "https://www.youtube.com/watch?v=oW9Htt_QSXw",
+    "neighbour_ratio": 38.92
+   },
+   {
+    "id": "juiOcTha8pA",
+    "title": "The Most Horrifying Distances In Space Human Brain Still Can’t Process",
+    "views": 306000,
+    "duration": 1326,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 5.29,
+    "url": "https://www.youtube.com/watch?v=juiOcTha8pA",
+    "neighbour_ratio": 18.0
+   },
+   {
+    "id": "OMK_9AnQG2g",
+    "title": "Every Law Of Physics Finally Explained Like You're 5",
+    "views": 1000000,
+    "duration": 2217,
+    "published_estimate": "2026-11-09",
+    "tubelab_ratio": 17.28,
+    "url": "https://www.youtube.com/watch?v=OMK_9AnQG2g",
+    "neighbour_ratio": 17.24
+   },
+   {
+    "id": "zMQzu7hjQ3k",
+    "title": "The Most Disturbing Theories Ever Explained",
+    "views": 196000,
+    "duration": 1193,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 3.39,
+    "url": "https://www.youtube.com/watch?v=zMQzu7hjQ3k",
+    "neighbour_ratio": 15.68
+   },
+   {
+    "id": "ykHd_gEfylY",
+    "title": "Space Discoveries Science Still Can’t Explain",
+    "views": 9000,
+    "duration": 1312,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.16,
+    "url": "https://www.youtube.com/watch?v=ykHd_gEfylY",
+    "neighbour_ratio": 13.92
+   },
+   {
+    "id": "J_sbll6yPO4",
+    "title": "Every Physics Paradox Explained Like You're 5",
+    "views": 202000,
+    "duration": 1583,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 3.49,
+    "url": "https://www.youtube.com/watch?v=J_sbll6yPO4",
+    "neighbour_ratio": 8.78
+   },
+   {
+    "id": "fLa1Gb3dDnc",
+    "title": "The Most Disturbing Theories Ever Explained (Pt. 2)",
+    "views": 57000,
+    "duration": 1190,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.99,
+    "url": "https://www.youtube.com/watch?v=fLa1Gb3dDnc",
+    "neighbour_ratio": 8.64
+   },
+   {
+    "id": "n-N5ALMmf4g",
+    "title": "The Most Horrifying Timescales In History The Human Brain Still Can't Process",
+    "views": 266000,
+    "duration": 1241,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 4.6,
+    "url": "https://www.youtube.com/watch?v=n-N5ALMmf4g",
+    "neighbour_ratio": 8.31
+   },
+   {
+    "id": "zQKHvtu-wb8",
+    "title": "Every Dimension Explained Like You're 5",
+    "views": 192000,
+    "duration": 1716,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 3.32,
+    "url": "https://www.youtube.com/watch?v=zQKHvtu-wb8",
+    "neighbour_ratio": 8.17
+   },
+   {
+    "id": "0NfEW4zO3V4",
+    "title": "The Most Complex Physics Theories Explained Like You're 5",
+    "views": 230000,
+    "duration": 1957,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 3.98,
+    "url": "https://www.youtube.com/watch?v=0NfEW4zO3V4",
+    "neighbour_ratio": 5.11
+   },
+   {
+    "id": "p0PSl_jSKfQ",
+    "title": "The Most Horrifying Sizes In The Universe The Human Brain Still Can Not Process",
+    "views": 172000,
+    "duration": 1363,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 2.97,
+    "url": "https://www.youtube.com/watch?v=p0PSl_jSKfQ",
+    "neighbour_ratio": 3.66
+   },
+   {
+    "id": "vCVhtZgQdSM",
+    "title": "The Most Horrifying Numbers The Human Brain Still Can't Process",
+    "views": 183000,
+    "duration": 1831,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 3.16,
+    "url": "https://www.youtube.com/watch?v=vCVhtZgQdSM",
+    "neighbour_ratio": 3.52
+   },
+   {
+    "id": "Y6VCJZJlUbE",
+    "title": "Why Gravity Is Still Very Confusing To Scientists Explained",
+    "views": 61000,
+    "duration": 969,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 1.05,
+    "url": "https://www.youtube.com/watch?v=Y6VCJZJlUbE",
+    "neighbour_ratio": 3.39
+   },
+   {
+    "id": "y0l7psXuMjs",
+    "title": "Every Terrifying Theory About What Exists Outside of Our Universe",
+    "views": 1500,
+    "duration": 1424,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.03,
+    "url": "https://www.youtube.com/watch?v=y0l7psXuMjs",
+    "neighbour_ratio": 3.24
+   },
+   {
+    "id": "eSKPXQ3aXTA",
+    "title": "Mathematical Glitches That Are Beyond Scientific Explanation",
+    "views": 47000,
+    "duration": 1198,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.81,
+    "url": "https://www.youtube.com/watch?v=eSKPXQ3aXTA",
+    "neighbour_ratio": 2.94
+   },
+   {
+    "id": "ugFQWGfEEcY",
+    "title": "Every Physics Problems That Still Have No Answer",
+    "views": 81000,
+    "duration": 1539,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 1.4,
+    "url": "https://www.youtube.com/watch?v=ugFQWGfEEcY",
+    "neighbour_ratio": 2.89
+   },
+   {
+    "id": "OO2qydW8pFM",
+    "title": "Horrifying Things Scientists Found In Space (Pt. 2)",
+    "views": 129000,
+    "duration": 1778,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 2.23,
+    "url": "https://www.youtube.com/watch?v=OO2qydW8pFM",
+    "neighbour_ratio": 2.87
+   },
+   {
+    "id": "IdVE_NckXJg",
+    "title": "Before the Universe, Existed This...",
+    "views": 3300,
+    "duration": 1634,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.06,
+    "url": "https://www.youtube.com/watch?v=IdVE_NckXJg",
+    "neighbour_ratio": 2.84
+   },
+   {
+    "id": "BwBjnhu4p3k",
+    "title": "Every Theory That Suggests We're NOT The First Civilization on Earth Explained",
+    "views": 40000,
+    "duration": 1167,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.69,
+    "url": "https://www.youtube.com/watch?v=BwBjnhu4p3k",
+    "neighbour_ratio": 2.76
+   },
+   {
+    "id": "RLuTd7QepSA",
+    "title": "Every Theory About Time Explained In 25 Minutes",
+    "views": 44000,
+    "duration": 1554,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.76,
+    "url": "https://www.youtube.com/watch?v=RLuTd7QepSA",
+    "neighbour_ratio": 2.75
+   },
+   {
+    "id": "9YxSt7RyoH0",
+    "title": "The Scariest Theories That Turned Out to Be True",
+    "views": 103000,
+    "duration": 2000,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 1.78,
+    "url": "https://www.youtube.com/watch?v=9YxSt7RyoH0",
+    "neighbour_ratio": 2.71
+   },
+   {
+    "id": "PLoCU0CTR2o",
+    "title": "Every Mathematics Problem That Still Has No Answer",
+    "views": 48000,
+    "duration": 1130,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.83,
+    "url": "https://www.youtube.com/watch?v=PLoCU0CTR2o",
+    "neighbour_ratio": 2.67
+   },
+   {
+    "id": "dpSFHsgyvCU",
+    "title": "Every Theory About What Creates Gravity Explained",
+    "views": 74000,
+    "duration": 1412,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 1.28,
+    "url": "https://www.youtube.com/watch?v=dpSFHsgyvCU",
+    "neighbour_ratio": 2.64
+   },
+   {
+    "id": "ZqChna0grFk",
+    "title": "15 Horrifying Things Scientists Found In Space",
+    "views": 151000,
+    "duration": 1858,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 2.61,
+    "url": "https://www.youtube.com/watch?v=ZqChna0grFk",
+    "neighbour_ratio": 2.5
+   },
+   {
+    "id": "5GGDNUjgGoc",
+    "title": "The Most Horrifying Speeds The Human Brain Still Can't Process",
+    "views": 54000,
+    "duration": 1963,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.93,
+    "url": "https://www.youtube.com/watch?v=5GGDNUjgGoc",
+    "neighbour_ratio": 2.35
+   },
+   {
+    "id": "gNU5XYQKQF4",
+    "title": "8 Space Glitches Scientists Still Can't Explain",
+    "views": 55000,
+    "duration": 2154,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.95,
+    "url": "https://www.youtube.com/watch?v=gNU5XYQKQF4",
+    "neighbour_ratio": 2.34
+   },
+   {
+    "id": "eAVEvEXrKZE",
+    "title": "Every Levels of Infinity Explained",
+    "views": 59000,
+    "duration": 1720,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 1.02,
+    "url": "https://www.youtube.com/watch?v=eAVEvEXrKZE",
+    "neighbour_ratio": 2.23
+   },
+   {
+    "id": "MtIU1RspQvk",
+    "title": "The Most Disturbing Afterlife Theories Explained",
+    "views": 22000,
+    "duration": 1099,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.38,
+    "url": "https://www.youtube.com/watch?v=MtIU1RspQvk",
+    "neighbour_ratio": 2.07
+   },
+   {
+    "id": "Bw_JMKID-To",
+    "title": "Space Misconceptions Most People Still Believe",
+    "views": 80000,
+    "duration": 1969,
+    "published_estimate": "2026-11-16",
+    "tubelab_ratio": 1.38,
+    "url": "https://www.youtube.com/watch?v=Bw_JMKID-To",
+    "neighbour_ratio": 2.03
+   }
+  ],
+  "videos": [
+   {
+    "id": "5WdQbfP8b0I",
+    "title": "Math Problems That Took Centuries to Solve",
+    "views": 9600,
+    "duration": 1490,
+    "published_estimate": "2026-11-29",
+    "tubelab_ratio": 0.17,
+    "url": "https://www.youtube.com/watch?v=5WdQbfP8b0I"
+   },
+   {
+    "id": "cNzryNX1l68",
+    "title": "The Most Beautiful Ideas in Physics That Nobody Can Prove",
+    "views": 27000,
+    "duration": 1956,
+    "published_estimate": "2026-11-27",
+    "tubelab_ratio": 0.47,
+    "url": "https://www.youtube.com/watch?v=cNzryNX1l68"
+   },
+   {
+    "id": "XMP3mkVwvig",
+    "title": "Everyday Things You're Not Allowed to Do in Space",
+    "views": 10000,
+    "duration": 1643,
+    "published_estimate": "2026-11-25",
+    "tubelab_ratio": 0.17,
+    "url": "https://www.youtube.com/watch?v=XMP3mkVwvig"
+   },
+   {
+    "id": "D8PGvtVa8JE",
+    "title": "The Coldest Things in the Universe, From Your Freezer to Absolute Zero",
+    "views": 6900,
+    "duration": 1351,
+    "published_estimate": "2026-11-23",
+    "tubelab_ratio": 0.12,
+    "url": "https://www.youtube.com/watch?v=D8PGvtVa8JE"
+   },
+   {
+    "id": "XoSajFfVIAw",
+    "title": "Every Branch of Mathematics Explained",
+    "views": 199000,
+    "duration": 2145,
+    "published_estimate": "2026-11-20",
+    "tubelab_ratio": 3.44,
+    "url": "https://www.youtube.com/watch?v=XoSajFfVIAw"
+   },
+   {
+    "id": "bXKCoRMXfvU",
+    "title": "The 12 Level of Consciousness Explained",
+    "views": 13000,
+    "duration": 1762,
+    "published_estimate": "2026-11-16",
+    "tubelab_ratio": 0.22,
+    "url": "https://www.youtube.com/watch?v=bXKCoRMXfvU"
+   },
+   {
+    "id": "Bw_JMKID-To",
+    "title": "Space Misconceptions Most People Still Believe",
+    "views": 80000,
+    "duration": 1969,
+    "published_estimate": "2026-11-16",
+    "tubelab_ratio": 1.38,
+    "url": "https://www.youtube.com/watch?v=Bw_JMKID-To"
+   },
+   {
+    "id": "iTq44ZdfR-c",
+    "title": "Ancient Science Myths That Turned Out to Be True",
+    "views": 30000,
+    "duration": 1887,
+    "published_estimate": "2026-11-09",
+    "tubelab_ratio": 0.52,
+    "url": "https://www.youtube.com/watch?v=iTq44ZdfR-c"
+   },
+   {
+    "id": "BzVeDJ9s_oQ",
+    "title": "The Most Dangerous Experiments Scientists Ever Ran",
+    "views": 95000,
+    "duration": 1669,
+    "published_estimate": "2026-11-09",
+    "tubelab_ratio": 1.64,
+    "url": "https://www.youtube.com/watch?v=BzVeDJ9s_oQ"
+   },
+   {
+    "id": "OMK_9AnQG2g",
+    "title": "Every Law Of Physics Finally Explained Like You're 5",
+    "views": 1000000,
+    "duration": 2217,
+    "published_estimate": "2026-11-09",
+    "tubelab_ratio": 17.28,
+    "url": "https://www.youtube.com/watch?v=OMK_9AnQG2g"
+   },
+   {
+    "id": "QWY4Xm3p7YE",
+    "title": "12 Most Unexplainable Equations In Physics",
+    "views": 19000,
+    "duration": 1944,
+    "published_estimate": "2026-11-09",
+    "tubelab_ratio": 0.33,
+    "url": "https://www.youtube.com/watch?v=QWY4Xm3p7YE"
+   },
+   {
+    "id": "fOEn67zksXE",
+    "title": "The Most Horrifying Distances In Space The Human Brain Still Can't Process (Pt. 2)",
+    "views": 49000,
+    "duration": 2033,
+    "published_estimate": "2026-11-02",
+    "tubelab_ratio": 0.85,
+    "url": "https://www.youtube.com/watch?v=fOEn67zksXE"
+   },
+   {
+    "id": "0NfEW4zO3V4",
+    "title": "The Most Complex Physics Theories Explained Like You're 5",
+    "views": 230000,
+    "duration": 1957,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 3.98,
+    "url": "https://www.youtube.com/watch?v=0NfEW4zO3V4"
+   },
+   {
+    "id": "u895f61XJQ0",
+    "title": "Everything That's Faster Than Light Explained",
+    "views": 58000,
+    "duration": 1735,
+    "published_estimate": "2026-11-02",
+    "tubelab_ratio": 1.0,
+    "url": "https://www.youtube.com/watch?v=u895f61XJQ0"
+   },
+   {
+    "id": "OO2qydW8pFM",
+    "title": "Horrifying Things Scientists Found In Space (Pt. 2)",
+    "views": 129000,
+    "duration": 1778,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 2.23,
+    "url": "https://www.youtube.com/watch?v=OO2qydW8pFM"
+   },
+   {
+    "id": "TGjhfYBWxFA",
+    "title": "The Craziest Discoveries That Proved Astronomers Wrong",
+    "views": 40000,
+    "duration": 1753,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.69,
+    "url": "https://www.youtube.com/watch?v=TGjhfYBWxFA"
+   },
+   {
+    "id": "bOr1ZdsJZ_0",
+    "title": "Every Physics Problem That Still Has No Answer (Pt. 2)",
+    "views": 41000,
+    "duration": 1869,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.71,
+    "url": "https://www.youtube.com/watch?v=bOr1ZdsJZ_0"
+   },
+   {
+    "id": "-k2WP715R1o",
+    "title": "What Living In Every Dimension Would Be Like",
+    "views": 13000,
+    "duration": 1635,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.22,
+    "url": "https://www.youtube.com/watch?v=-k2WP715R1o"
+   },
+   {
+    "id": "8fbeF7yI27A",
+    "title": "Every Black Hole Explained",
+    "views": 24000,
+    "duration": 2082,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.41,
+    "url": "https://www.youtube.com/watch?v=8fbeF7yI27A"
+   },
+   {
+    "id": "x4iODi8dqhU",
+    "title": "The Most Disturbing Things Proven By Quantum Physics",
+    "views": 57000,
+    "duration": 1717,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.99,
+    "url": "https://www.youtube.com/watch?v=x4iODi8dqhU"
+   },
+   {
+    "id": "MRRiYe1Xm7o",
+    "title": "Every Math Problem AI Solved That Humans Couldn't Solve for Decades",
+    "views": 10000,
+    "duration": 1742,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.17,
+    "url": "https://www.youtube.com/watch?v=MRRiYe1Xm7o"
+   },
+   {
+    "id": "5GGDNUjgGoc",
+    "title": "The Most Horrifying Speeds The Human Brain Still Can't Process",
+    "views": 54000,
+    "duration": 1963,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.93,
+    "url": "https://www.youtube.com/watch?v=5GGDNUjgGoc"
+   },
+   {
+    "id": "J_sbll6yPO4",
+    "title": "Every Physics Paradox Explained Like You're 5",
+    "views": 202000,
+    "duration": 1583,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 3.49,
+    "url": "https://www.youtube.com/watch?v=J_sbll6yPO4"
+   },
+   {
+    "id": "r3NPDtSC0xE",
+    "title": "The Most Disturbing Moons Ever Found Explained",
+    "views": 22000,
+    "duration": 1719,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.38,
+    "url": "https://www.youtube.com/watch?v=r3NPDtSC0xE"
+   },
+   {
+    "id": "9YxSt7RyoH0",
+    "title": "The Scariest Theories That Turned Out to Be True",
+    "views": 103000,
+    "duration": 2000,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 1.78,
+    "url": "https://www.youtube.com/watch?v=9YxSt7RyoH0"
+   },
+   {
+    "id": "A9iXQp5BK_8",
+    "title": "Every Major Science Mistake That Changed History Forever",
+    "views": 12000,
+    "duration": 1667,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.21,
+    "url": "https://www.youtube.com/watch?v=A9iXQp5BK_8"
+   },
+   {
+    "id": "CqLWH6oJgaY",
+    "title": "Unthinkable Shape Of The Universe Explained",
+    "views": 7800,
+    "duration": 1511,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.13,
+    "url": "https://www.youtube.com/watch?v=CqLWH6oJgaY"
+   },
+   {
+    "id": "zQKHvtu-wb8",
+    "title": "Every Dimension Explained Like You're 5",
+    "views": 192000,
+    "duration": 1716,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 3.32,
+    "url": "https://www.youtube.com/watch?v=zQKHvtu-wb8"
+   },
+   {
+    "id": "JrGKWhWztqw",
+    "title": "8 Terrifying Theories About What Happened Before The Big Bang",
+    "views": 17000,
+    "duration": 1758,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.29,
+    "url": "https://www.youtube.com/watch?v=JrGKWhWztqw"
+   },
+   {
+    "id": "eAVEvEXrKZE",
+    "title": "Every Levels of Infinity Explained",
+    "views": 59000,
+    "duration": 1720,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 1.02,
+    "url": "https://www.youtube.com/watch?v=eAVEvEXrKZE"
+   },
+   {
+    "id": "CKJ1KgeoSEQ",
+    "title": "Every Mathematics Problem That Still Has No Answer (Pt. 2)",
+    "views": 37000,
+    "duration": 1736,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.64,
+    "url": "https://www.youtube.com/watch?v=CKJ1KgeoSEQ"
+   },
+   {
+    "id": "lgdCo8xmVl4",
+    "title": "9 Constants of Nature Physicists Still Can't Explain",
+    "views": 22000,
+    "duration": 1596,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.38,
+    "url": "https://www.youtube.com/watch?v=lgdCo8xmVl4"
+   },
+   {
+    "id": "MmsK4JXuRPk",
+    "title": "The Most Disturbing Number In Physics Explained",
+    "views": 25000,
+    "duration": 1444,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.43,
+    "url": "https://www.youtube.com/watch?v=MmsK4JXuRPk"
+   },
+   {
+    "id": "qRS8V5LE7m4",
+    "title": "Entropy Is More Terrifying Than You Think (It's Not About Disorder)",
+    "views": 36000,
+    "duration": 1601,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.62,
+    "url": "https://www.youtube.com/watch?v=qRS8V5LE7m4"
+   },
+   {
+    "id": "vxDdhyl0sGA",
+    "title": "The Most Disturbing Things Proven By Physics",
+    "views": 28000,
+    "duration": 1590,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.48,
+    "url": "https://www.youtube.com/watch?v=vxDdhyl0sGA"
+   },
+   {
+    "id": "tLc7_7aAGRY",
+    "title": "9 SECRET Things The Universe Is Hiding From Us To Detect",
+    "views": 51000,
+    "duration": 1681,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.88,
+    "url": "https://www.youtube.com/watch?v=tLc7_7aAGRY"
+   },
+   {
+    "id": "iVwwRLWuLRk",
+    "title": "8 Terrifying Theories About What Time Actually Is",
+    "views": 53000,
+    "duration": 1471,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.92,
+    "url": "https://www.youtube.com/watch?v=iVwwRLWuLRk"
+   },
+   {
+    "id": "c2PhoyNX8TA",
+    "title": "8 Strange Things Inside Empty Space That Should Not Exist",
+    "views": 44000,
+    "duration": 1880,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.76,
+    "url": "https://www.youtube.com/watch?v=c2PhoyNX8TA"
+   },
+   {
+    "id": "95n_XCzO2UE",
+    "title": "10 Scary Cosmic Coincidences That Are Too Perfect To Be Random",
+    "views": 66000,
+    "duration": 2193,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 1.14,
+    "url": "https://www.youtube.com/watch?v=95n_XCzO2UE"
+   },
+   {
+    "id": "VuuLd2t9fCQ",
+    "title": "7 Theories About Consciousness Scientists Were Too Afraid To Publish",
+    "views": 49000,
+    "duration": 1659,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.85,
+    "url": "https://www.youtube.com/watch?v=VuuLd2t9fCQ"
+   },
+   {
+    "id": "vCVhtZgQdSM",
+    "title": "The Most Horrifying Numbers The Human Brain Still Can't Process",
+    "views": 183000,
+    "duration": 1831,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 3.16,
+    "url": "https://www.youtube.com/watch?v=vCVhtZgQdSM"
+   },
+   {
+    "id": "U3UA2m6stlM",
+    "title": "8 Terrifying Things The Universe Is Doing To You Right Now You Didn’t Know",
+    "views": 21000,
+    "duration": 1742,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.36,
+    "url": "https://www.youtube.com/watch?v=U3UA2m6stlM"
+   },
+   {
+    "id": "ZqChna0grFk",
+    "title": "15 Horrifying Things Scientists Found In Space",
+    "views": 151000,
+    "duration": 1858,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 2.61,
+    "url": "https://www.youtube.com/watch?v=ZqChna0grFk"
+   },
+   {
+    "id": "OrkMFGHwMQI",
+    "title": "The Most Disturbing Things Proven By Mathematics",
+    "views": 81000,
+    "duration": 1418,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 1.4,
+    "url": "https://www.youtube.com/watch?v=OrkMFGHwMQI"
+   },
+   {
+    "id": "vl82c_B2bfY",
+    "title": "The Most Disturbing Theories Ever Explained (Pt. 3)",
+    "views": 39000,
+    "duration": 1491,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.67,
+    "url": "https://www.youtube.com/watch?v=vl82c_B2bfY"
+   },
+   {
+    "id": "p0PSl_jSKfQ",
+    "title": "The Most Horrifying Sizes In The Universe The Human Brain Still Can Not Process",
+    "views": 172000,
+    "duration": 1363,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 2.97,
+    "url": "https://www.youtube.com/watch?v=p0PSl_jSKfQ"
+   },
+   {
+    "id": "mgjIQtz26sM",
+    "title": "8 Chilling Reasons Scientists Now Think Gravity Might Not Be Real",
+    "views": 55000,
+    "duration": 1268,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.95,
+    "url": "https://www.youtube.com/watch?v=mgjIQtz26sM"
+   },
+   {
+    "id": "n-N5ALMmf4g",
+    "title": "The Most Horrifying Timescales In History The Human Brain Still Can't Process",
+    "views": 266000,
+    "duration": 1241,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 4.6,
+    "url": "https://www.youtube.com/watch?v=n-N5ALMmf4g"
+   },
+   {
+    "id": "og6KpT8rzNY",
+    "title": "8 Signals from Space Scientists Still Can't Explain",
+    "views": 12000,
+    "duration": 1205,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.21,
+    "url": "https://www.youtube.com/watch?v=og6KpT8rzNY"
+   },
+   {
+    "id": "d4Bg0Orc4CM",
+    "title": "10 Terrifying Paradoxes in Physics That Prove Reality Isn't What We Think",
+    "views": 20000,
+    "duration": 1194,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.35,
+    "url": "https://www.youtube.com/watch?v=d4Bg0Orc4CM"
+   },
+   {
+    "id": "KDGJO2GNQxg",
+    "title": "Unbelievable Reasons Scientists Think You’ve Lived Before",
+    "views": 4300,
+    "duration": 1403,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.07,
+    "url": "https://www.youtube.com/watch?v=KDGJO2GNQxg"
+   },
+   {
+    "id": "66ASkOZshGI",
+    "title": "10 Unsolved Mysteries in Astronomy That Scientists Still Can't Explain",
+    "views": 25000,
+    "duration": 1209,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.43,
+    "url": "https://www.youtube.com/watch?v=66ASkOZshGI"
+   },
+   {
+    "id": "3xF7LSVg00Q",
+    "title": "Every Thing That Exist Outside Our Universe Explained",
+    "views": 9800,
+    "duration": 904,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.17,
+    "url": "https://www.youtube.com/watch?v=3xF7LSVg00Q"
+   },
+   {
+    "id": "RBDx3zQQA_s",
+    "title": "Every Theory That Predicts the End of The Universe Explained",
+    "views": 14000,
+    "duration": 1386,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.24,
+    "url": "https://www.youtube.com/watch?v=RBDx3zQQA_s"
+   },
+   {
+    "id": "juiOcTha8pA",
+    "title": "The Most Horrifying Distances In Space Human Brain Still Can’t Process",
+    "views": 306000,
+    "duration": 1326,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 5.29,
+    "url": "https://www.youtube.com/watch?v=juiOcTha8pA"
+   },
+   {
+    "id": "PLoCU0CTR2o",
+    "title": "Every Mathematics Problem That Still Has No Answer",
+    "views": 48000,
+    "duration": 1130,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.83,
+    "url": "https://www.youtube.com/watch?v=PLoCU0CTR2o"
+   },
+   {
+    "id": "gNU5XYQKQF4",
+    "title": "8 Space Glitches Scientists Still Can't Explain",
+    "views": 55000,
+    "duration": 2154,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.95,
+    "url": "https://www.youtube.com/watch?v=gNU5XYQKQF4"
+   },
+   {
+    "id": "Y6VCJZJlUbE",
+    "title": "Why Gravity Is Still Very Confusing To Scientists Explained",
+    "views": 61000,
+    "duration": 969,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 1.05,
+    "url": "https://www.youtube.com/watch?v=Y6VCJZJlUbE"
+   },
+   {
+    "id": "uDWJPptjI3c",
+    "title": "The Most Terrifying Places To Die In Space",
+    "views": 720,
+    "duration": 1001,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=uDWJPptjI3c"
+   },
+   {
+    "id": "L67xUkoIUlM",
+    "title": "How The Universe Truly Began | Every Theory Explained",
+    "views": 8300,
+    "duration": 1618,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.14,
+    "url": "https://www.youtube.com/watch?v=L67xUkoIUlM"
+   },
+   {
+    "id": "MtIU1RspQvk",
+    "title": "The Most Disturbing Afterlife Theories Explained",
+    "views": 22000,
+    "duration": 1099,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.38,
+    "url": "https://www.youtube.com/watch?v=MtIU1RspQvk"
+   },
+   {
+    "id": "fLa1Gb3dDnc",
+    "title": "The Most Disturbing Theories Ever Explained (Pt. 2)",
+    "views": 57000,
+    "duration": 1190,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.99,
+    "url": "https://www.youtube.com/watch?v=fLa1Gb3dDnc"
+   },
+   {
+    "id": "YE_fPeNMbmk",
+    "title": "9 Weird Attributes of Light Science Still Can't Explain",
+    "views": 13000,
+    "duration": 1218,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.22,
+    "url": "https://www.youtube.com/watch?v=YE_fPeNMbmk"
+   },
+   {
+    "id": "ryyLHSh8GE8",
+    "title": "The SCARIEST Places In The Universe",
+    "views": 3900,
+    "duration": 975,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.07,
+    "url": "https://www.youtube.com/watch?v=ryyLHSh8GE8"
+   },
+   {
+    "id": "4gcNtlkCixw",
+    "title": "Every Real-Life Attempt to Build a Time Machine",
+    "views": 4800,
+    "duration": 882,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.08,
+    "url": "https://www.youtube.com/watch?v=4gcNtlkCixw"
+   },
+   {
+    "id": "3PzQDQ-sj-Q",
+    "title": "Every Theory About the Big Bang Explained",
+    "views": 4900,
+    "duration": 1722,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.08,
+    "url": "https://www.youtube.com/watch?v=3PzQDQ-sj-Q"
+   },
+   {
+    "id": "JkJkUQp8wmc",
+    "title": "Every Planet Suspected With Alien Civilization Explained",
+    "views": 2100,
+    "duration": 1370,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.04,
+    "url": "https://www.youtube.com/watch?v=JkJkUQp8wmc"
+   },
+   {
+    "id": "BwBjnhu4p3k",
+    "title": "Every Theory That Suggests We're NOT The First Civilization on Earth Explained",
+    "views": 40000,
+    "duration": 1167,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.69,
+    "url": "https://www.youtube.com/watch?v=BwBjnhu4p3k"
+   },
+   {
+    "id": "eSKPXQ3aXTA",
+    "title": "Mathematical Glitches That Are Beyond Scientific Explanation",
+    "views": 47000,
+    "duration": 1198,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.81,
+    "url": "https://www.youtube.com/watch?v=eSKPXQ3aXTA"
+   },
+   {
+    "id": "ugFQWGfEEcY",
+    "title": "Every Physics Problems That Still Have No Answer",
+    "views": 81000,
+    "duration": 1539,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 1.4,
+    "url": "https://www.youtube.com/watch?v=ugFQWGfEEcY"
+   },
+   {
+    "id": "wJ_FYRpoZtQ",
+    "title": "The Most Disturbing Paradox Ever Explained",
+    "views": 16000,
+    "duration": 1477,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.28,
+    "url": "https://www.youtube.com/watch?v=wJ_FYRpoZtQ"
+   },
+   {
+    "id": "RpUPBLMfF2g",
+    "title": "9 Ways Time Travel Could Actually Work",
+    "views": 16000,
+    "duration": 1575,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.28,
+    "url": "https://www.youtube.com/watch?v=RpUPBLMfF2g"
+   },
+   {
+    "id": "dpSFHsgyvCU",
+    "title": "Every Theory About What Creates Gravity Explained",
+    "views": 74000,
+    "duration": 1412,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 1.28,
+    "url": "https://www.youtube.com/watch?v=dpSFHsgyvCU"
+   },
+   {
+    "id": "RLuTd7QepSA",
+    "title": "Every Theory About Time Explained In 25 Minutes",
+    "views": 44000,
+    "duration": 1554,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.76,
+    "url": "https://www.youtube.com/watch?v=RLuTd7QepSA"
+   },
+   {
+    "id": "zMQzu7hjQ3k",
+    "title": "The Most Disturbing Theories Ever Explained",
+    "views": 196000,
+    "duration": 1193,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 3.39,
+    "url": "https://www.youtube.com/watch?v=zMQzu7hjQ3k"
+   },
+   {
+    "id": "LgY3blD2rS0",
+    "title": "10 “Superhabitable” Planets That Could Replace Earth",
+    "views": 459,
+    "duration": 1312,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=LgY3blD2rS0"
+   },
+   {
+    "id": "f1SV_MTXfsI",
+    "title": "Every Buried Theory That Could Change Humanity Forever Explained",
+    "views": 466,
+    "duration": 1325,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=f1SV_MTXfsI"
+   },
+   {
+    "id": "IdVE_NckXJg",
+    "title": "Before the Universe, Existed This...",
+    "views": 3300,
+    "duration": 1634,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.06,
+    "url": "https://www.youtube.com/watch?v=IdVE_NckXJg"
+   },
+   {
+    "id": "ykHd_gEfylY",
+    "title": "Space Discoveries Science Still Can’t Explain",
+    "views": 9000,
+    "duration": 1312,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.16,
+    "url": "https://www.youtube.com/watch?v=ykHd_gEfylY"
+   },
+   {
+    "id": "VUDWxpISaw8",
+    "title": "8 Ancient Space Objects That Existed Before the Universe Itself",
+    "views": 298,
+    "duration": 1144,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=VUDWxpISaw8"
+   },
+   {
+    "id": "m2k8aFLTmTI",
+    "title": "10 Most Dark Theories in History Explained",
+    "views": 827,
+    "duration": 1576,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=m2k8aFLTmTI"
+   },
+   {
+    "id": "y0l7psXuMjs",
+    "title": "Every Terrifying Theory About What Exists Outside of Our Universe",
+    "views": 1500,
+    "duration": 1424,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.03,
+    "url": "https://www.youtube.com/watch?v=y0l7psXuMjs"
+   },
+   {
+    "id": "nmsPJFLNtuM",
+    "title": "9 Space Mysteries That Get Darker the More You Understand Them",
+    "views": 454,
+    "duration": 581,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=nmsPJFLNtuM"
+   },
+   {
+    "id": "9VsoP193cWs",
+    "title": "7 Signs We Are Living Inside a Black Hole",
+    "views": 250,
+    "duration": 513,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.0,
+    "url": "https://www.youtube.com/watch?v=9VsoP193cWs"
+   },
+   {
+    "id": "Uvguncwe1mE",
+    "title": "7 Time Facts That Will Make You Question Reality",
+    "views": 517,
+    "duration": 663,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=Uvguncwe1mE"
+   },
+   {
+    "id": "1Onx7J-FVkY",
+    "title": "9 Scariest Theories on How the Universe Could End",
+    "views": 170,
+    "duration": 750,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.0,
+    "url": "https://www.youtube.com/watch?v=1Onx7J-FVkY"
+   },
+   {
+    "id": "BrdFYap0Qqw",
+    "title": "5 Theories That Prove Parallel Universes Are Real",
+    "views": 459,
+    "duration": 835,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=BrdFYap0Qqw"
+   },
+   {
+    "id": "CyD6WH3ElCY",
+    "title": "Every Theory About What Alien Life Looks Like",
+    "views": 428,
+    "duration": 661,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=CyD6WH3ElCY"
+   },
+   {
+    "id": "sQymzUDzpXU",
+    "title": "12 Abnormal Things That Exist Between Galaxies",
+    "views": 229,
+    "duration": 537,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.0,
+    "url": "https://www.youtube.com/watch?v=sQymzUDzpXU"
+   },
+   {
+    "id": "AscAsONoWYo",
+    "title": "How Long Could You Survive Inside a Black Hole?",
+    "views": 253,
+    "duration": 496,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.0,
+    "url": "https://www.youtube.com/watch?v=AscAsONoWYo"
+   },
+   {
+    "id": "4lVkBgSWLFI",
+    "title": "The Most Violent Cosmic Events Ever Recorded",
+    "views": 318,
+    "duration": 640,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=4lVkBgSWLFI"
+   },
+   {
+    "id": "SbFStCSDb9Y",
+    "title": "Why Fermi Paradox Might Be the Scariest Truth About the Universe",
+    "views": 310,
+    "duration": 580,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=SbFStCSDb9Y"
+   },
+   {
+    "id": "XGUaKWpab1M",
+    "title": "What Dying on Every Planet Would Look Like",
+    "views": 334,
+    "duration": 570,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.01,
+    "url": "https://www.youtube.com/watch?v=XGUaKWpab1M"
+   },
+   {
+    "id": "iDTjfQoNCUc",
+    "title": "9 Terrifying Physics Paradoxes Scientists Still Can't Explain",
+    "views": 25000,
+    "duration": 723,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.43,
+    "url": "https://www.youtube.com/watch?v=iDTjfQoNCUc"
+   },
+   {
+    "id": "IL78q6ByKLY",
+    "title": "8 Terrifying Theories About What Exists Outside of The Universe",
+    "views": 123000,
+    "duration": 743,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 2.13,
+    "url": "https://www.youtube.com/watch?v=IL78q6ByKLY"
+   },
+   {
+    "id": "oW9Htt_QSXw",
+    "title": "The 9 Scariest Space Theories Ever",
+    "views": 13000,
+    "duration": 796,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.22,
+    "url": "https://www.youtube.com/watch?v=oW9Htt_QSXw"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 31,
+  "outliers_3x": 16,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": false,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  }
+ },
+ {
+  "source": "TubeLab get_channel (free read)",
+  "channel": "Sleepy History Channel",
+  "channel_id": "UC32Km2_H8Lo5Ulop6Nhzwug",
+  "handle": "@TheSleepyHistoryChannel",
+  "url": "https://www.youtube.com/channel/UC32Km2_H8Lo5Ulop6Nhzwug",
+  "videos_sampled": 116,
+  "median_views": 52500,
+  "average_views": 95602,
+  "cv": 1.04,
+  "max_views": 446000,
+  "subscribers": 68000,
+  "reach_avg_views_per_sub": 1.41,
+  "reach_median_views_per_sub": 0.77,
+  "median_duration_s": 8721,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.52,
+  "total_long_videos": 116,
+  "newest_upload": "2026-11-26",
+  "tubelab_positive_outliers": 20,
+  "tubelab_views_monthly_estimate": 943000,
+  "first_upload": "2025-11-30",
+  "outliers": [
+   {
+    "id": "b97NRrz1Rzg",
+    "title": "Life In The Stone Age | Sleepy History",
+    "views": 404000,
+    "duration": 10441,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 4.23,
+    "url": "https://www.youtube.com/watch?v=b97NRrz1Rzg",
+    "neighbour_ratio": 10.92
+   },
+   {
+    "id": "0uCeQCI_SSE",
+    "title": "The Fascinating History of the Wild West | Fall Asleep to History | No Adverts",
+    "views": 308000,
+    "duration": 8941,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 3.22,
+    "url": "https://www.youtube.com/watch?v=0uCeQCI_SSE",
+    "neighbour_ratio": 7.8
+   },
+   {
+    "id": "5NW5qUMCQpI",
+    "title": "The Incredible Story of the First Humans | No Adverts",
+    "views": 411000,
+    "duration": 8395,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 4.3,
+    "url": "https://www.youtube.com/watch?v=5NW5qUMCQpI",
+    "neighbour_ratio": 7.68
+   },
+   {
+    "id": "EZrLWf5lunU",
+    "title": "The History of London Explained Slowly and Calmly | No Adverts",
+    "views": 434000,
+    "duration": 7861,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 4.54,
+    "url": "https://www.youtube.com/watch?v=EZrLWf5lunU",
+    "neighbour_ratio": 6.48
+   },
+   {
+    "id": "UzSj1FHDIQs",
+    "title": "What Life Was Really Like in Tudor England | History for Sleep | No Adverts",
+    "views": 236000,
+    "duration": 8901,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.47,
+    "url": "https://www.youtube.com/watch?v=UzSj1FHDIQs",
+    "neighbour_ratio": 6.05
+   },
+   {
+    "id": "LheSNj9s__A",
+    "title": "The Seven Wonders of the Ancient World | No Adverts",
+    "views": 446000,
+    "duration": 8121,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 4.67,
+    "url": "https://www.youtube.com/watch?v=LheSNj9s__A",
+    "neighbour_ratio": 5.61
+   },
+   {
+    "id": "T5cWhdA98Ds",
+    "title": "How Humans Evolved Over Millions of Years | Fall Asleep to History | No Adverts",
+    "views": 271000,
+    "duration": 8721,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.83,
+    "url": "https://www.youtube.com/watch?v=T5cWhdA98Ds",
+    "neighbour_ratio": 5.37
+   },
+   {
+    "id": "Jm0kwGMZvXI",
+    "title": "Ancient Egypt: A Relaxing Journey Through Ancient History | Fall Asleep to History | No Adverts",
+    "views": 318000,
+    "duration": 7201,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 3.33,
+    "url": "https://www.youtube.com/watch?v=Jm0kwGMZvXI",
+    "neighbour_ratio": 4.78
+   },
+   {
+    "id": "NKyHPp68COk",
+    "title": "What Was it Really Like to Live Through the Great Depression? | Sleepy History",
+    "views": 142000,
+    "duration": 8794,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 1.49,
+    "url": "https://www.youtube.com/watch?v=NKyHPp68COk",
+    "neighbour_ratio": 4.73
+   },
+   {
+    "id": "IRO9gH0e6MA",
+    "title": "The Most Relaxing Facts About Ancient Technology to Fall Asleep To — 432 hz",
+    "views": 233000,
+    "duration": 8844,
+    "published_estimate": "2026-01-30",
+    "tubelab_ratio": 2.44,
+    "url": "https://www.youtube.com/watch?v=IRO9gH0e6MA",
+    "neighbour_ratio": 4.61
+   },
+   {
+    "id": "fLFNOcPyQTU",
+    "title": "The Lost Cities of History | No Adverts",
+    "views": 323000,
+    "duration": 9321,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 3.38,
+    "url": "https://www.youtube.com/watch?v=fLFNOcPyQTU",
+    "neighbour_ratio": 4.58
+   },
+   {
+    "id": "7Maw8cShMrM",
+    "title": "What was Life Really like as an Ancient Egyptian? | Sleepy History",
+    "views": 220000,
+    "duration": 8541,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.3,
+    "url": "https://www.youtube.com/watch?v=7Maw8cShMrM",
+    "neighbour_ratio": 4.54
+   },
+   {
+    "id": "yTQ-fov7_ts",
+    "title": "The Fascinating History of Medieval Castles | Fall Asleep to History | No Adverts",
+    "views": 227000,
+    "duration": 8841,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 2.37,
+    "url": "https://www.youtube.com/watch?v=yTQ-fov7_ts",
+    "neighbour_ratio": 4.2
+   },
+   {
+    "id": "-OJHeHP0XGM",
+    "title": "How did we Survive the Dark Ages?! | Sleepy History",
+    "views": 197000,
+    "duration": 8801,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.06,
+    "url": "https://www.youtube.com/watch?v=-OJHeHP0XGM",
+    "neighbour_ratio": 4.06
+   },
+   {
+    "id": "KUt6o_toe6s",
+    "title": "The Roman Empire: A Relaxing Journey Through Ancient History | Fall Asleep to History | No Adverts",
+    "views": 198000,
+    "duration": 7201,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 2.07,
+    "url": "https://www.youtube.com/watch?v=KUt6o_toe6s",
+    "neighbour_ratio": 3.96
+   },
+   {
+    "id": "c_PiE-bckcY",
+    "title": "The Most Relaxing Facts About The Stone Age to Fall Asleep To",
+    "views": 235000,
+    "duration": 8836,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 2.46,
+    "url": "https://www.youtube.com/watch?v=c_PiE-bckcY",
+    "neighbour_ratio": 3.73
+   },
+   {
+    "id": "xJIM0U9yE4c",
+    "title": "The Incredible Story of World War II Told Gently | Fall Asleep to History | No Adverts",
+    "views": 335000,
+    "duration": 7214,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 3.5,
+    "url": "https://www.youtube.com/watch?v=xJIM0U9yE4c",
+    "neighbour_ratio": 3.68
+   },
+   {
+    "id": "e_p-9MVL4Xc",
+    "title": "What Was Medicine Like in Ancient Times? | Sleepy History",
+    "views": 145000,
+    "duration": 10681,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 1.52,
+    "url": "https://www.youtube.com/watch?v=e_p-9MVL4Xc",
+    "neighbour_ratio": 3.58
+   },
+   {
+    "id": "yvHwd70AJ0s",
+    "title": "What Life Was Really Like for the Vikings | History for Sleep | No Adverts",
+    "views": 231000,
+    "duration": 9061,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 2.42,
+    "url": "https://www.youtube.com/watch?v=yvHwd70AJ0s",
+    "neighbour_ratio": 3.45
+   },
+   {
+    "id": "5LfzBnridhQ",
+    "title": "The Fascinating History of Ocean Exploration | No Adverts",
+    "views": 320000,
+    "duration": 8861,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 3.35,
+    "url": "https://www.youtube.com/watch?v=5LfzBnridhQ",
+    "neighbour_ratio": 3.39
+   },
+   {
+    "id": "ZKpDJrFhC08",
+    "title": "The Strange and Fascinating World of Ancient Cities | History for Sleep | No Adverts",
+    "views": 177000,
+    "duration": 8841,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 1.85,
+    "url": "https://www.youtube.com/watch?v=ZKpDJrFhC08",
+    "neighbour_ratio": 3.37
+   },
+   {
+    "id": "xiJT1I6AY90",
+    "title": "The Greatest Inventions That Changed Human History | Relaxing History for Sleep | No Adverts",
+    "views": 223000,
+    "duration": 8401,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 2.33,
+    "url": "https://www.youtube.com/watch?v=xiJT1I6AY90",
+    "neighbour_ratio": 3.16
+   },
+   {
+    "id": "KWpVm4Dewfc",
+    "title": "What Was it Really Like to be a Caveman? | Sleepy History | No Adverts",
+    "views": 158000,
+    "duration": 8481,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 1.65,
+    "url": "https://www.youtube.com/watch?v=KWpVm4Dewfc",
+    "neighbour_ratio": 2.93
+   },
+   {
+    "id": "vt8sXXKVWFs",
+    "title": "The Mysterious History of the Egyptian Pyramids",
+    "views": 174000,
+    "duration": 7784,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.82,
+    "url": "https://www.youtube.com/watch?v=vt8sXXKVWFs",
+    "neighbour_ratio": 2.7
+   },
+   {
+    "id": "fsDqn5Y5XdI",
+    "title": "What Mysteries Still Surround Stonehenge? — No Adverts",
+    "views": 86000,
+    "duration": 8381,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.9,
+    "url": "https://www.youtube.com/watch?v=fsDqn5Y5XdI",
+    "neighbour_ratio": 2.42
+   },
+   {
+    "id": "TtRD2ydBqOo",
+    "title": "The Incredible Story of the Viking Age | No Adverts",
+    "views": 99000,
+    "duration": 7713,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.04,
+    "url": "https://www.youtube.com/watch?v=TtRD2ydBqOo",
+    "neighbour_ratio": 2.39
+   },
+   {
+    "id": "h78czEFOyL0",
+    "title": "The Viking Stories That Survived 1,000 Years | Sleepy History",
+    "views": 95000,
+    "duration": 10321,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.99,
+    "url": "https://www.youtube.com/watch?v=h78czEFOyL0",
+    "neighbour_ratio": 2.18
+   },
+   {
+    "id": "anC1vE3XSFs",
+    "title": "The Most Relaxing Facts About Ancient Rome to Fall Asleep To",
+    "views": 137000,
+    "duration": 7762,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.43,
+    "url": "https://www.youtube.com/watch?v=anC1vE3XSFs",
+    "neighbour_ratio": 2.17
+   },
+   {
+    "id": "ajzXBd38NXQ",
+    "title": "The Fascinating History of the Cold War | Relaxing History for Sleep | No Adverts",
+    "views": 72000,
+    "duration": 8881,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.75,
+    "url": "https://www.youtube.com/watch?v=ajzXBd38NXQ",
+    "neighbour_ratio": 2.15
+   },
+   {
+    "id": "Zru-2dnZUU8",
+    "title": "The Most Relaxing Facts About Ancient Greece to Fall Asleep To",
+    "views": 164000,
+    "duration": 8632,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.72,
+    "url": "https://www.youtube.com/watch?v=Zru-2dnZUU8",
+    "neighbour_ratio": 2.13
+   },
+   {
+    "id": "Ah58uaESJzc",
+    "title": "The Hidden World Beneath the Waves | America's Nuclear Submarines | Sleepy History",
+    "views": 142000,
+    "duration": 8673,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 1.49,
+    "url": "https://www.youtube.com/watch?v=Ah58uaESJzc",
+    "neighbour_ratio": 2.1
+   },
+   {
+    "id": "wA2mOSnDBdk",
+    "title": "The American Civil War Explained Calmly | Relaxing History to Fall Asleep To",
+    "views": 129000,
+    "duration": 9096,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.35,
+    "url": "https://www.youtube.com/watch?v=wA2mOSnDBdk",
+    "neighbour_ratio": 2.05
+   }
+  ],
+  "videos": [
+   {
+    "id": "vsDppHFOBCM",
+    "title": "The Titanic: A Voyage into History",
+    "views": 20000,
+    "duration": 9438,
+    "published_estimate": "2026-11-26",
+    "tubelab_ratio": 0.21,
+    "url": "https://www.youtube.com/watch?v=vsDppHFOBCM"
+   },
+   {
+    "id": "4oyDZxji9vE",
+    "title": "Learn About The Worlds Most Feared Pirates | History After Dark",
+    "views": 17000,
+    "duration": 9682,
+    "published_estimate": "2026-11-24",
+    "tubelab_ratio": 0.18,
+    "url": "https://www.youtube.com/watch?v=4oyDZxji9vE"
+   },
+   {
+    "id": "TdoIBQ4Sik4",
+    "title": "Learn How Rice Changed The World | A Sleepy History",
+    "views": 30000,
+    "duration": 7732,
+    "published_estimate": "2026-11-19",
+    "tubelab_ratio": 0.31,
+    "url": "https://www.youtube.com/watch?v=TdoIBQ4Sik4"
+   },
+   {
+    "id": "Qu15Na5uZXg",
+    "title": "The Remarkable Life of Winston Churchill",
+    "views": 16000,
+    "duration": 9278,
+    "published_estimate": "2026-11-16",
+    "tubelab_ratio": 0.17,
+    "url": "https://www.youtube.com/watch?v=Qu15Na5uZXg"
+   },
+   {
+    "id": "5kmjpjrGRaM",
+    "title": "A History of The World According to Sheep | Relaxing Documentary",
+    "views": 33000,
+    "duration": 11496,
+    "published_estimate": "2026-11-16",
+    "tubelab_ratio": 0.35,
+    "url": "https://www.youtube.com/watch?v=5kmjpjrGRaM"
+   },
+   {
+    "id": "Qz69zYtKD7Q",
+    "title": "The Most Feared Armies in History | History After Dark",
+    "views": 25000,
+    "duration": 11998,
+    "published_estimate": "2026-11-09",
+    "tubelab_ratio": 0.26,
+    "url": "https://www.youtube.com/watch?v=Qz69zYtKD7Q"
+   },
+   {
+    "id": "kKa-sj2N-eA",
+    "title": "Sleepy Tales of Noble Knights | Medieval Stories For Sleep",
+    "views": 20000,
+    "duration": 7575,
+    "published_estimate": "2026-11-09",
+    "tubelab_ratio": 0.21,
+    "url": "https://www.youtube.com/watch?v=kKa-sj2N-eA"
+   },
+   {
+    "id": "VdW-CzbzIX8",
+    "title": "Why Was the Eiffel Tower Almost Destroyed? | Sleepy History",
+    "views": 13000,
+    "duration": 7535,
+    "published_estimate": "2026-11-02",
+    "tubelab_ratio": 0.14,
+    "url": "https://www.youtube.com/watch?v=VdW-CzbzIX8"
+   },
+   {
+    "id": "NKyHPp68COk",
+    "title": "What Was it Really Like to Live Through the Great Depression? | Sleepy History",
+    "views": 142000,
+    "duration": 8794,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 1.49,
+    "url": "https://www.youtube.com/watch?v=NKyHPp68COk"
+   },
+   {
+    "id": "uoWqJUvAmww",
+    "title": "The Strange and Fascinating Bathing Rituals of Ancient Rome | History for Sleep",
+    "views": 34000,
+    "duration": 8441,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.36,
+    "url": "https://www.youtube.com/watch?v=uoWqJUvAmww"
+   },
+   {
+    "id": "TWp0-FctbSo",
+    "title": "What the Ancient Greek Olympics Were Really Like | History for Sleep | No Adverts",
+    "views": 33000,
+    "duration": 8301,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.35,
+    "url": "https://www.youtube.com/watch?v=TWp0-FctbSo"
+   },
+   {
+    "id": "0BrsRC1PA-c",
+    "title": "How the Mighty Ottoman Empire Came to an End | Fall Asleep to History | No Adverts",
+    "views": 47000,
+    "duration": 8861,
+    "published_estimate": "2026-10-30",
+    "tubelab_ratio": 0.49,
+    "url": "https://www.youtube.com/watch?v=0BrsRC1PA-c"
+   },
+   {
+    "id": "e_p-9MVL4Xc",
+    "title": "What Was Medicine Like in Ancient Times? | Sleepy History",
+    "views": 145000,
+    "duration": 10681,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 1.52,
+    "url": "https://www.youtube.com/watch?v=e_p-9MVL4Xc"
+   },
+   {
+    "id": "i0rtXLqcfng",
+    "title": "How did Tudor Peasants Sleep at Night? | Sleepy History",
+    "views": 27000,
+    "duration": 10123,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.28,
+    "url": "https://www.youtube.com/watch?v=i0rtXLqcfng"
+   },
+   {
+    "id": "b97NRrz1Rzg",
+    "title": "Life In The Stone Age | Sleepy History",
+    "views": 404000,
+    "duration": 10441,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 4.23,
+    "url": "https://www.youtube.com/watch?v=b97NRrz1Rzg"
+   },
+   {
+    "id": "h78czEFOyL0",
+    "title": "The Viking Stories That Survived 1,000 Years | Sleepy History",
+    "views": 95000,
+    "duration": 10321,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.99,
+    "url": "https://www.youtube.com/watch?v=h78czEFOyL0"
+   },
+   {
+    "id": "cDRMQMfLKVE",
+    "title": "What Was it Really Like to be an Ancient Roman? | Sleepy History",
+    "views": 56000,
+    "duration": 8881,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.59,
+    "url": "https://www.youtube.com/watch?v=cDRMQMfLKVE"
+   },
+   {
+    "id": "vbgknS0mCj0",
+    "title": "The Fascinating Evolution of Warships | Fall Asleep to History | No Adverts",
+    "views": 29000,
+    "duration": 8721,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.3,
+    "url": "https://www.youtube.com/watch?v=vbgknS0mCj0"
+   },
+   {
+    "id": "1v6hlqKxS9I",
+    "title": "The Fascinating History of the Ming Dynasty | Fall Asleep to History | No Adverts",
+    "views": 40000,
+    "duration": 9241,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.42,
+    "url": "https://www.youtube.com/watch?v=1v6hlqKxS9I"
+   },
+   {
+    "id": "VKErGB28YHQ",
+    "title": "100 Fascinating World War II Facts to Fall Asleep To — No Adverts",
+    "views": 31000,
+    "duration": 8543,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.32,
+    "url": "https://www.youtube.com/watch?v=VKErGB28YHQ"
+   },
+   {
+    "id": "yshlrs3TbS0",
+    "title": "The Strange World of Tudor London After Dark | Sleepy History",
+    "views": 60000,
+    "duration": 9501,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.63,
+    "url": "https://www.youtube.com/watch?v=yshlrs3TbS0"
+   },
+   {
+    "id": "fsDqn5Y5XdI",
+    "title": "What Mysteries Still Surround Stonehenge? — No Adverts",
+    "views": 86000,
+    "duration": 8381,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.9,
+    "url": "https://www.youtube.com/watch?v=fsDqn5Y5XdI"
+   },
+   {
+    "id": "XX4RyIrr8Zo",
+    "title": "What was Life like as a Gladiator? | Sleepy History",
+    "views": 30000,
+    "duration": 8581,
+    "published_estimate": "2026-09-30",
+    "tubelab_ratio": 0.31,
+    "url": "https://www.youtube.com/watch?v=XX4RyIrr8Zo"
+   },
+   {
+    "id": "sFhWh2nfuJs",
+    "title": "What Was it Really Like to live in Ancient Athens? | Sleepy History | No Adverts",
+    "views": 26000,
+    "duration": 8501,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.27,
+    "url": "https://www.youtube.com/watch?v=sFhWh2nfuJs"
+   },
+   {
+    "id": "T5cWhdA98Ds",
+    "title": "How Humans Evolved Over Millions of Years | Fall Asleep to History | No Adverts",
+    "views": 271000,
+    "duration": 8721,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.83,
+    "url": "https://www.youtube.com/watch?v=T5cWhdA98Ds"
+   },
+   {
+    "id": "4iiHf-tp_7o",
+    "title": "What was it Like to be an Explorer of the Seven Seas? | Sleepy History",
+    "views": 77000,
+    "duration": 8601,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.81,
+    "url": "https://www.youtube.com/watch?v=4iiHf-tp_7o"
+   },
+   {
+    "id": "m4TnnXuD-jw",
+    "title": "What Happened If You Broke the Law in Tudor England? | Sleepy History",
+    "views": 29000,
+    "duration": 10461,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.3,
+    "url": "https://www.youtube.com/watch?v=m4TnnXuD-jw"
+   },
+   {
+    "id": "7Maw8cShMrM",
+    "title": "What was Life Really like as an Ancient Egyptian? | Sleepy History",
+    "views": 220000,
+    "duration": 8541,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.3,
+    "url": "https://www.youtube.com/watch?v=7Maw8cShMrM"
+   },
+   {
+    "id": "-OJHeHP0XGM",
+    "title": "How did we Survive the Dark Ages?! | Sleepy History",
+    "views": 197000,
+    "duration": 8801,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.06,
+    "url": "https://www.youtube.com/watch?v=-OJHeHP0XGM"
+   },
+   {
+    "id": "A1OxjNfcb6Q",
+    "title": "100 Sleepy Facts About the Salem Witchcraft Trials — Fall Asleep to History — No Adverts",
+    "views": 41000,
+    "duration": 8321,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.43,
+    "url": "https://www.youtube.com/watch?v=A1OxjNfcb6Q"
+   },
+   {
+    "id": "FUjs4y4ve3A",
+    "title": "What Life Was Really Like as a Pirate | History for Sleep | No Adverts",
+    "views": 56000,
+    "duration": 9041,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.59,
+    "url": "https://www.youtube.com/watch?v=FUjs4y4ve3A"
+   },
+   {
+    "id": "-1bP3PB1XcE",
+    "title": "What Was Life Really Like as a Medieval Monk? | Sleepy History",
+    "views": 37000,
+    "duration": 10741,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.39,
+    "url": "https://www.youtube.com/watch?v=-1bP3PB1XcE"
+   },
+   {
+    "id": "UzSj1FHDIQs",
+    "title": "What Life Was Really Like in Tudor England | History for Sleep | No Adverts",
+    "views": 236000,
+    "duration": 8901,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 2.47,
+    "url": "https://www.youtube.com/watch?v=UzSj1FHDIQs"
+   },
+   {
+    "id": "keqvFm9BWgA",
+    "title": "100 Greatest Armies in History — Fall Asleep to History — No Adverts",
+    "views": 30000,
+    "duration": 9101,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.31,
+    "url": "https://www.youtube.com/watch?v=keqvFm9BWgA"
+   },
+   {
+    "id": "mjevlV0LZ4o",
+    "title": "The Remarkable Construction of the Empire State Building | Calm Bedtime History | No Adverts",
+    "views": 10000,
+    "duration": 8261,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.1,
+    "url": "https://www.youtube.com/watch?v=mjevlV0LZ4o"
+   },
+   {
+    "id": "5jqciW2QOT4",
+    "title": "What Was it Really Like to be a Medieval Peasant? | Fall Asleep to History | No Adverts",
+    "views": 41000,
+    "duration": 8921,
+    "published_estimate": "2026-08-30",
+    "tubelab_ratio": 0.43,
+    "url": "https://www.youtube.com/watch?v=5jqciW2QOT4"
+   },
+   {
+    "id": "mtHbyjNKCCE",
+    "title": "Medieval Markets — Fall Asleep to History — No Adverts",
+    "views": 25000,
+    "duration": 8361,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.26,
+    "url": "https://www.youtube.com/watch?v=mtHbyjNKCCE"
+   },
+   {
+    "id": "C1WKwQFjl3k",
+    "title": "How Ships Were Really Built Hundreds of Years Ago | History for Deep Sleep | No Adverts",
+    "views": 32000,
+    "duration": 8741,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.33,
+    "url": "https://www.youtube.com/watch?v=C1WKwQFjl3k"
+   },
+   {
+    "id": "ItBibCiNEio",
+    "title": "The Strange and Fascinating History of Egyptian Mummies | Relaxing History for Sleep | No Adverts",
+    "views": 34000,
+    "duration": 8721,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.36,
+    "url": "https://www.youtube.com/watch?v=ItBibCiNEio"
+   },
+   {
+    "id": "e74UkJId81E",
+    "title": "What Was it Really Like as a Soldier in WWI? | Sleepy History | No Ads",
+    "views": 10000,
+    "duration": 8421,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.1,
+    "url": "https://www.youtube.com/watch?v=e74UkJId81E"
+   },
+   {
+    "id": "IsvSKNU-_94",
+    "title": "What Life Was Really Like During the Black Death | Relaxing History for Sleep | No Adverts",
+    "views": 60000,
+    "duration": 8601,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.63,
+    "url": "https://www.youtube.com/watch?v=IsvSKNU-_94"
+   },
+   {
+    "id": "KWpVm4Dewfc",
+    "title": "What Was it Really Like to be a Caveman? | Sleepy History | No Adverts",
+    "views": 158000,
+    "duration": 8481,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 1.65,
+    "url": "https://www.youtube.com/watch?v=KWpVm4Dewfc"
+   },
+   {
+    "id": "d9joVGVqiIw",
+    "title": "What Life Was Really Like in Ancient Sparta | Relaxing History for Sleep | No Adverts",
+    "views": 61000,
+    "duration": 8581,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.64,
+    "url": "https://www.youtube.com/watch?v=d9joVGVqiIw"
+   },
+   {
+    "id": "v4OUeywaid4",
+    "title": "The Dark and Fascinating History of the Tower of London | History for Sleep | No Adverts",
+    "views": 91000,
+    "duration": 8401,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.95,
+    "url": "https://www.youtube.com/watch?v=v4OUeywaid4"
+   },
+   {
+    "id": "H4c3UongasQ",
+    "title": "A Peaceful Journey Through the Legends of Pirate History | Calm Bedtime History | No Adverts",
+    "views": 52000,
+    "duration": 8721,
+    "published_estimate": "2026-07-30",
+    "tubelab_ratio": 0.54,
+    "url": "https://www.youtube.com/watch?v=H4c3UongasQ"
+   },
+   {
+    "id": "VPhmDdrU7iI",
+    "title": "100 Sleepy Facts About Human Migration — Fall Asleep to History — No Adverts",
+    "views": 56000,
+    "duration": 8941,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.59,
+    "url": "https://www.youtube.com/watch?v=VPhmDdrU7iI"
+   },
+   {
+    "id": "nBh7zkRY_N4",
+    "title": "100 Sleepy Facts About Underwater Lost Cities — Fall Asleep to History — No Adverts",
+    "views": 62000,
+    "duration": 8821,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.65,
+    "url": "https://www.youtube.com/watch?v=nBh7zkRY_N4"
+   },
+   {
+    "id": "wUjqAz2ObIw",
+    "title": "100 Sleepy Facts About Early Aviation — Fall Asleep to History — No Adverts",
+    "views": 35000,
+    "duration": 8801,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.37,
+    "url": "https://www.youtube.com/watch?v=wUjqAz2ObIw"
+   },
+   {
+    "id": "UzrsignSKPk",
+    "title": "100 Sleepy Facts About Cleopatra’s Reign — Fall Asleep to History — No Adverts",
+    "views": 53000,
+    "duration": 8781,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.55,
+    "url": "https://www.youtube.com/watch?v=UzrsignSKPk"
+   },
+   {
+    "id": "XPOnZwfC7u0",
+    "title": "100 Sleepy Facts About Ghost Ships — Fall Asleep to History — No Adverts",
+    "views": 52000,
+    "duration": 8941,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.54,
+    "url": "https://www.youtube.com/watch?v=XPOnZwfC7u0"
+   },
+   {
+    "id": "wC5hekLV7Oc",
+    "title": "The Moon Landing | History for Deep Sleep | No Adverts",
+    "views": 42000,
+    "duration": 8661,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.44,
+    "url": "https://www.youtube.com/watch?v=wC5hekLV7Oc"
+   },
+   {
+    "id": "knnlVQUM12k",
+    "title": "100 Sleepy Facts About Celtic Tribes — Fall Asleep to History — No Adverts",
+    "views": 60000,
+    "duration": 8541,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.63,
+    "url": "https://www.youtube.com/watch?v=knnlVQUM12k"
+   },
+   {
+    "id": "ZKpDJrFhC08",
+    "title": "The Strange and Fascinating World of Ancient Cities | History for Sleep | No Adverts",
+    "views": 177000,
+    "duration": 8841,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 1.85,
+    "url": "https://www.youtube.com/watch?v=ZKpDJrFhC08"
+   },
+   {
+    "id": "UNAMnVC8O-A",
+    "title": "100 Sleepy Facts About Famous Explorers — Fall Asleep to History — No Adverts",
+    "views": 56000,
+    "duration": 8781,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 0.59,
+    "url": "https://www.youtube.com/watch?v=UNAMnVC8O-A"
+   },
+   {
+    "id": "yTQ-fov7_ts",
+    "title": "The Fascinating History of Medieval Castles | Fall Asleep to History | No Adverts",
+    "views": 227000,
+    "duration": 8841,
+    "published_estimate": "2026-06-30",
+    "tubelab_ratio": 2.37,
+    "url": "https://www.youtube.com/watch?v=yTQ-fov7_ts"
+   },
+   {
+    "id": "n_HMjCQMcFg",
+    "title": "100 Sleepy Facts About the History of China — Fall Asleep to History — No Adverts",
+    "views": 40000,
+    "duration": 9220,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.42,
+    "url": "https://www.youtube.com/watch?v=n_HMjCQMcFg"
+   },
+   {
+    "id": "yjRPYMMk_4s",
+    "title": "100 Sleepy Facts About Ancient Tombs — Fall Asleep to History — No Adverts",
+    "views": 44000,
+    "duration": 8041,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.46,
+    "url": "https://www.youtube.com/watch?v=yjRPYMMk_4s"
+   },
+   {
+    "id": "yvHwd70AJ0s",
+    "title": "What Life Was Really Like for the Vikings | History for Sleep | No Adverts",
+    "views": 231000,
+    "duration": 9061,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 2.42,
+    "url": "https://www.youtube.com/watch?v=yvHwd70AJ0s"
+   },
+   {
+    "id": "EZrLWf5lunU",
+    "title": "The History of London Explained Slowly and Calmly | No Adverts",
+    "views": 434000,
+    "duration": 7861,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 4.54,
+    "url": "https://www.youtube.com/watch?v=EZrLWf5lunU"
+   },
+   {
+    "id": "r1MbuGiE_2s",
+    "title": "100 Sleepy Facts About the Persian Empire — Fall Asleep to History — No Adverts",
+    "views": 43000,
+    "duration": 8761,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.45,
+    "url": "https://www.youtube.com/watch?v=r1MbuGiE_2s"
+   },
+   {
+    "id": "jL7SCHPfvr0",
+    "title": "100 Sleepy Facts About Arctic Expeditions — Fall Asleep to History — No Adverts",
+    "views": 27000,
+    "duration": 9101,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.28,
+    "url": "https://www.youtube.com/watch?v=jL7SCHPfvr0"
+   },
+   {
+    "id": "P5ePxpbX4pI",
+    "title": "The Fascinating Story of the Fall of Rome | Fall Asleep to History | No Adverts",
+    "views": 78000,
+    "duration": 8821,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.82,
+    "url": "https://www.youtube.com/watch?v=P5ePxpbX4pI"
+   },
+   {
+    "id": "xiJT1I6AY90",
+    "title": "The Greatest Inventions That Changed Human History | Relaxing History for Sleep | No Adverts",
+    "views": 223000,
+    "duration": 8401,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 2.33,
+    "url": "https://www.youtube.com/watch?v=xiJT1I6AY90"
+   },
+   {
+    "id": "fLFNOcPyQTU",
+    "title": "The Lost Cities of History | No Adverts",
+    "views": 323000,
+    "duration": 9321,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 3.38,
+    "url": "https://www.youtube.com/watch?v=fLFNOcPyQTU"
+   },
+   {
+    "id": "f4SXnSxl5yI",
+    "title": "100 Sleepy Facts About the History of Dinosaurs — Fall Asleep to History",
+    "views": 63000,
+    "duration": 8261,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.66,
+    "url": "https://www.youtube.com/watch?v=f4SXnSxl5yI"
+   },
+   {
+    "id": "3OwwKJ9qR9s",
+    "title": "100 Sleepy Facts About the Fall of the Soviet Union — Fall Asleep to History — No Adverts",
+    "views": 47000,
+    "duration": 9301,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 0.49,
+    "url": "https://www.youtube.com/watch?v=3OwwKJ9qR9s"
+   },
+   {
+    "id": "Ah58uaESJzc",
+    "title": "The Hidden World Beneath the Waves | America's Nuclear Submarines | Sleepy History",
+    "views": 142000,
+    "duration": 8673,
+    "published_estimate": "2026-05-30",
+    "tubelab_ratio": 1.49,
+    "url": "https://www.youtube.com/watch?v=Ah58uaESJzc"
+   },
+   {
+    "id": "G1cFpUwwkCc",
+    "title": "The Fascinating Story of How the FBI Began | Calm Bedtime History | No Adverts",
+    "views": 10000,
+    "duration": 8821,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.1,
+    "url": "https://www.youtube.com/watch?v=G1cFpUwwkCc"
+   },
+   {
+    "id": "0uCeQCI_SSE",
+    "title": "The Fascinating History of the Wild West | Fall Asleep to History | No Adverts",
+    "views": 308000,
+    "duration": 8941,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 3.22,
+    "url": "https://www.youtube.com/watch?v=0uCeQCI_SSE"
+   },
+   {
+    "id": "Snd19iAJCjo",
+    "title": "100 Sleepy Facts About the Space Race — Fall Asleep to History — No Adverts",
+    "views": 27000,
+    "duration": 8621,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.28,
+    "url": "https://www.youtube.com/watch?v=Snd19iAJCjo"
+   },
+   {
+    "id": "Z0u7S130UCw",
+    "title": "100 Sleepy Facts About the History of NATO — Fall Asleep to History — No Adverts",
+    "views": 5900,
+    "duration": 9001,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.06,
+    "url": "https://www.youtube.com/watch?v=Z0u7S130UCw"
+   },
+   {
+    "id": "ajzXBd38NXQ",
+    "title": "The Fascinating History of the Cold War | Relaxing History for Sleep | No Adverts",
+    "views": 72000,
+    "duration": 8881,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.75,
+    "url": "https://www.youtube.com/watch?v=ajzXBd38NXQ"
+   },
+   {
+    "id": "nnCC2wlm4w0",
+    "title": "100 Sleepy Facts About the Deepwater Horizon Explosion — Fall Asleep to History — No Adverts",
+    "views": 6000,
+    "duration": 7901,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.06,
+    "url": "https://www.youtube.com/watch?v=nnCC2wlm4w0"
+   },
+   {
+    "id": "nXCNERDoCC8",
+    "title": "100 Sleepy Facts About Ancient Pompeii — Fall Asleep to History - No Adverts",
+    "views": 32000,
+    "duration": 8582,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.33,
+    "url": "https://www.youtube.com/watch?v=nXCNERDoCC8"
+   },
+   {
+    "id": "8j2z-9tk1QQ",
+    "title": "100 Sleepy Facts About the Berlin Wall — Fall Asleep to History — No Adverts",
+    "views": 35000,
+    "duration": 8901,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 0.37,
+    "url": "https://www.youtube.com/watch?v=8j2z-9tk1QQ"
+   },
+   {
+    "id": "5NW5qUMCQpI",
+    "title": "The Incredible Story of the First Humans | No Adverts",
+    "views": 411000,
+    "duration": 8395,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 4.3,
+    "url": "https://www.youtube.com/watch?v=5NW5qUMCQpI"
+   },
+   {
+    "id": "9elebl4iwOw",
+    "title": "The Incredible History of Life on Earth | History for Sleep | No Adverts",
+    "views": 129000,
+    "duration": 8861,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 1.35,
+    "url": "https://www.youtube.com/watch?v=9elebl4iwOw"
+   },
+   {
+    "id": "LheSNj9s__A",
+    "title": "The Seven Wonders of the Ancient World | No Adverts",
+    "views": 446000,
+    "duration": 8121,
+    "published_estimate": "2026-04-30",
+    "tubelab_ratio": 4.67,
+    "url": "https://www.youtube.com/watch?v=LheSNj9s__A"
+   },
+   {
+    "id": "dUdnXXALx8A",
+    "title": "The Remarkable Lives of Henry VIII's Six Wives | Fall Asleep to History",
+    "views": 91000,
+    "duration": 8601,
+    "published_estimate": "2026-03-30",
+    "tubelab_ratio": 0.95,
+    "url": "https://www.youtube.com/watch?v=dUdnXXALx8A"
+   },
+   {
+    "id": "SXksjwpmFcI",
+    "title": "The Incredible Story Behind the First Atomic Bomb | Relaxing History for Sleep | No Adverts",
+    "views": 33000,
+    "duration": 8701,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 0.35,
+    "url": "https://www.youtube.com/watch?v=SXksjwpmFcI"
+   },
+   {
+    "id": "5LfzBnridhQ",
+    "title": "The Fascinating History of Ocean Exploration | No Adverts",
+    "views": 320000,
+    "duration": 8861,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 3.35,
+    "url": "https://www.youtube.com/watch?v=5LfzBnridhQ"
+   },
+   {
+    "id": "JZ_ODJ9xGzQ",
+    "title": "Shipwrecks Through the Ages | Fall Asleep to History | No Adverts",
+    "views": 68000,
+    "duration": 8321,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 0.71,
+    "url": "https://www.youtube.com/watch?v=JZ_ODJ9xGzQ"
+   },
+   {
+    "id": "-ASJBiDkIAE",
+    "title": "The Vietnam War Explained Slowly and Calmly | Relaxing History for Sleep | No Adverts",
+    "views": 104000,
+    "duration": 9401,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 1.09,
+    "url": "https://www.youtube.com/watch?v=-ASJBiDkIAE"
+   },
+   {
+    "id": "WJbcXI1VDDA",
+    "title": "The Rise and Fall of the British Empire | Relaxing History for Sleep | No Adverts",
+    "views": 98000,
+    "duration": 8641,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 1.03,
+    "url": "https://www.youtube.com/watch?v=WJbcXI1VDDA"
+   },
+   {
+    "id": "f9bhIX-mAAQ",
+    "title": "How Victorian Inventions Changed the World | Fall Asleep to History | No Adverts",
+    "views": 29000,
+    "duration": 9401,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 0.3,
+    "url": "https://www.youtube.com/watch?v=f9bhIX-mAAQ"
+   },
+   {
+    "id": "CU7_lWbO0Qk",
+    "title": "The Railroad That Connected America | History for Deep Sleep | No Adverts",
+    "views": 28000,
+    "duration": 8981,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 0.29,
+    "url": "https://www.youtube.com/watch?v=CU7_lWbO0Qk"
+   },
+   {
+    "id": "zHo4xCbH60I",
+    "title": "The Fascinating History of the American West | Relaxing History for Sleep | No Adverts",
+    "views": 85000,
+    "duration": 8861,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 0.89,
+    "url": "https://www.youtube.com/watch?v=zHo4xCbH60I"
+   },
+   {
+    "id": "JFbenR-iOso",
+    "title": "What Life Was Really Like in the 19th Century | Relaxing History for Sleep",
+    "views": 78000,
+    "duration": 8421,
+    "published_estimate": "2026-02-28",
+    "tubelab_ratio": 0.82,
+    "url": "https://www.youtube.com/watch?v=JFbenR-iOso"
+   },
+   {
+    "id": "n1xTqoEz_cQ",
+    "title": "The Incredible Story of the Industrial Revolution | Calm Bedtime History",
+    "views": 67000,
+    "duration": 9181,
+    "published_estimate": "2026-01-30",
+    "tubelab_ratio": 0.7,
+    "url": "https://www.youtube.com/watch?v=n1xTqoEz_cQ"
+   },
+   {
+    "id": "YnuPiNs2J70",
+    "title": "How Technology Changed the World Forever | Fall Asleep to History",
+    "views": 52000,
+    "duration": 8781,
+    "published_estimate": "2026-01-30",
+    "tubelab_ratio": 0.54,
+    "url": "https://www.youtube.com/watch?v=YnuPiNs2J70"
+   },
+   {
+    "id": "jHmYNmzWwIs",
+    "title": "World War I Explained Calmly | History for Deep Sleep",
+    "views": 48000,
+    "duration": 8261,
+    "published_estimate": "2026-01-30",
+    "tubelab_ratio": 0.5,
+    "url": "https://www.youtube.com/watch?v=jHmYNmzWwIs"
+   },
+   {
+    "id": "BuHfaCM1_oo",
+    "title": "The Incredible Story of Medicine Through the Ages | Calm Bedtime History",
+    "views": 49000,
+    "duration": 9264,
+    "published_estimate": "2026-01-30",
+    "tubelab_ratio": 0.51,
+    "url": "https://www.youtube.com/watch?v=BuHfaCM1_oo"
+   },
+   {
+    "id": "IRO9gH0e6MA",
+    "title": "The Most Relaxing Facts About Ancient Technology to Fall Asleep To — 432 hz",
+    "views": 233000,
+    "duration": 8844,
+    "published_estimate": "2026-01-30",
+    "tubelab_ratio": 2.44,
+    "url": "https://www.youtube.com/watch?v=IRO9gH0e6MA"
+   },
+   {
+    "id": "ZenUMNEo4hQ",
+    "title": "The Most Relaxing Facts About Medieval Knights to Fall Asleep To",
+    "views": 39000,
+    "duration": 8851,
+    "published_estimate": "2025-12-30",
+    "tubelab_ratio": 0.41,
+    "url": "https://www.youtube.com/watch?v=ZenUMNEo4hQ"
+   },
+   {
+    "id": "AFvFcOdpNrg",
+    "title": "Fall Asleep to the History of the Iron Age | Relaxing Bedtime Stories",
+    "views": 44000,
+    "duration": 7994,
+    "published_estimate": "2025-12-30",
+    "tubelab_ratio": 0.46,
+    "url": "https://www.youtube.com/watch?v=AFvFcOdpNrg"
+   },
+   {
+    "id": "8U00SlZtYp0",
+    "title": "100 Wonders of Ancient Egypt - Fall Asleep to History",
+    "views": 98000,
+    "duration": 8274,
+    "published_estimate": "2025-12-30",
+    "tubelab_ratio": 1.03,
+    "url": "https://www.youtube.com/watch?v=8U00SlZtYp0"
+   },
+   {
+    "id": "01bwE2gLFhg",
+    "title": "The Incredible Stories of Military History | Relaxing History for Sleep",
+    "views": 36000,
+    "duration": 8583,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.38,
+    "url": "https://www.youtube.com/watch?v=01bwE2gLFhg"
+   },
+   {
+    "id": "Kfdv98w2v-k",
+    "title": "The Most Relaxing Facts About The Bronze Age to Fall Asleep To",
+    "views": 75000,
+    "duration": 8782,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.78,
+    "url": "https://www.youtube.com/watch?v=Kfdv98w2v-k"
+   },
+   {
+    "id": "c_PiE-bckcY",
+    "title": "The Most Relaxing Facts About The Stone Age to Fall Asleep To",
+    "views": 235000,
+    "duration": 8836,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 2.46,
+    "url": "https://www.youtube.com/watch?v=c_PiE-bckcY"
+   },
+   {
+    "id": "wA2mOSnDBdk",
+    "title": "The American Civil War Explained Calmly | Relaxing History to Fall Asleep To",
+    "views": 129000,
+    "duration": 9096,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.35,
+    "url": "https://www.youtube.com/watch?v=wA2mOSnDBdk"
+   },
+   {
+    "id": "_hFQIpOyZlY",
+    "title": "The Fascinating History of Ancient India | Relaxing History for Sleep",
+    "views": 51000,
+    "duration": 8572,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.53,
+    "url": "https://www.youtube.com/watch?v=_hFQIpOyZlY"
+   },
+   {
+    "id": "anC1vE3XSFs",
+    "title": "The Most Relaxing Facts About Ancient Rome to Fall Asleep To",
+    "views": 137000,
+    "duration": 7762,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.43,
+    "url": "https://www.youtube.com/watch?v=anC1vE3XSFs"
+   },
+   {
+    "id": "Zru-2dnZUU8",
+    "title": "The Most Relaxing Facts About Ancient Greece to Fall Asleep To",
+    "views": 164000,
+    "duration": 8632,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.72,
+    "url": "https://www.youtube.com/watch?v=Zru-2dnZUU8"
+   },
+   {
+    "id": "0B78R6-rW2I",
+    "title": "100 Facts About Roman Gladiators — Fall Asleep to History",
+    "views": 18000,
+    "duration": 8565,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.19,
+    "url": "https://www.youtube.com/watch?v=0B78R6-rW2I"
+   },
+   {
+    "id": "TKwr2p6GHZI",
+    "title": "100 Facts About The Spartans — Fall Asleep to History",
+    "views": 24000,
+    "duration": 7393,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.25,
+    "url": "https://www.youtube.com/watch?v=TKwr2p6GHZI"
+   },
+   {
+    "id": "Pkxneh3BaPI",
+    "title": "Alexander the Great and the Empire That Changed History | Relaxing Bedtime History",
+    "views": 32000,
+    "duration": 7926,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.33,
+    "url": "https://www.youtube.com/watch?v=Pkxneh3BaPI"
+   },
+   {
+    "id": "9c2KnmJZAeo",
+    "title": "The Fascinating History of Pirates | Relaxing History for Sleep | No Adverts",
+    "views": 79000,
+    "duration": 7832,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.83,
+    "url": "https://www.youtube.com/watch?v=9c2KnmJZAeo"
+   },
+   {
+    "id": "vt8sXXKVWFs",
+    "title": "The Mysterious History of the Egyptian Pyramids",
+    "views": 174000,
+    "duration": 7784,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.82,
+    "url": "https://www.youtube.com/watch?v=vt8sXXKVWFs"
+   },
+   {
+    "id": "TtRD2ydBqOo",
+    "title": "The Incredible Story of the Viking Age | No Adverts",
+    "views": 99000,
+    "duration": 7713,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 1.04,
+    "url": "https://www.youtube.com/watch?v=TtRD2ydBqOo"
+   },
+   {
+    "id": "HxneyMX2cXE",
+    "title": "The Fascinating History of the Samurai | Relaxing History for Sleep | No Adverts",
+    "views": 83000,
+    "duration": 7927,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.87,
+    "url": "https://www.youtube.com/watch?v=HxneyMX2cXE"
+   },
+   {
+    "id": "F3HAt1Q89f0",
+    "title": "The Incredible Story of the Aztec Civilisation | Fall Asleep to History | No Adverts",
+    "views": 33000,
+    "duration": 7201,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.35,
+    "url": "https://www.youtube.com/watch?v=F3HAt1Q89f0"
+   },
+   {
+    "id": "Nt5-9cwdxoo",
+    "title": "The Incredible World of the Ancient Maya | Calm Bedtime History | No Adverts",
+    "views": 50000,
+    "duration": 7201,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.52,
+    "url": "https://www.youtube.com/watch?v=Nt5-9cwdxoo"
+   },
+   {
+    "id": "xJIM0U9yE4c",
+    "title": "The Incredible Story of World War II Told Gently | Fall Asleep to History | No Adverts",
+    "views": 335000,
+    "duration": 7214,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 3.5,
+    "url": "https://www.youtube.com/watch?v=xJIM0U9yE4c"
+   },
+   {
+    "id": "9q9x951yODU",
+    "title": "The Fascinating History of the Ottoman Empire | Relaxing History for Sleep | No Adverts",
+    "views": 32000,
+    "duration": 7204,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 0.33,
+    "url": "https://www.youtube.com/watch?v=9q9x951yODU"
+   },
+   {
+    "id": "Jm0kwGMZvXI",
+    "title": "Ancient Egypt: A Relaxing Journey Through Ancient History | Fall Asleep to History | No Adverts",
+    "views": 318000,
+    "duration": 7201,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 3.33,
+    "url": "https://www.youtube.com/watch?v=Jm0kwGMZvXI"
+   },
+   {
+    "id": "KUt6o_toe6s",
+    "title": "The Roman Empire: A Relaxing Journey Through Ancient History | Fall Asleep to History | No Adverts",
+    "views": 198000,
+    "duration": 7201,
+    "published_estimate": "2025-11-30",
+    "tubelab_ratio": 2.07,
+    "url": "https://www.youtube.com/watch?v=KUt6o_toe6s"
+   }
+  ],
+  "age_months": 12.0,
+  "outliers_2x": 32,
+  "outliers_3x": 22,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  }
+ }
+]

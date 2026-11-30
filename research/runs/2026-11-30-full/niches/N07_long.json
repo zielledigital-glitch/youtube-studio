@@ -1,0 +1,16 @@
+{
+ "niche": "animated mysteries (paint-explainer style)",
+ "format": "animated mysteries (paint-explainer style)",
+ "language": "en",
+ "profiles": "N07_long_profiles.json",
+ "money": "N07_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "unsolved mysteries",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult general-interest mysteries. difficulty 3: custom 2D paint-style art, research per video. risk low."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "niche": "animated true horror stories [SHORTS]",
+ "format": "animated true horror stories",
+ "language": "en",
+ "profiles": "N18_short_profiles.json",
+ "money": "N18_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "horror story",
+ "channels_from_relevance_search": 6,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: teen-skewing entertainment that some advertisers avoid. difficulty 3: 2D character animation. risk medium."
+ }
+}

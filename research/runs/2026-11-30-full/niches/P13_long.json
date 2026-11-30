@@ -1,0 +1,16 @@
+{
+ "niche": "histórias animadas storytime (PT)",
+ "format": "histórias animadas storytime (PT)",
+ "language": "pt",
+ "profiles": "P13_long_profiles.json",
+ "money": "P13_long_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "histórias animadas",
+ "channels_from_relevance_search": 1,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 5,
+  "policy_risk": "medium",
+  "notes": "tier: young audience. difficulty 5. risk medium."
+ }
+}

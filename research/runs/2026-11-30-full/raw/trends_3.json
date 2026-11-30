@@ -1,0 +1,149 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "worldwide",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "sci fi animation": {
+   "signal": "no data",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 0,
+   "mean": 0.0,
+   "slope_per_week": 0.0,
+   "rising_queries": []
+  },
+  "survival": {
+   "signal": "flat",
+   "first4_mean": 40.0,
+   "last4_mean": 43.8,
+   "peak": 46,
+   "mean": 39.5,
+   "slope_per_week": 0.024,
+   "rising_queries": [
+    {
+     "query": "bunker survival 1 year",
+     "value": 8900
+    },
+    {
+     "query": "survival for the fittest",
+     "value": 850
+    },
+    {
+     "query": "survival island full movie youtube",
+     "value": 600
+    },
+    {
+     "query": "survival the apocalypse",
+     "value": 350
+    },
+    {
+     "query": "survival of the thickest",
+     "value": 250
+    },
+    {
+     "query": "oxide survival island",
+     "value": 200
+    },
+    {
+     "query": "wilderness survival skills",
+     "value": 170
+    },
+    {
+     "query": "resident evil survival unit gameplay",
+     "value": 130
+    },
+    {
+     "query": "survival island movie",
+     "value": 110
+    },
+    {
+     "query": "palmon survival",
+     "value": 100
+    }
+   ]
+  },
+  "mini documentary": {
+   "signal": "no data",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 0,
+   "mean": 0.0,
+   "slope_per_week": 0.0,
+   "rising_queries": []
+  },
+  "animated story": {
+   "signal": "flat",
+   "first4_mean": 5.0,
+   "last4_mean": 5.0,
+   "peak": 5,
+   "mean": 4.5,
+   "slope_per_week": -0.003,
+   "rising_queries": [
+    {
+     "query": "toy story animated storybook",
+     "value": 80
+    },
+    {
+     "query": "hindi animated story",
+     "value": 60
+    },
+    {
+     "query": "animated bible story",
+     "value": 50
+    }
+   ]
+  },
+  "space": {
+   "signal": "flat",
+   "first4_mean": 67.8,
+   "last4_mean": 71.8,
+   "peak": 100,
+   "mean": 71.7,
+   "slope_per_week": 0.106,
+   "rising_queries": [
+    {
+     "query": "lesbian space princess",
+     "value": 14850
+    },
+    {
+     "query": "lesbian space princess trailer",
+     "value": 9800
+    },
+    {
+     "query": "lesbian space princess song",
+     "value": 9350
+    },
+    {
+     "query": "their brother lost in space",
+     "value": 9100
+    },
+    {
+     "query": "space king 5",
+     "value": 2100
+    },
+    {
+     "query": "tidal wave",
+     "value": 250
+    },
+    {
+     "query": "space probe",
+     "value": 190
+    },
+    {
+     "query": "thinking space 2",
+     "value": 190
+    },
+    {
+     "query": "thinking space",
+     "value": 180
+    },
+    {
+     "query": "space debris",
+     "value": 150
+    }
+   ]
+  }
+ }
+}

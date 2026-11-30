@@ -1,0 +1,16 @@
+{
+ "niche": "animated moral stories and fables (adult) [SHORTS]",
+ "format": "animated moral stories and fables (adult)",
+ "language": "en",
+ "profiles": "N28_short_profiles.json",
+ "money": "N28_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "moral story",
+ "channels_from_relevance_search": 3,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "high",
+  "notes": "tier: kids. difficulty 3. risk high: kid-directed cartoons."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "niche": "3D megaprojects and construction",
+ "format": "3D megaprojects and construction",
+ "language": "en",
+ "profiles": "N21_long_profiles.json",
+ "money": "N21_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "megaprojects",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "high",
+  "production_difficulty": 4,
+  "policy_risk": "low",
+  "notes": "tier: engineering/construction. difficulty 4: 3D construction scenes. risk low."
+ }
+}

@@ -1,0 +1,534 @@
+
+  animated science explainers (2D)  [animated science explainers (2D)]
+    VERDICT VALIDATED  opportunity 88 🟢  - 7 distinct channels with 3x outliers, 3 small channels growing
+      demand             56 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       65 🟡
+      production_ease    60 🟡
+    channels 8, median of medians 47500, 3x-outlier channels 7, small growing 3, 1M+ channels 1, fading 0, trend rising
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  3D how-it-works mechanisms  [3D how-it-works mechanisms]
+    VERDICT VALIDATED  opportunity 86 🟢  - 10 distinct channels with 3x outliers, 3 small channels growing
+      demand             79 🟢
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       88 🟢
+      production_ease    40 🔴
+    channels 10, median of medians 228750, 3x-outlier channels 10, small growing 3, 1M+ channels 3, fading 4, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Exploded Works: reach 8.98 > 3x sample median, left out of Openness
+
+  animated history on maps  [animated history on maps]
+    VERDICT VALIDATED  opportunity 80 🟢  - 11 distinct channels with 3x outliers, 3 small channels growing
+      demand             62 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       55 🟡
+      production_ease    80 🟢
+    channels 12, median of medians 70000, 3x-outlier channels 11, small growing 3, 1M+ channels 1, fading 6, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Map Empire: reach 28.78 > 3x sample median, left out of Openness
+    excluded: Cottereau: reach 14.54 > 3x sample median, left out of Openness
+    excluded: WLYE: reach 43.91 > 3x sample median, left out of Openness
+
+  2D animated storytime (narrator character)  [2D animated storytime (narrator character)]
+    VERDICT VALIDATED  opportunity 80 🟢  - 5 distinct channels with 3x outliers, 3 small channels growing
+      demand             97 🟢
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       45 🔴
+      production_ease    20 🔴
+    channels 10, median of medians 790250, 3x-outlier channels 5, small growing 3, 1M+ channels 5, fading 1, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: NotSoGreatAnimations: reach 13.52 > 3x sample median, left out of Openness
+    excluded: TRZ_FTB: reach 17.88 > 3x sample median, left out of Openness
+
+  POV "your life as" history  [POV "your life as" history]
+    VERDICT VALIDATED  opportunity 80 🟢  - 7 distinct channels with 3x outliers, 5 small channels growing
+      demand             62 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       65 🟡
+      production_ease    60 🟡
+    channels 8, median of medians 70000, 3x-outlier channels 7, small growing 5, 1M+ channels 0, fading 1, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Ink Story: reach 47.32 > 3x sample median, left out of Openness
+
+  survival and what-if scenarios  [survival and what-if scenarios]
+    VERDICT VALIDATED  opportunity 75 🟢  - 11 distinct channels with 3x outliers, 3 small channels growing
+      demand             66 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       37 🔴
+      production_ease    60 🟡
+    channels 12, median of medians 93750, 3x-outlier channels 11, small growing 3, 1M+ channels 0, fading 6, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Your Other Life: reach 28.14 > 3x sample median, left out of Openness
+    excluded: DoodleSurvivals: reach 23.01 > 3x sample median, left out of Openness
+
+  AI-generated sci-fi short films  [AI-generated sci-fi short films]
+    VERDICT VALIDATED  opportunity 74 🟢  - 9 distinct channels with 3x outliers, 9 small channels growing
+      demand             64 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       35 🔴
+      production_ease    60 🟡
+    channels 10, median of medians 85250, 3x-outlier channels 9, small growing 9, 1M+ channels 0, fading 0, trend no data
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  3D deep sea and thalassophobia  [3D deep sea and thalassophobia]
+    VERDICT VALIDATED  opportunity 72 🟢  - 8 distinct channels with 3x outliers, 2 small channels growing
+      demand             65 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       25 🔴
+      production_ease    60 🟡
+    channels 9, median of medians 86500, 3x-outlier channels 8, small growing 2, 1M+ channels 0, fading 0, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Following Stars fs: reach 17.44 > 3x sample median, left out of Openness
+
+  long history for sleep  [long history for sleep]
+    VERDICT PROMISING  opportunity 91 🟢  - signal on several channels but a gate is not met: channels 7<8
+      demand             57 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       69 🟡
+      production_ease    80 🟢
+    channels 7, median of medians 52500, 3x-outlier channels 7, small growing 3, 1M+ channels 0, fading 0, trend rising
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Serious History Compilations: reach 12.16 > 3x sample median, left out of Openness
+
+  animated economics and business  [animated economics and business]
+    VERDICT PROMISING  opportunity 90 🟢  - signal on several channels but a gate is not met: small growing 1<2
+      demand             73 🟢
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       95 🟢
+      production_ease    80 🟢
+    channels 8, median of medians 151250, 3x-outlier channels 7, small growing 1, 1M+ channels 1, fading 2, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Jet Crumbs: reach 10.41 > 3x sample median, left out of Openness
+
+  iceberg explained videos  [iceberg explained videos]
+    VERDICT PROMISING  opportunity 88 🟢  - signal on several channels but a gate is not met: small growing 0<2
+      demand             75 🟢
+      breakout          100 🟢
+      openness           54 🟡
+      money_signal       69 🟡
+      production_ease   100 🟢
+    channels 11, median of medians 184000, 3x-outlier channels 11, small growing 0, 1M+ channels 2, fading 0, trend rising
+    openness: TubeLab formula 54, median-reach 66 (lower one used)
+    excluded: Oscar Byrne: reach 4.7 > 3x sample median, left out of Openness
+    excluded: Kuhlaki: reach 4.05 > 3x sample median, left out of Openness
+    excluded: tanman5123: reach 2.67 > 3x sample median, left out of Openness
+    excluded: Pigpen: reach 3.13 > 3x sample median, left out of Openness
+
+  animated mysteries (paint-explainer style)  [animated mysteries (paint-explainer style)]
+    VERDICT PROMISING  opportunity 87 🟢  - signal on several channels but a gate is not met: channels 6<8, small growing 1<2
+      demand             93 🟢
+      breakout           95 🟢
+      openness           59 🟡
+      money_signal       63 🟡
+      production_ease    60 🟡
+    channels 6, median of medians 625750, 3x-outlier channels 5, small growing 1, 1M+ channels 5, fading 1, trend rising
+    openness: TubeLab formula 59, median-reach 100 (lower one used)
+    excluded: Pinoy Paint Explainer: reach 48.31 > 3x sample median, left out of Openness
+
+  3D crash and disaster reconstructions  [3D crash and disaster reconstructions]
+    VERDICT PROMISING  opportunity 81 🟢  - signal on several channels but a gate is not met: demand 40<50
+      demand             40 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       60 🟡
+      production_ease    40 🔴
+    channels 10, median of medians 16000, 3x-outlier channels 9, small growing 4, 1M+ channels 0, fading 3, trend rising
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: MERIDIAN : reach 53.23 > 3x sample median, left out of Openness
+    excluded: Heading Unknown: reach 46.63 > 3x sample median, left out of Openness
+
+  animated mythology and folklore  [animated mythology and folklore]
+    VERDICT PROMISING  opportunity 80 🟢  - signal on several channels but a gate is not met: channels 6<8, channels from relevance search 2<3
+      demand             64 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       63 🟡
+      production_ease    60 🟡
+    channels 6, median of medians 84500, 3x-outlier channels 5, small growing 3, 1M+ channels 1, fading 2, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  animated AI and tech explainers  [animated AI and tech explainers]
+    VERDICT PROMISING  opportunity 78 🟢  - signal on several channels but a gate is not met: channels 5<8, small growing 1<2
+      demand             81 🟢
+      breakout           80 🟢
+      openness           68 🟡
+      money_signal       92 🟢
+      production_ease    60 🟡
+    channels 5, median of medians 265000, 3x-outlier channels 4, small growing 1, 1M+ channels 1, fading 0, trend flat
+    openness: TubeLab formula 96, median-reach 68 (lower one used)
+    excluded: Silicon Up Close: reach 9.29 > 3x sample median, left out of Openness
+
+  life in the past (medieval, everyday)  [life in the past (medieval, everyday)]
+    VERDICT PROMISING  opportunity 77 🟢  - signal on several channels but a gate is not met: channels 5<8, demand 45<50
+      demand             45 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       72 🟢
+      production_ease    60 🟡
+    channels 5, median of medians 23000, 3x-outlier channels 4, small growing 2, 1M+ channels 0, fading 1, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Grim Ledger: reach 23.01 > 3x sample median, left out of Openness
+
+  mitología e historia animada (ES)  [mitología e historia animada (ES)]
+    VERDICT PROMISING  opportunity 76 🟢  - signal on several channels but a gate is not met: demand 47<50
+      demand             47 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       64 🟡
+      production_ease    60 🟡
+    channels 10, median of medians 26500, 3x-outlier channels 10, small growing 6, 1M+ channels 1, fading 1, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: El Cronista Irreverente: reach 11.03 > 3x sample median, left out of Openness
+    excluded: Menuda Historia: reach 12.09 > 3x sample median, left out of Openness
+
+  animated psychology and behaviour  [animated psychology and behaviour]
+    VERDICT PROMISING  opportunity 75 🟢  - signal on several channels but a gate is not met: demand 37<50
+      demand             37 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       66 🟡
+      production_ease    80 🟢
+    channels 10, median of medians 13050, 3x-outlier channels 9, small growing 2, 1M+ channels 0, fading 4, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Brainosophy: reach 79.91 > 3x sample median, left out of Openness
+    excluded: Reality Switch: reach 14.31 > 3x sample median, left out of Openness
+
+  3D space and scale comparisons  [3D space and scale comparisons]
+    VERDICT PROMISING  opportunity 75 🟢  - signal on several channels but a gate is not met: small growing 1<2
+      demand             59 🟡
+      breakout          100 🟢
+      openness           89 🟢
+      money_signal       55 🟡
+      production_ease    60 🟡
+    channels 11, median of medians 60000, 3x-outlier channels 10, small growing 1, 1M+ channels 0, fading 2, trend flat
+    openness: TubeLab formula 100, median-reach 89 (lower one used)
+    excluded: Hero Manager Data Verse: reach 19.86 > 3x sample median, left out of Openness
+
+  animated battles and military tech  [animated battles and military tech]
+    VERDICT PROMISING  opportunity 75 🟢  - signal on several channels but a gate is not met: demand 37<50
+      demand             37 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       64 🟡
+      production_ease    80 🟢
+    channels 10, median of medians 13250, 3x-outlier channels 10, small growing 3, 1M+ channels 1, fading 2, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: AtlasPopMaps: reach 12.79 > 3x sample median, left out of Openness
+    excluded: Ground Truth: reach 29.59 > 3x sample median, left out of Openness
+
+  3D megaprojects and construction  [3D megaprojects and construction]
+    VERDICT PROMISING  opportunity 73 🟢  - signal on several channels but a gate is not met: demand 0<50
+      demand              0 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       72 🟢
+      production_ease    40 🔴
+    channels 9, median of medians 608, 3x-outlier channels 5, small growing 2, 1M+ channels 0, fading 1, trend rising
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Datum : reach 60.13 > 3x sample median, left out of Openness
+
+  animated philosophy and stoicism  [animated philosophy and stoicism]
+    VERDICT PROMISING  opportunity 72 🟢  - signal on several channels but a gate is not met: channels 7<8, demand 49<50
+      demand             49 🔴
+      breakout          100 🟢
+      openness           71 🟢
+      money_signal       63 🟡
+      production_ease    80 🟢
+    channels 7, median of medians 29000, 3x-outlier channels 7, small growing 2, 1M+ channels 0, fading 2, trend flat
+    openness: TubeLab formula 71, median-reach 100 (lower one used)
+    excluded: Our Stoicism Stories: reach 6.3 > 3x sample median, left out of Openness
+    excluded: The Stoic Logic : reach 4.6 > 3x sample median, left out of Openness
+
+  filosofía y psicología animada (ES)  [filosofía y psicología animada (ES)]
+    VERDICT PROMISING  opportunity 70 🟡  - signal on several channels but a gate is not met: channels 7<8, demand 19<50, channels from relevance search 2<3
+      demand             19 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       60 🟡
+      production_ease    80 🟢
+    channels 7, median of medians 3800, 3x-outlier channels 6, small growing 3, 1M+ channels 0, fading 0, trend not checked
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: SDESERTOR: reach 17.42 > 3x sample median, left out of Openness
+    excluded: Limonesio: reach 25.12 > 3x sample median, left out of Openness
+
+  animated geography and borders  [animated geography and borders]
+    VERDICT PROMISING  opportunity 70 🟡  - signal on several channels but a gate is not met: channels 6<8, small growing 0<2
+      demand             55 🟡
+      breakout           90 🟢
+      openness           72 🟢
+      money_signal       57 🟡
+      production_ease    80 🟢
+    channels 6, median of medians 45000, 3x-outlier channels 6, small growing 0, 1M+ channels 1, fading 2, trend flat
+    openness: TubeLab formula 100, median-reach 72 (lower one used)
+
+  3D dinosaurs and prehistoric life  [3D dinosaurs and prehistoric life]
+    VERDICT PROMISING  opportunity 68 🟡  - signal on several channels but a gate is not met: channels 5<8
+      demand             63 🟡
+      breakout          100 🟢
+      openness           80 🟢
+      money_signal       35 🔴
+      production_ease    40 🔴
+    channels 5, median of medians 80000, 3x-outlier channels 5, small growing 3, 1M+ channels 0, fading 0, trend flat
+    openness: TubeLab formula 100, median-reach 80 (lower one used)
+    excluded: Super Beast Animals: 0.0012 likes/view, views look paid
+    excluded: Animals Beast Revolt: 0.0019 likes/view, views look paid
+    excluded: Fossil: reach 25.06 > 3x sample median, left out of Openness
+
+  3D "what happens if" curiosity Shorts (Zack D-style)  [3D "what happens if" curiosity Shorts (Zack D-style)]
+    VERDICT PROMISING  opportunity 65 🟡  - signal on several channels but a gate is not met: demand 25<50, channels from relevance search 2<3
+      demand             25 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       50 🟡
+      production_ease    40 🔴
+    channels 8, median of medians 5700, 3x-outlier channels 8, small growing 3, 1M+ channels 0, fading 3, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Xavork: 0.0019 likes/view, views look paid
+
+  3D animal comparisons and facts  [3D animal comparisons and facts]
+    VERDICT PROMISING  opportunity 64 🟡  - signal on several channels but a gate is not met: channels 6<8, demand 30<50
+      demand             30 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       28 🔴
+      production_ease    60 🟡
+    channels 6, median of medians 8100, 3x-outlier channels 5, small growing 3, 1M+ channels 1, fading 2, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  animated true horror stories  [animated true horror stories]
+    VERDICT PROMISING  opportunity 59 🟡  - signal on several channels but a gate is not met: small growing 1<2, opportunity 59<60, openness 15<50
+      demand             67 🟡
+      breakout          100 🟢
+      openness           15 🔴
+      money_signal       41 🔴
+      production_ease    60 🟡
+    channels 10, median of medians 102250, 3x-outlier channels 9, small growing 1, 1M+ channels 3, fading 1, trend flat
+    openness: TubeLab formula 15, median-reach 78 (lower one used)
+    excluded: Broccoli Animations: reach 0.74 > 3x sample median, left out of Openness
+    excluded: Foxymations: reach 2.37 > 3x sample median, left out of Openness
+    excluded: StickBait: reach 24.34 > 3x sample median, left out of Openness
+
+  animated Bible stories (adult)  [animated Bible stories (adult)]
+    VERDICT PROMISING  opportunity 59 🟡  - signal on several channels but a gate is not met: small growing 1<2, opportunity 59<60, demand 41<50, openness 29<50
+      demand             41 🔴
+      breakout          100 🟢
+      openness           29 🔴
+      money_signal       71 🟢
+      production_ease    40 🔴
+    channels 8, median of medians 16750, 3x-outlier channels 8, small growing 1, 1M+ channels 0, fading 2, trend flat
+    openness: TubeLab formula 100, median-reach 29 (lower one used)
+
+  terror animado (ES)  [terror animado (ES)]
+    VERDICT PROMISING  opportunity 58 🟡  - signal on several channels but a gate is not met: channels 5<8, small growing 1<2, opportunity 58<60, demand 49<50, channels from relevance search 1<3
+      demand             49 🔴
+      breakout           80 🟢
+      openness           60 🟡
+      money_signal       39 🔴
+      production_ease    60 🟡
+    channels 5, median of medians 30500, 3x-outlier channels 4, small growing 1, 1M+ channels 0, fading 0, trend not checked
+    openness: TubeLab formula 100, median-reach 60 (lower one used)
+    excluded: Kairox: reach 6.75 > 3x sample median, left out of Openness
+
+  storytime animado (ES)  [storytime animado (ES)]
+    VERDICT PROMISING  opportunity 53 🟡  - signal on several channels but a gate is not met: channels 5<8, small growing 1<2, opportunity 53<60, openness 17<50, channels from relevance search 1<3
+      demand             69 🟡
+      breakout           95 🟢
+      openness           17 🔴
+      money_signal       35 🔴
+      production_ease    20 🔴
+    channels 5, median of medians 117000, 3x-outlier channels 5, small growing 1, 1M+ channels 2, fading 2, trend flat
+    openness: TubeLab formula 17, median-reach 100 (lower one used)
+    excluded: ImaginaX: reach 12.23 > 3x sample median, left out of Openness
+    excluded: Historias perronas: reach 4.48 > 3x sample median, left out of Openness
+
+  história e mapas animados (PT)  [história e mapas animados (PT)]
+    VERDICT PROMISING  opportunity 50 🟡  - signal on several channels but a gate is not met: opportunity 50<60, demand 23<50, openness 6<50
+      demand             23 🔴
+      breakout          100 🟢
+      openness            6 🔴
+      money_signal       52 🟡
+      production_ease    80 🟢
+    channels 9, median of medians 5000, 3x-outlier channels 7, small growing 3, 1M+ channels 2, fading 0, trend flat
+    openness: TubeLab formula 6, median-reach 100 (lower one used)
+    excluded: mapa em panico: reach 31.76 > 3x sample median, left out of Openness
+    excluded: Mapa Animado BR: reach 47.53 > 3x sample median, left out of Openness
+    excluded: Professor Raposo: reach 2.3 > 3x sample median, left out of Openness
+
+  3D ancient-civilisation reconstructions  [3D ancient-civilisation reconstructions]
+    VERDICT PROMISING  opportunity 47 🔴  - signal on several channels but a gate is not met: small growing 1<2, opportunity 47<60, demand 12<50, openness 15<50
+      demand             12 🔴
+      breakout          100 🟢
+      openness           15 🔴
+      money_signal       62 🟡
+      production_ease    40 🔴
+    channels 9, median of medians 2300, 3x-outlier channels 6, small growing 1, 1M+ channels 1, fading 0, trend flat
+    openness: TubeLab formula 21, median-reach 15 (lower one used)
+    excluded: Rome Reconstructed: reach 11.35 > 3x sample median, left out of Openness
+    excluded: CRS ANIMDOCS: reach 22.13 > 3x sample median, left out of Openness
+
+  3D inside-the-human-body explainers  [3D inside-the-human-body explainers]
+    VERDICT PROMISING  opportunity 41 🔴  - signal on several channels but a gate is not met: small growing 1<2, opportunity 41<60, demand 0<50, openness 6<50
+      demand              0 🔴
+      breakout          100 🟢
+      openness            6 🔴
+      money_signal       54 🟡
+      production_ease    40 🔴
+    channels 9, median of medians 178, 3x-outlier channels 8, small growing 1, 1M+ channels 1, fading 3, trend no data
+    openness: TubeLab formula 8, median-reach 6 (lower one used)
+    excluded: Demystifying Science: reach 1.42 > 3x sample median, left out of Openness
+
+  how everyday things are made (history/3D)  [how everyday things are made (history/3D)]
+    VERDICT CROWDED  opportunity 53 🟡  - openness 34, no small channel breaking in
+      demand             23 🔴
+      breakout           45 🔴
+      openness           34 🔴
+      money_signal       64 🟡
+      production_ease    60 🟡
+    channels 6, median of medians 4750, 3x-outlier channels 3, small growing 0, 1M+ channels 1, fading 0, trend rising
+    openness: TubeLab formula 78, median-reach 34 (lower one used)
+
+  "E se" e curiosidades animadas (PT)  ["E se" e curiosidades animadas (PT)]
+    VERDICT INSUFFICIENT DATA  opportunity 74 🟢  - only 4 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             64 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       35 🔴
+      production_ease    60 🟡
+    channels 4, median of medians 83500, 3x-outlier channels 3, small growing 4, 1M+ channels 0, fading 0, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  animated true crime and heists  [animated true crime and heists]
+    VERDICT INSUFFICIENT DATA  opportunity 68 🟡  - only 3 on-topic channels profiled; need 5 to score, 8 to validate
+      demand            100 🟢
+      breakout           50 🟡
+      openness           60 🟡
+      money_signal       60 🟡
+      production_ease    60 🟡
+    channels 3, median of medians 1650000, 3x-outlier channels 2, small growing 1, 1M+ channels 1, fading 0, trend flat
+    openness: TubeLab formula 60, median-reach 100 (lower one used)
+    excluded: Cine 2D Animation: reach 344.83 > 3x sample median, left out of Openness
+
+  filosofia animada (PT)  [filosofia animada (PT)]
+    VERDICT INSUFFICIENT DATA  opportunity 62 🟡  - only 4 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             84 🟢
+      breakout           60 🟡
+      openness           20 🔴
+      money_signal       70 🟡
+      production_ease    80 🟢
+    channels 4, median of medians 328000, 3x-outlier channels 4, small growing 0, 1M+ channels 2, fading 1, trend not checked
+    openness: TubeLab formula 25, median-reach 20 (lower one used)
+
+  espaço e escala 3D (PT)  [espaço e escala 3D (PT)]
+    VERDICT INSUFFICIENT DATA  opportunity 60 🟡  - only 4 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             64 🟡
+      breakout           60 🟡
+      openness           45 🔴
+      money_signal       70 🟡
+      production_ease    60 🟡
+    channels 4, median of medians 84750, 3x-outlier channels 4, small growing 0, 1M+ channels 0, fading 0, trend not checked
+    openness: TubeLab formula 100, median-reach 45 (lower one used)
+
+  ciencia y curiosidades animadas (ES)  [ciencia y curiosidades animadas (ES)]
+    VERDICT INSUFFICIENT DATA  opportunity 55 🟡  - only 3 on-topic channels profiled; need 5 to score, 8 to validate
+      demand              3 🔴
+      breakout           65 🟡
+      openness          100 🟢
+      money_signal       60 🟡
+      production_ease    60 🟡
+    channels 3, median of medians 1200, 3x-outlier channels 3, small growing 1, 1M+ channels 0, fading 0, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  lendas e folclore animados (PT)  [lendas e folclore animados (PT)]
+    VERDICT INSUFFICIENT DATA  opportunity 53 🟡  - only 4 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             41 🔴
+      breakout           80 🟢
+      openness           53 🟡
+      money_signal       30 🔴
+      production_ease    60 🟡
+    channels 4, median of medians 16650, 3x-outlier channels 4, small growing 1, 1M+ channels 0, fading 1, trend not checked
+    openness: TubeLab formula 100, median-reach 53 (lower one used)
+
+  animated micro-documentaries  [animated micro-documentaries]
+    VERDICT INSUFFICIENT DATA  opportunity 52 🟡  - only 4 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             83 🟢
+      breakout           30 🔴
+      openness           30 🔴
+      money_signal       60 🟡
+      production_ease    60 🟡
+    channels 4, median of medians 312950, 3x-outlier channels 2, small growing 0, 1M+ channels 3, fading 0, trend no data
+    openness: TubeLab formula 52, median-reach 30 (lower one used)
+
+  histórias animadas storytime (PT)  [histórias animadas storytime (PT)]
+    VERDICT INSUFFICIENT DATA  opportunity 52 🟡  - only 2 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             40 🔴
+      breakout           50 🟡
+      openness          100 🟢
+      money_signal       35 🔴
+      production_ease    20 🔴
+    channels 2, median of medians 15725, 3x-outlier channels 2, small growing 1, 1M+ channels 0, fading 1, trend no data
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  animated word origins  [animated word origins]
+    VERDICT INSUFFICIENT DATA  opportunity 46 🔴  - only 3 on-topic channels profiled; need 5 to score, 8 to validate
+      demand              0 🔴
+      breakout           30 🔴
+      openness           54 🟡
+      money_signal       50 🟡
+      production_ease    80 🟢
+    channels 3, median of medians 43, 3x-outlier channels 2, small growing 0, 1M+ channels 0, fading 1, trend rising
+    openness: TubeLab formula 100, median-reach 54 (lower one used)
+
+  qué pasaría si animado (ES)  [qué pasaría si animado (ES)]
+    VERDICT AVOID  opportunity 86 🟢  - 4 of 7 channels fading (newest 10 videos < half the 10 before): a spike wearing off
+      demand             70 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       35 🔴
+      production_ease    60 🟡
+    channels 7, median of medians 124000, 3x-outlier channels 7, small growing 2, 1M+ channels 1, fading 4, trend rising
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Primer Nivel: reach 32.96 > 3x sample median, left out of Openness
+
+  Biblia animada (PT/ES)  [Biblia animada (PT/ES)]
+    VERDICT AVOID  opportunity 74 🟢  - 4 of 7 channels fading (newest 10 videos < half the 10 before): a spike wearing off
+      demand             49 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       63 🟡
+      production_ease    40 🔴
+    channels 7, median of medians 29000, 3x-outlier channels 6, small growing 2, 1M+ channels 0, fading 4, trend not checked
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  corpo humano 3D (PT)  [corpo humano 3D (PT)]
+    VERDICT AVOID  opportunity 64 🟡  - 3 of 5 channels fading (newest 10 videos < half the 10 before): a spike wearing off
+      demand              8 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       65 🟡
+      production_ease    40 🔴
+    channels 5, median of medians 1700, 3x-outlier channels 5, small growing 2, 1M+ channels 0, fading 3, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  animated moral stories and fables (adult)  [animated moral stories and fables (adult)]
+    VERDICT AVOID  opportunity 60 🟡  - policy risk judged high (reused / inauthentic / made-for-kids pattern)
+      demand             20 🔴
+      breakout           95 🟢
+      openness          100 🟢
+      money_signal       25 🔴
+      production_ease    60 🟡
+    channels 5, median of medians 4100, 3x-outlier channels 5, small growing 1, 1M+ channels 0, fading 1, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  Bands: 🟢 71+  🟡 50-70  🔴 <50. Money is a visible-signal score, not revenue.
+

@@ -1,0 +1,16 @@
+{
+ "niche": "3D how-it-works mechanisms [SHORTS]",
+ "format": "3D how-it-works mechanisms",
+ "language": "en",
+ "profiles": "N04_short_profiles.json",
+ "money": "N04_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "how it works",
+ "channels_from_relevance_search": 3,
+ "judgment": {
+  "advertiser_tier": "high",
+  "production_difficulty": 4,
+  "policy_risk": "low",
+  "notes": "tier: engineering/automotive/aviation hobbyist audience that tech and tool advertisers buy. difficulty 4: exploded 3D models of machines. risk low."
+ }
+}

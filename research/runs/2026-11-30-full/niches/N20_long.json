@@ -1,0 +1,16 @@
+{
+ "niche": "animated battles and military tech",
+ "format": "animated battles and military tech",
+ "language": "en",
+ "profiles": "N20_long_profiles.json",
+ "money": "N20_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "military",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: adult history/defence. difficulty 2: map/unit templates. risk low."
+ }
+}

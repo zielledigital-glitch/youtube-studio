@@ -1,0 +1,190 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "BR",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "curiosidades": {
+   "signal": "flat",
+   "first4_mean": 5.0,
+   "last4_mean": 6.0,
+   "peak": 7,
+   "mean": 5.2,
+   "slope_per_week": 0.006,
+   "rising_queries": [
+    {
+     "query": "curiosidades da copa do mundo",
+     "value": 1750
+    },
+    {
+     "query": "michael jackson curiosidades",
+     "value": 350
+    },
+    {
+     "query": "curiosidades da amazônia",
+     "value": 300
+    },
+    {
+     "query": "o gabinete de curiosidades netflix",
+     "value": 130
+    },
+    {
+     "query": "curiosidades sobre animais",
+     "value": 100
+    },
+    {
+     "query": "curiosidades animais",
+     "value": 80
+    },
+    {
+     "query": "curiosidades de animais",
+     "value": 50
+    },
+    {
+     "query": "curiosidades para crianças",
+     "value": 40
+    }
+   ]
+  },
+  "e se": {
+   "signal": "flat",
+   "first4_mean": 87.0,
+   "last4_mean": 85.8,
+   "peak": 100,
+   "mean": 85.7,
+   "slope_per_week": 0.077,
+   "rising_queries": [
+    {
+     "query": "se eu ficar e nem me testa",
+     "value": 59150
+    },
+    {
+     "query": "nao sei se e fanatismo",
+     "value": 9600
+    },
+    {
+     "query": "se piorou relaxa jorge e mateus",
+     "value": 8150
+    },
+    {
+     "query": "nao sei porque você se foi gostava tanto de você",
+     "value": 190
+    },
+    {
+     "query": "e se ele nao quiser fazer o mar se acalmar",
+     "value": 90
+    },
+    {
+     "query": "ouvi falar que vai se mudar daqui",
+     "value": 70
+    },
+    {
+     "query": "eu acho que a gente se apaixonou",
+     "value": 70
+    },
+    {
+     "query": "se eu te perdoar",
+     "value": 60
+    },
+    {
+     "query": "se meu coracao nao e mais seu lugar",
+     "value": 50
+    }
+   ]
+  },
+  "história": {
+   "signal": "flat",
+   "first4_mean": 83.0,
+   "last4_mean": 78.0,
+   "peak": 95,
+   "mean": 83.6,
+   "slope_per_week": -0.086,
+   "rising_queries": [
+    {
+     "query": "a história de joana novela mexicana",
+     "value": 3750
+    },
+    {
+     "query": "a história de joana",
+     "value": 3500
+    },
+    {
+     "query": "história de joana",
+     "value": 1700
+    },
+    {
+     "query": "historia dos 3 porquinhos",
+     "value": 190
+    },
+    {
+     "query": "historia de casal",
+     "value": 80
+    },
+    {
+     "query": "história para dormir",
+     "value": 80
+    },
+    {
+     "query": "história de fnaf",
+     "value": 50
+    },
+    {
+     "query": "história de dormir",
+     "value": 40
+    }
+   ]
+  },
+  "mistérios": {
+   "signal": "flat",
+   "first4_mean": 2.0,
+   "last4_mean": 2.2,
+   "peak": 3,
+   "mean": 2.1,
+   "slope_per_week": 0.006,
+   "rising_queries": [
+    {
+     "query": "liga mistério",
+     "value": 700
+    },
+    {
+     "query": "os mistérios de olam",
+     "value": 140
+    },
+    {
+     "query": "senhor dos mistérios",
+     "value": 90
+    },
+    {
+     "query": "mistérios do espaço",
+     "value": 50
+    },
+    {
+     "query": "caçadores de mistérios",
+     "value": 50
+    },
+    {
+     "query": "mistérios da meia noite",
+     "value": 50
+    },
+    {
+     "query": "mistérios animais",
+     "value": 50
+    },
+    {
+     "query": "mistérios da meia-noite",
+     "value": 40
+    }
+   ]
+  },
+  "histórias animadas": {
+   "signal": "no data",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 0,
+   "mean": 0.0,
+   "slope_per_week": 0.0,
+   "rising_queries": []
+  }
+ }
+}

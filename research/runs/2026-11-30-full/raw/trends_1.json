@@ -1,0 +1,162 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "worldwide",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "what happens if": {
+   "signal": "flat",
+   "first4_mean": 14.2,
+   "last4_mean": 16.2,
+   "peak": 20,
+   "mean": 15.0,
+   "slope_per_week": -0.031,
+   "rising_queries": [
+    {
+     "query": "what happens if trump loses midterms",
+     "value": 11250
+    },
+    {
+     "query": "what happens if democrats win midterms",
+     "value": 6950
+    },
+    {
+     "query": "what happens if you do planks everyday",
+     "value": 2750
+    },
+    {
+     "query": "what happens if you stop using shampoo",
+     "value": 300
+    },
+    {
+     "query": "what happens if you masturbate every day",
+     "value": 250
+    },
+    {
+     "query": "what happens if you stare at a mirror for too long",
+     "value": 250
+    },
+    {
+     "query": "what happens if you leave lumiose city",
+     "value": 200
+    },
+    {
+     "query": "what happens if you do 100 squats a day",
+     "value": 120
+    },
+    {
+     "query": "what happens if you never sleep",
+     "value": 120
+    },
+    {
+     "query": "what happens if you sell your soul in demonology roblox",
+     "value": 120
+    }
+   ]
+  },
+  "human body animation": {
+   "signal": "no data",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 0,
+   "mean": 0.0,
+   "slope_per_week": 0.0,
+   "rising_queries": []
+  },
+  "science explained": {
+   "signal": "rising",
+   "first4_mean": 1.5,
+   "last4_mean": 3.0,
+   "peak": 3,
+   "mean": 1.6,
+   "slope_per_week": 0.038,
+   "rising_queries": [
+    {
+     "query": "project hail mary",
+     "value": 62450
+    },
+    {
+     "query": "project hail mary science explained",
+     "value": 57650
+    },
+    {
+     "query": "science facts",
+     "value": 200
+    },
+    {
+     "query": "history explained",
+     "value": 160
+    },
+    {
+     "query": "history",
+     "value": 150
+    }
+   ]
+  },
+  "how it works": {
+   "signal": "flat",
+   "first4_mean": 7.5,
+   "last4_mean": 9.0,
+   "peak": 10,
+   "mean": 7.8,
+   "slope_per_week": 0.028,
+   "rising_queries": [
+    {
+     "query": "mrna vaccine how it works",
+     "value": 170
+    },
+    {
+     "query": "what is ipo and how it works",
+     "value": 160
+    },
+    {
+     "query": "what is sip and how it works",
+     "value": 100
+    },
+    {
+     "query": "ai how it works",
+     "value": 60
+    }
+   ]
+  },
+  "psychology": {
+   "signal": "flat",
+   "first4_mean": 76.5,
+   "last4_mean": 73.0,
+   "peak": 100,
+   "mean": 72.3,
+   "slope_per_week": -0.057,
+   "rising_queries": [
+    {
+     "query": "introvert psychology",
+     "value": 140
+    },
+    {
+     "query": "psychology says",
+     "value": 120
+    },
+    {
+     "query": "trading psychology for beginners",
+     "value": 70
+    },
+    {
+     "query": "sports psychology",
+     "value": 50
+    },
+    {
+     "query": "dog psychology",
+     "value": 50
+    },
+    {
+     "query": "body language psychology",
+     "value": 50
+    },
+    {
+     "query": "psychology documentary",
+     "value": 50
+    }
+   ]
+  }
+ }
+}

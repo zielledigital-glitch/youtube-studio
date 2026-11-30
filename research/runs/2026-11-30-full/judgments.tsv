@@ -1,0 +1,48 @@
+N01	medium	4	medium	what happens if	tier: general curiosity about body/science, but Shorts viewers skew young (judgment). difficulty 4: outliers are 3D character scenes with camera moves. risk medium: heavy AI 3D, some body/medical claims.
+N02	medium	4	medium	human body animation	tier: anatomy curiosity, not health purchase decisions (judgment, one step below 'health'). difficulty 4: 3D organ/anatomy scenes. risk medium: medical claims.
+N03	medium	3	low	science explained	tier: adult general science. difficulty 3: custom 2D illustration with limited animation. risk low: original scripts, educational.
+N04	high	4	low	how it works	tier: engineering/automotive/aviation hobbyist audience that tech and tool advertisers buy. difficulty 4: exploded 3D models of machines. risk low.
+N05	medium	2	low	psychology	tier: adult self-improvement/psychology. difficulty 2: stick-figure / simple 2D templates. risk low.
+N06	medium	2	medium	stoicism	tier: adult self-improvement. difficulty 2: simple 2D, often AI stills. risk medium: many channels are templated AI voice + AI images (stoic 'relationship stories').
+N07	medium	3	low	unsolved mysteries	tier: adult general-interest mysteries. difficulty 3: custom 2D paint-style art, research per video. risk low.
+N08	medium	2	low	history map	tier: adult history. difficulty 2: map animation templates; +research. risk low.
+N09	medium	4	medium	ancient civilizations	tier: adult history. difficulty 4: 3D or AI-rendered reconstructions. risk medium: heavy AI visuals, speculative 'mystery solved' claims.
+N10	low	3	medium	sci fi animation	tier: entertainment, no buying intent. difficulty 3: AI video generation + editing, needs many generations per minute. risk medium: AI video with original scripts; slop risk if mass-produced.
+N11	low	3	medium	survival	tier: titles target teens (crush, school, zombie). difficulty 3: custom 2D characters. risk medium: AI 2D mass production common.
+N12	medium	3	low	mini documentary	tier: adult history/current affairs. difficulty 3: 2D illustration + maps. risk low.
+N13	low	5	medium	animated story	tier: young audience. difficulty 5: character animation and acting. risk medium: kid appeal.
+N14	medium	3	low	space	tier: adult science. difficulty 3: reused 3D scale scenes (4 minus 1 for the reused rig). risk low.
+N15	low	3	low	deep sea	tier: short entertainment, young-skewing (thalassophobia shorts). difficulty 3: reused 3D ocean scenes. risk low.
+N16	low	4	medium	dinosaurs	tier: strong kid appeal. difficulty 4: animated 3D creatures. risk medium: made-for-kids risk.
+N17	medium	3	low	mythology	tier: adult culture/history. difficulty 3: custom 2D illustration. risk low.
+N18	low	3	medium	horror story	tier: teen-skewing entertainment that some advertisers avoid. difficulty 3: 2D character animation. risk medium.
+N19	medium	4	medium	plane crash	tier: adult aviation/safety. difficulty 4: 3D aircraft scenes + research. risk medium: recent real victims (tragedy).
+N20	medium	2	low	military	tier: adult history/defence. difficulty 2: map/unit templates. risk low.
+N21	high	4	low	megaprojects	tier: engineering/construction. difficulty 4: 3D construction scenes. risk low.
+N22	high	2	low	economics explained	tier: personal finance/business. difficulty 2: simple 2D/icons. risk low.
+N23	medium	3	medium	heist	tier: adult true crime. difficulty 3. risk medium: real victims.
+N24	medium	3	low	medieval	tier: adult history. difficulty 3: custom 2D. risk low.
+N25	medium	2	low	geography	tier: adult geography. difficulty 2: maps. risk low.
+N26	medium	4	medium	bible stories	tier: adult faith audience (books, apps). difficulty 4: cinematic AI/3D scenes. risk medium: heavy AI visuals; some content made for kids.
+N27	low	3	medium	animal facts	tier: kid appeal. difficulty 3: reused 3D creature comparisons. risk medium: made-for-kids risk.
+N28	low	3	high	moral story	tier: kids. difficulty 3. risk high: kid-directed cartoons.
+N29	medium	2	medium	history for sleep	tier: adult history. difficulty 2: stills + long narration. risk medium: long, repetitive AI narration is the inauthentic-content pattern.
+N30	high	3	low	ai explained	tier: technology/software. difficulty 3: custom 2D. risk low.
+N31	medium	3	low	food history	tier: adult general interest. difficulty 3. risk low.
+N32	medium	3	low	pov	tier: adult history. difficulty 3: custom 2D/AI illustration. risk low.
+N33	medium	1	medium	iceberg explained	tier: adult internet-culture. difficulty 1: images + text tiers + voice. risk medium: relies on third-party clips/images.
+N34	medium	2	low	etymology	tier: adult language/education. difficulty 2. risk low.
+P01	low	3	medium	e se	tier: teen what-if. difficulty 3. risk medium: AI 2D mass production.
+P02	medium	4	medium	curiosidades	tier: anatomy curiosity. difficulty 4: 3D. risk medium: medical claims.
+P06	medium	2	low	não medido	tier: adult philosophy. difficulty 2. risk low.
+P08	medium	2	low	história	tier: adult history. difficulty 2. risk low.
+P13	low	5	medium	histórias animadas	tier: young audience. difficulty 5. risk medium.
+E11	low	3	medium	qué pasaría si	tier: teen what-if. difficulty 3. risk medium.
+E17	medium	3	low	historia	tier: adult history/mythology. difficulty 3. risk low.
+E18	low	3	medium	no medido	tier: teen horror. difficulty 3. risk medium.
+E13	low	5	medium	historias animadas	tier: young audience. difficulty 5. risk medium.
+E06	medium	2	low	no medido	tier: adult philosophy/psychology. difficulty 2. risk low.
+E03	medium	3	low	curiosidades	tier: adult science. difficulty 3. risk low.
+X26	medium	4	medium	no medido	tier: faith audience. difficulty 4. risk medium.
+P14	medium	3	low	não medido	tier: adult science. difficulty 3: reused 3D scale scenes. risk low.
+P17	low	3	medium	não medido	tier: folklore content skews to children in the sample (school/cartoon framing). difficulty 3. risk medium: made-for-kids risk.

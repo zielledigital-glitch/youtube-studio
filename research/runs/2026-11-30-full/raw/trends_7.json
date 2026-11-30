@@ -1,0 +1,138 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "worldwide",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "ai explained": {
+   "signal": "flat",
+   "first4_mean": 1.2,
+   "last4_mean": 1.5,
+   "peak": 2,
+   "mean": 0.8,
+   "slope_per_week": 0.019,
+   "rising_queries": [
+    {
+     "query": "ai bubble",
+     "value": 200
+    },
+    {
+     "query": "ai bubble explained",
+     "value": 200
+    },
+    {
+     "query": "generative ai explained",
+     "value": 140
+    },
+    {
+     "query": "ai explained simply",
+     "value": 130
+    },
+    {
+     "query": "ai tools explained",
+     "value": 70
+    }
+   ]
+  },
+  "food history": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 0.8,
+   "peak": 1,
+   "mean": 0.2,
+   "slope_per_week": 0.015,
+   "rising_queries": [
+    {
+     "query": "history of italian food",
+     "value": 160
+    },
+    {
+     "query": "food preservation history",
+     "value": 60
+    },
+    {
+     "query": "max miller",
+     "value": 50
+    },
+    {
+     "query": "documentary",
+     "value": 50
+    },
+    {
+     "query": "history documentary",
+     "value": 50
+    },
+    {
+     "query": "food documentary",
+     "value": 50
+    }
+   ]
+  },
+  "pov": {
+   "signal": "flat",
+   "first4_mean": 36.8,
+   "last4_mean": 45.2,
+   "peak": 100,
+   "mean": 41.2,
+   "slope_per_week": 0.133,
+   "rising_queries": [
+    {
+     "query": "horse riding pov",
+     "value": 300
+    },
+    {
+     "query": "falcons flight pov",
+     "value": 190
+    }
+   ]
+  },
+  "iceberg explained": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 0.2,
+   "peak": 1,
+   "mean": 0.0,
+   "slope_per_week": 0.003,
+   "rising_queries": []
+  },
+  "etymology": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 1,
+   "mean": 0.1,
+   "slope_per_week": 0.001,
+   "rising_queries": [
+    {
+     "query": "etymology pronunciation",
+     "value": 450
+    },
+    {
+     "query": "greek etymology",
+     "value": 350
+    },
+    {
+     "query": "etymology dictionary",
+     "value": 250
+    },
+    {
+     "query": "etymology definition",
+     "value": 170
+    },
+    {
+     "query": "etymology online",
+     "value": 170
+    },
+    {
+     "query": "etymology of god",
+     "value": 60
+    },
+    {
+     "query": "etymology meaning",
+     "value": 60
+    }
+   ]
+  }
+ }
+}

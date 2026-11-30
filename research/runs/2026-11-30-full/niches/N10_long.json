@@ -1,0 +1,16 @@
+{
+ "niche": "AI-generated sci-fi short films",
+ "format": "AI-generated sci-fi short films",
+ "language": "en",
+ "profiles": "N10_long_profiles.json",
+ "money": "N10_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "sci fi animation",
+ "channels_from_relevance_search": 8,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: entertainment, no buying intent. difficulty 3: AI video generation + editing, needs many generations per minute. risk medium: AI video with original scripts; slop risk if mass-produced."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "niche": "filosofia animada (PT) [SHORTS]",
+ "format": "filosofia animada (PT)",
+ "language": "pt",
+ "profiles": "P06_short_profiles.json",
+ "money": "P06_short_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "não medido",
+ "channels_from_relevance_search": 2,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: adult philosophy. difficulty 2. risk low."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "niche": "qué pasaría si animado (ES) [SHORTS]",
+ "format": "qué pasaría si animado (ES)",
+ "language": "es",
+ "profiles": "E11_short_profiles.json",
+ "money": "E11_short_money.json",
+ "trends": "../raw/trends_es.json",
+ "trend_term": "qué pasaría si",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: teen what-if. difficulty 3. risk medium."
+ }
+}

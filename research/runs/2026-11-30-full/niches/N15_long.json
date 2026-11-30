@@ -1,0 +1,16 @@
+{
+ "niche": "3D deep sea and thalassophobia",
+ "format": "3D deep sea and thalassophobia",
+ "language": "en",
+ "profiles": "N15_long_profiles.json",
+ "money": "N15_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "deep sea",
+ "channels_from_relevance_search": 7,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: short entertainment, young-skewing (thalassophobia shorts). difficulty 3: reused 3D ocean scenes. risk low."
+ }
+}

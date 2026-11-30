@@ -1,0 +1,16 @@
+{
+ "niche": "terror animado (ES)",
+ "format": "terror animado (ES)",
+ "language": "es",
+ "profiles": "E18_long_profiles.json",
+ "money": "E18_long_money.json",
+ "trends": "../raw/trends_es.json",
+ "trend_term": "no medido",
+ "channels_from_relevance_search": 1,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: teen horror. difficulty 3. risk medium."
+ }
+}
