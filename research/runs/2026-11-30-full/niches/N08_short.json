@@ -1,0 +1,16 @@
+{
+ "niche": "animated history on maps [SHORTS]",
+ "format": "animated history on maps",
+ "language": "en",
+ "profiles": "N08_short_profiles.json",
+ "money": "N08_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "history map",
+ "channels_from_relevance_search": 8,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: adult history. difficulty 2: map animation templates; +research. risk low."
+ }
+}

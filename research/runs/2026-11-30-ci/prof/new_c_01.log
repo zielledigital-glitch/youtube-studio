@@ -1,0 +1,42 @@
+
+  TheEmpirePOV  @TheEmpirePOV  (yt-dlp public channel page (videos tab))
+    subs       6780  median      14000  reach 13.9  cv 2.18  momentum None
+    age 9.4 mo  first 20260217  newest 20260313  long videos 11  >=8min share 1.0
+    outliers 2x: 2  3x: 2  small & growing: True
+      47.20x     708,000  Your Life as Every Level of Medieval Knight
+      17.29x     242,000  What It's Like to be Every Level of WW1 Trench Soldier
+  yt-dlp failed on https://www.youtube.com/watch?v=1tHJ8FrtBSU: ERROR: [youtube] 1tHJ8FrtBSU: Sign in to confirm your age. This video is age-restricted and only available on YouTube. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  The Badd Lad  @baddlad  (yt-dlp public channel page (videos tab))
+    subs      37800  median      30000  reach 4.88  cv 2.15  momentum 0.11
+    age None mo  first None  newest 20260605  long videos 29  >=8min share 1.0
+    outliers 2x: 8  3x: 6  small & growing: False  [FADING]
+      12.29x     387,000  Your Life as a Whipping Boy
+       8.67x     312,000  Your Life as an Executioner
+       8.56x     104,000  Your Life as a Bathhouse Slave (Ancient Greece)
+
+  POV Tales  @YourPOVtales  (yt-dlp public channel page (videos tab))
+    subs       7860  median        951  reach 0.2  cv 0.94  momentum 0.77
+    age 9.1 mo  first 20260227  newest 20261111  long videos 64  >=8min share 1.0
+    outliers 2x: 13  3x: 7  small & growing: False
+      10.75x       6,700  Your Life as Every Rank in North Korea's Army
+       9.62x       7,300  Your Life as the First CIA Operator in North Korea
+       5.29x       4,900  Your Life in the CIA: Day 1 To Day 50
+
+  SideQuest - Animated History  @SideQuestYT  (yt-dlp public channel page (videos tab))
+    subs     676000  median     482000  reach 1.04  cv 0.98  momentum 0.42
+    age 105.4 mo  first 20180221  newest 20261030  long videos 70  >=8min share 0.52
+    outliers 2x: 10  3x: 4  small & growing: False  [FADING]
+       5.19x   3,900,000  What Happened to the Debts of Conquered Countries?
+       4.53x   2,700,000  That Time England Almost Converted to Islam
+       3.94x   1,700,000  Who Were the Last German Holdouts in WW2?
+  yt-dlp failed on https://www.youtube.com/watch?v=HaZ17W1T0c8: ERROR: [youtube] HaZ17W1T0c8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  The Basic Ages  @BasicAges  (yt-dlp public channel page (videos tab))
+    subs       1040  median        954  reach 67.5  cv 2.95  momentum None
+    age 5.6 mo  first 20260614  newest None  long videos 10  >=8min share 0.7
+    outliers 2x: 2  3x: 2  small & growing: False
+      849.60x     692,000  What Was It Like To Be Rich In Middle Ages?
+       3.31x       2,700  What Did Medieval Peasants Do All Day?
+
+  5 profiles -> prof/new_c_01.json

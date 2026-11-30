@@ -1,0 +1,42 @@
+
+  Amoeba Sisters  @AmoebaSisters  (yt-dlp public channel page (videos tab))
+    subs    3000000  median     106500  reach 0.18  cv 1.62  momentum 0.1
+    age 160.5 mo  first 20130722  newest 20261030  long videos 179  >=8min share 0.63
+    outliers 2x: 16  3x: 14  small & growing: False  [FADING]
+      38.52x   2,600,000  Cell Organelles and Structures Review
+      35.29x   2,400,000  Human Body Systems Overview (Updated 2024)
+      18.82x   1,600,000  Genetic Engineering
+
+  Time In Minutes  @Timeinminutess  (yt-dlp public channel page (videos tab))
+    subs        482  median        649  reach 17.45  cv 2.41  momentum None
+    age 1.0 mo  first 20261031  newest 20261129  long videos 8  >=8min share 1.0
+    outliers 2x: 1  3x: 1  small & growing: False  [ONE HIT CARRIES IT]
+      45.93x      62,000  The ENTIRE History of Money in 13 Minutes
+
+  Bille Finance  @Bille_Finance  (yt-dlp public channel page (videos tab))
+    subs      27700  median       4400  reach 0.84  cv 2.51  momentum 0.44
+    age 9.9 mo  first 20260203  newest 20261122  long videos 80  >=8min share 0.93
+    outliers 2x: 15  3x: 11  small & growing: False  [FADING]
+      117.84x     218,000  A Day in the Life of a Quiet Millionaire
+      28.59x     253,000  Your Life at Every Level of Credit Score (300 to 850)
+      26.92x     323,000  The Japanese Art of Getting Rich on an Ordinary Salary
+  yt-dlp failed on https://www.youtube.com/watch?v=cN7kUSh8OZA: ERROR: [youtube] cN7kUSh8OZA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  PENNY  @pennyexplainsfinance  (yt-dlp public channel page (videos tab))
+    subs      13800  median      17000  reach 8.59  cv 2.1  momentum None
+    age None mo  first None  newest 20261130  long videos 18  >=8min share 0.94
+    outliers 2x: 6  3x: 6  small & growing: True
+      78.57x   1,100,000  Who Does America Owe $40 Trillion? (Explained Like You’re 5)
+      12.81x     173,000  Is the AI Bubble About to Pop? (Explained Like You're 5)
+       8.21x     115,000  Nvidia Is in Big Trouble (Explained Like You’re 5)
+  yt-dlp failed on https://www.youtube.com/watch?v=R-qKZT43VvA: ERROR: [youtube] R-qKZT43VvA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  The Business Vault  @TheBusinessVault-p9h  (yt-dlp public channel page (videos tab))
+    subs      10500  median       6000  reach 3.59  cv 3.5  momentum 0.11
+    age 3.8 mo  first 20260805  newest None  long videos 23  >=8min share 0.91
+    outliers 2x: 3  3x: 3  small & growing: False  [FADING]
+      59.27x     652,000  How Five-Star Hotels Make Money | The Business Behind Luxury
+       7.82x      86,000  How Wholesale Markets Make Crores on ₹2–₹5 Margins | The Bus
+       3.25x       5,200  The Business Behind Crypto: How Coinbase Makes Billions
+
+  5 profiles -> prof/new_c_04.json

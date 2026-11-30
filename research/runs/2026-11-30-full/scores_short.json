@@ -1,0 +1,2138 @@
+[
+ {
+  "niche": "3D crash and disaster reconstructions [SHORTS]",
+  "format": "3D crash and disaster reconstructions",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 6<8, demand 25<50",
+  "opportunity": 77,
+  "scores": {
+   "demand": 25,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 60,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 6,
+   "median_of_channel_medians": 5450,
+   "channels_with_3x_outlier": [
+    "Rewynd3D",
+    "AndrewVFX",
+    "FlyWithPenguin–Cinematic Air Crash Reconstructions",
+    "3DCrash",
+    "Ascent And Collapse",
+    "Heading Unknown"
+   ],
+   "channels_with_2x_outlier": 6,
+   "small_growing": [
+    "AndrewVFX",
+    "FlyWithPenguin–Cinematic Air Crash Reconstructions"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Heading Unknown"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 9,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "5/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: adult aviation/safety. difficulty 4: 3D aircraft scenes + research. risk medium: recent real victims (tragedy)."
+  },
+  "excluded": [
+   "Ascent And Collapse: reach 12.12 > 3x sample median, left out of Openness",
+   "Heading Unknown: reach 10.5 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "2D animated storytime (narrator character) [SHORTS]",
+  "format": "2D animated storytime (narrator character)",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 7<8, small growing 0<2",
+  "opportunity": 76,
+  "scores": {
+   "demand": 94,
+   "breakout": 100,
+   "openness": 94,
+   "money_signal": 35,
+   "production_ease": 20
+  },
+  "evidence": {
+   "channels_scored": 7,
+   "median_of_channel_medians": 650500,
+   "channels_with_3x_outlier": [
+    "MSA",
+    "Chello",
+    "Haminations",
+    "GarrettTheCarrot",
+    "JaidenAnimations",
+    "SkyeWei",
+    "TRZ_FTB"
+   ],
+   "channels_with_2x_outlier": 7,
+   "small_growing": [],
+   "channels_over_1M_subs": 5,
+   "fading": [
+    "TRZ_FTB"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 94,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "5/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 5,
+   "policy_risk": "medium",
+   "notes": "tier: young audience. difficulty 5: character animation and acting. risk medium: kid appeal."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "3D space and scale comparisons [SHORTS]",
+  "format": "3D space and scale comparisons",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 7<8",
+  "opportunity": 72,
+  "scores": {
+   "demand": 64,
+   "breakout": 100,
+   "openness": 68,
+   "money_signal": 55,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 7,
+   "median_of_channel_medians": 83500,
+   "channels_with_3x_outlier": [
+    "Galaxian Journey",
+    "Big Data Factor",
+    "Interplanetary",
+    "susballs",
+    "An-Ki Scale",
+    "MetaVine Labs",
+    "Xverse"
+   ],
+   "channels_with_2x_outlier": 7,
+   "small_growing": [
+    "Galaxian Journey",
+    "Xverse"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "An-Ki Scale"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 68,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "3/11",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult science. difficulty 3: reused 3D scale scenes (4 minus 1 for the reused rig). risk low."
+  },
+  "excluded": [
+   "susballs: reach 24.53 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "3D megaprojects and construction [SHORTS]",
+  "format": "3D megaprojects and construction",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 5<8, small growing 1<2, demand 0<50",
+  "opportunity": 72,
+  "scores": {
+   "demand": 0,
+   "breakout": 95,
+   "openness": 100,
+   "money_signal": 72,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 5,
+   "median_of_channel_medians": 437,
+   "channels_with_3x_outlier": [
+    "makingengineeringsimple",
+    "Built in 30s",
+    "Mega Construction",
+    "MegaBuilds 3D",
+    "Engineering Universe 🌌"
+   ],
+   "channels_with_2x_outlier": 5,
+   "small_growing": [
+    "MegaBuilds 3D"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Engineering Universe 🌌"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 9,
+   "channels_showing_non_ad_income": "1/9",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "high",
+   "production_difficulty": 4,
+   "policy_risk": "low",
+   "notes": "tier: engineering/construction. difficulty 4: 3D construction scenes. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "3D how-it-works mechanisms [SHORTS]",
+  "format": "3D how-it-works mechanisms",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 7<8, small growing 1<2, openness 18<50",
+  "opportunity": 64,
+  "scores": {
+   "demand": 64,
+   "breakout": 100,
+   "openness": 18,
+   "money_signal": 78,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 7,
+   "median_of_channel_medians": 84000,
+   "channels_with_3x_outlier": [
+    "Jared Owen",
+    "Animagraffs",
+    "Lagon",
+    "Branch Education",
+    "Deconstructed",
+    "Explodia"
+   ],
+   "channels_with_2x_outlier": 6,
+   "small_growing": [
+    "Under the Lid"
+   ],
+   "channels_over_1M_subs": 3,
+   "fading": [],
+   "openness_tubelab_formula": 21,
+   "openness_median_reach": 18,
+   "channels_from_relevance_search": 3,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "4/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "high",
+   "production_difficulty": 4,
+   "policy_risk": "low",
+   "notes": "tier: engineering/automotive/aviation hobbyist audience that tech and tool advertisers buy. difficulty 4: exploded 3D models of machines. risk low."
+  },
+  "excluded": [
+   "Deconstructed: reach 1.7 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "how everyday things are made (history/3D) [SHORTS]",
+  "format": "how everyday things are made (history/3D)",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 5<8, small growing 1<2, opportunity 53<60, demand 1<50, openness 28<50",
+  "opportunity": 53,
+  "scores": {
+   "demand": 1,
+   "breakout": 80,
+   "openness": 28,
+   "money_signal": 54,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 5,
+   "median_of_channel_medians": 1050,
+   "channels_with_3x_outlier": [
+    "History of Simple Things",
+    "TechExplain Daily",
+    "Take a Bite of History",
+    "3D 4FUN"
+   ],
+   "channels_with_2x_outlier": 5,
+   "small_growing": [
+    "Before Chai"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Take a Bite of History"
+   ],
+   "openness_tubelab_formula": 38,
+   "openness_median_reach": 28,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 7,
+   "channels_showing_non_ad_income": "1/5",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult general interest. difficulty 3. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "iceberg explained videos [SHORTS]",
+  "format": "iceberg explained videos",
+  "language": "en",
+  "verdict": "CROWDED",
+  "why": "openness 8, no small channel breaking in",
+  "opportunity": 68,
+  "scores": {
+   "demand": 38,
+   "breakout": 100,
+   "openness": 8,
+   "money_signal": 59,
+   "production_ease": 100
+  },
+  "evidence": {
+   "channels_scored": 7,
+   "median_of_channel_medians": 14000,
+   "channels_with_3x_outlier": [
+    "Oscar Byrne",
+    "Psychopoly",
+    "NORTH 02",
+    "Maker",
+    "tanman5123",
+    "Pigpen",
+    "tuv"
+   ],
+   "channels_with_2x_outlier": 7,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Oscar Byrne",
+    "Psychopoly",
+    "NORTH 02"
+   ],
+   "openness_tubelab_formula": 8,
+   "openness_median_reach": 14,
+   "channels_from_relevance_search": 7,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "5/11",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 1,
+   "policy_risk": "medium",
+   "notes": "tier: adult internet-culture. difficulty 1: images + text tiers + voice. risk medium: relies on third-party clips/images."
+  },
+  "excluded": [
+   "Oscar Byrne: reach 2.69 > 3x sample median, left out of Openness",
+   "Psychopoly: reach 1.08 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "animated true horror stories [SHORTS]",
+  "format": "animated true horror stories",
+  "language": "en",
+  "verdict": "CROWDED",
+  "why": "openness 1, no small channel breaking in",
+  "opportunity": 41,
+  "scores": {
+   "demand": 39,
+   "breakout": 75,
+   "openness": 1,
+   "money_signal": 31,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 5,
+   "median_of_channel_medians": 15000,
+   "channels_with_3x_outlier": [
+    "Wansee Entertainment",
+    "IMR Scary Tales",
+    "Broccoli Animations",
+    "Horror Shorts Party",
+    "Foxymations"
+   ],
+   "channels_with_2x_outlier": 5,
+   "small_growing": [],
+   "channels_over_1M_subs": 3,
+   "fading": [],
+   "openness_tubelab_formula": 1,
+   "openness_median_reach": 13,
+   "channels_from_relevance_search": 6,
+   "tubelab_market_size_formula": 68,
+   "channels_showing_non_ad_income": "3/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: teen-skewing entertainment that some advertisers avoid. difficulty 3: 2D character animation. risk medium."
+  },
+  "excluded": [
+   "Foxymations: reach 1.05 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "Biblia animada (PT/ES) [SHORTS]",
+  "format": "Biblia animada (PT/ES)",
+  "language": "pt/es",
+  "verdict": "CROWDED",
+  "why": "openness 6, no small channel breaking in",
+  "opportunity": 40,
+  "scores": {
+   "demand": 20,
+   "breakout": 75,
+   "openness": 6,
+   "money_signal": 53,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 6,
+   "median_of_channel_medians": 3850,
+   "channels_with_3x_outlier": [
+    "Relatos Biblicos Eternos",
+    "Historias biblicas para niños ",
+    "Ecos de la Biblia",
+    "BIBLIE CUTS",
+    "Biblia Aventuras"
+   ],
+   "channels_with_2x_outlier": 6,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Historias biblicas para niños "
+   ],
+   "openness_tubelab_formula": 6,
+   "openness_median_reach": 12,
+   "channels_from_relevance_search": 3,
+   "tubelab_market_size_formula": 21,
+   "channels_showing_non_ad_income": "1/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: faith audience. difficulty 4. risk medium."
+  },
+  "excluded": [
+   "BIBLIE CUTS: reach 0.65 > 3x sample median, left out of Openness",
+   "Biblia Aventuras: reach 0.46 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "3D \"what happens if\" curiosity Shorts (Zack D-style) [SHORTS]",
+  "format": "3D \"what happens if\" curiosity Shorts (Zack D-style)",
+  "language": "en",
+  "verdict": "CROWDED",
+  "why": "openness 23, no small channel breaking in",
+  "opportunity": 33,
+  "scores": {
+   "demand": 13,
+   "breakout": 45,
+   "openness": 23,
+   "money_signal": 50,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 5,
+   "median_of_channel_medians": 2500,
+   "channels_with_3x_outlier": [
+    "CasiCreativo English",
+    "Xavork",
+    "Explodia"
+   ],
+   "channels_with_2x_outlier": 4,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "EXPLANATION-AVENUE - 3D Animations by Oliver Ende"
+   ],
+   "openness_tubelab_formula": 33,
+   "openness_median_reach": 23,
+   "channels_from_relevance_search": 2,
+   "tubelab_market_size_formula": 23,
+   "channels_showing_non_ad_income": "0/9",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: general curiosity about body/science, but Shorts viewers skew young (judgment). difficulty 4: outliers are 3D character scenes with camera moves. risk medium: heavy AI 3D, some body/medical claims."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated history on maps [SHORTS]",
+  "format": "animated history on maps",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 72,
+  "scores": {
+   "demand": 100,
+   "breakout": 30,
+   "openness": 100,
+   "money_signal": 55,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 2219500,
+   "channels_with_3x_outlier": [
+    "Historically",
+    "History on Maps"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Historically",
+    "History on Maps"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 8,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "3/12",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult history. difficulty 2: map animation templates; +research. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated geography and borders [SHORTS]",
+  "format": "animated geography and borders",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 4 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 68,
+  "scores": {
+   "demand": 53,
+   "breakout": 60,
+   "openness": 100,
+   "money_signal": 57,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 4,
+   "median_of_channel_medians": 39750,
+   "channels_with_3x_outlier": [
+    "Geography By Geoff",
+    "FactSpark",
+    "Country Chaos",
+    "Dezinicht"
+   ],
+   "channels_with_2x_outlier": 4,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Country Chaos"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "2/6",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult geography. difficulty 2: maps. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated true crime and heists [SHORTS]",
+  "format": "animated true crime and heists",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 60,
+  "scores": {
+   "demand": 100,
+   "breakout": 15,
+   "openness": 74,
+   "money_signal": 50,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 1550000,
+   "channels_with_3x_outlier": [
+    "Wronged"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Wronged"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 74,
+   "channels_from_relevance_search": 0,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "0/3",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: adult true crime. difficulty 3. risk medium: real victims."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated science explainers (2D) [SHORTS]",
+  "format": "animated science explainers (2D)",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 57,
+  "scores": {
+   "demand": 100,
+   "breakout": 15,
+   "openness": 5,
+   "money_signal": 55,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 1400000,
+   "channels_with_3x_outlier": [
+    "Kurzgesagt – In a Nutshell"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Kurzgesagt – In a Nutshell"
+   ],
+   "openness_tubelab_formula": 6,
+   "openness_median_reach": 5,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "2/8",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult general science. difficulty 3: custom 2D illustration with limited animation. risk low: original scripts, educational."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "3D deep sea and thalassophobia [SHORTS]",
+  "format": "3D deep sea and thalassophobia",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 55,
+  "scores": {
+   "demand": 45,
+   "breakout": 50,
+   "openness": 100,
+   "money_signal": 25,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 23000,
+   "channels_with_3x_outlier": [
+    "Deep Sea",
+    "Mr Data 3D Stats"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [
+    "Following Stars fs"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Deep Sea"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 7,
+   "tubelab_market_size_formula": 76,
+   "channels_showing_non_ad_income": "0/9",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: short entertainment, young-skewing (thalassophobia shorts). difficulty 3: reused 3D ocean scenes. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "3D animal comparisons and facts [SHORTS]",
+  "format": "3D animal comparisons and facts",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 55,
+  "scores": {
+   "demand": 42,
+   "breakout": 50,
+   "openness": 100,
+   "money_signal": 28,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 17850,
+   "channels_with_3x_outlier": [
+    "True Data Sphere",
+    "INFINITE INSIGHT"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [
+    "INFINITE INSIGHT"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "1/6",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: kid appeal. difficulty 3: reused 3D creature comparisons. risk medium: made-for-kids risk."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "qué pasaría si animado (ES) [SHORTS]",
+  "format": "qué pasaría si animado (ES)",
+  "language": "es",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 54,
+  "scores": {
+   "demand": 45,
+   "breakout": 50,
+   "openness": 47,
+   "money_signal": 25,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 22750,
+   "channels_with_3x_outlier": [
+    "Giro Imposible",
+    "Qué pasaría si - What If Español"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [
+    "Giro Imposible"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 47,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 76,
+   "channels_showing_non_ad_income": "0/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: teen what-if. difficulty 3. risk medium."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated mysteries (paint-explainer style) [SHORTS]",
+  "format": "animated mysteries (paint-explainer style)",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 52,
+  "scores": {
+   "demand": 71,
+   "breakout": 30,
+   "openness": 1,
+   "money_signal": 53,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 138575,
+   "channels_with_3x_outlier": [
+    "The Infographics Show",
+    "Unexplained Mysteries"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 2,
+   "fading": [
+    "The Infographics Show"
+   ],
+   "openness_tubelab_formula": 2,
+   "openness_median_reach": 1,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "1/6",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult general-interest mysteries. difficulty 3: custom 2D paint-style art, research per video. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "POV \"your life as\" history [SHORTS]",
+  "format": "POV \"your life as\" history",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 52,
+  "scores": {
+   "demand": 23,
+   "breakout": 35,
+   "openness": 100,
+   "money_signal": 55,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 4800,
+   "channels_with_3x_outlier": [
+    "Beariosity"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [
+    "Beariosity"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 3,
+   "channels_showing_non_ad_income": "2/8",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult history. difficulty 3: custom 2D/AI illustration. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "mitología e historia animada (ES) [SHORTS]",
+  "format": "mitología e historia animada (ES)",
+  "language": "es",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 4 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 49,
+  "scores": {
+   "demand": 51,
+   "breakout": 65,
+   "openness": 16,
+   "money_signal": 54,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 4,
+   "median_of_channel_medians": 33775,
+   "channels_with_3x_outlier": [
+    "Historia y Mitología",
+    "Luis Dewitt",
+    "El Mapa Animado"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [
+    "El Mapa Animado"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 16,
+   "openness_median_reach": 57,
+   "channels_from_relevance_search": 3,
+   "tubelab_market_size_formula": 58,
+   "channels_showing_non_ad_income": "2/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult history/mythology. difficulty 3. risk low."
+  },
+  "excluded": [
+   "El Mapa Animado: reach 4.12 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "filosofía y psicología animada (ES) [SHORTS]",
+  "format": "filosofía y psicología animada (ES)",
+  "language": "es",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 46,
+  "scores": {
+   "demand": 49,
+   "breakout": 30,
+   "openness": 39,
+   "money_signal": 50,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 29600,
+   "channels_with_3x_outlier": [
+    "Filosofía de lo Absurdo",
+    "Psicología Animada"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Psicología Animada"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 39,
+   "channels_from_relevance_search": 2,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "0/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult philosophy/psychology. difficulty 2. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "storytime animado (ES) [SHORTS]",
+  "format": "storytime animado (ES)",
+  "language": "es",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 46,
+  "scores": {
+   "demand": 94,
+   "breakout": 30,
+   "openness": 39,
+   "money_signal": 25,
+   "production_ease": 20
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 646500,
+   "channels_with_3x_outlier": [
+    "DogeStory",
+    "Alondra Tejeda"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 2,
+   "fading": [],
+   "openness_tubelab_formula": 51,
+   "openness_median_reach": 39,
+   "channels_from_relevance_search": 1,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "0/5",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 5,
+   "policy_risk": "medium",
+   "notes": "tier: young audience. difficulty 5. risk medium."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated economics and business [SHORTS]",
+  "format": "animated economics and business",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 46,
+  "scores": {
+   "demand": 62,
+   "breakout": 15,
+   "openness": 11,
+   "money_signal": 85,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 72500,
+   "channels_with_3x_outlier": [
+    "Primate Economics"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 11,
+   "channels_from_relevance_search": 6,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "6/8",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "high",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: personal finance/business. difficulty 2: simple 2D/icons. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "filosofia animada (PT) [SHORTS]",
+  "format": "filosofia animada (PT)",
+  "language": "pt",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 46,
+  "scores": {
+   "demand": 72,
+   "breakout": 30,
+   "openness": 5,
+   "money_signal": 60,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 141750,
+   "channels_with_3x_outlier": [
+    "Epifania Experiência",
+    "Tinocando TV"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 2,
+   "fading": [
+    "Epifania Experiência"
+   ],
+   "openness_tubelab_formula": 7,
+   "openness_median_reach": 5,
+   "channels_from_relevance_search": 2,
+   "tubelab_market_size_formula": 85,
+   "channels_showing_non_ad_income": "2/4",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult philosophy. difficulty 2. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated AI and tech explainers [SHORTS]",
+  "format": "animated AI and tech explainers",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 44,
+  "scores": {
+   "demand": 36,
+   "breakout": 45,
+   "openness": 8,
+   "money_signal": 82,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 12000,
+   "channels_with_3x_outlier": [
+    "Rational Animations",
+    "Infomity",
+    "Kurzgesagt – In a Nutshell"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Kurzgesagt – In a Nutshell"
+   ],
+   "openness_tubelab_formula": 8,
+   "openness_median_reach": 11,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "3/5",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "high",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: technology/software. difficulty 3: custom 2D. risk low."
+  },
+  "excluded": [
+   "Infomity: reach 0.33 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "animated battles and military tech [SHORTS]",
+  "format": "animated battles and military tech",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 41,
+  "scores": {
+   "demand": 38,
+   "breakout": 50,
+   "openness": 2,
+   "money_signal": 54,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 14000,
+   "channels_with_3x_outlier": [
+    "American Battlefield Trust",
+    "The Operations Room"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [
+    "War Maps Animated"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "American Battlefield Trust"
+   ],
+   "openness_tubelab_formula": 25,
+   "openness_median_reach": 2,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "2/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult history/defence. difficulty 2: map/unit templates. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated Bible stories (adult) [SHORTS]",
+  "format": "animated Bible stories (adult)",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 4 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 39,
+  "scores": {
+   "demand": 10,
+   "breakout": 80,
+   "openness": 3,
+   "money_signal": 61,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 4,
+   "median_of_channel_medians": 2000,
+   "channels_with_3x_outlier": [
+    "Bible Animations",
+    "Bible Best Animation",
+    "JudahSketch Animation",
+    "Bible Animated Stories for All Ages"
+   ],
+   "channels_with_2x_outlier": 4,
+   "small_growing": [
+    "Bible Animated Stories for All Ages"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Bible Animations"
+   ],
+   "openness_tubelab_formula": 11,
+   "openness_median_reach": 3,
+   "channels_from_relevance_search": 6,
+   "tubelab_market_size_formula": 98,
+   "channels_showing_non_ad_income": "4/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: adult faith audience (books, apps). difficulty 4: cinematic AI/3D scenes. risk medium: heavy AI visuals; some content made for kids."
+  },
+  "excluded": [
+   "Bible Animated Stories for All Ages: reach 4.74 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "animated philosophy and stoicism [SHORTS]",
+  "format": "animated philosophy and stoicism",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 37,
+  "scores": {
+   "demand": 25,
+   "breakout": 45,
+   "openness": 3,
+   "money_signal": 53,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 5500,
+   "channels_with_3x_outlier": [
+    "Sock Sensei",
+    "KODEN OBSCURE",
+    "Koi Stoic"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Koi Stoic"
+   ],
+   "openness_tubelab_formula": 3,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 3,
+   "tubelab_market_size_formula": 10,
+   "channels_showing_non_ad_income": "1/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "medium",
+   "notes": "tier: adult self-improvement. difficulty 2: simple 2D, often AI stills. risk medium: many channels are templated AI voice + AI images (stoic 'relationship stories')."
+  },
+  "excluded": [
+   "Koi Stoic: reach 7.4 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "long history for sleep [SHORTS]",
+  "format": "long history for sleep",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 37,
+  "scores": {
+   "demand": 13,
+   "breakout": 0,
+   "openness": 18,
+   "money_signal": 59,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 2500,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 18,
+   "openness_median_reach": 19,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 0,
+   "channels_showing_non_ad_income": "3/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "medium",
+   "notes": "tier: adult history. difficulty 2: stills + long narration. risk medium: long, repetitive AI narration is the inauthentic-content pattern."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated word origins [SHORTS]",
+  "format": "animated word origins",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 37,
+  "scores": {
+   "demand": 0,
+   "breakout": 15,
+   "openness": null,
+   "money_signal": 50,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 8,
+   "channels_with_3x_outlier": [
+    "Actually, that IS mildly interesting!"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Actually, that IS mildly interesting!"
+   ],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 2,
+   "tubelab_market_size_formula": 0,
+   "channels_showing_non_ad_income": "0/3",
+   "median_share_videos_8min_plus": 0,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult language/education. difficulty 2. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "3D inside-the-human-body explainers [SHORTS]",
+  "format": "3D inside-the-human-body explainers",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 4 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 35,
+  "scores": {
+   "demand": 0,
+   "breakout": 80,
+   "openness": 2,
+   "money_signal": 54,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 4,
+   "median_of_channel_medians": 1019,
+   "channels_with_3x_outlier": [
+    "Demystifying Science",
+    "Ever Wondered 3D",
+    "Science behind Things",
+    "The 60-Second Classroom"
+   ],
+   "channels_with_2x_outlier": 4,
+   "small_growing": [
+    "Science behind Things"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Demystifying Science",
+    "Ever Wondered 3D"
+   ],
+   "openness_tubelab_formula": 5,
+   "openness_median_reach": 2,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 2,
+   "channels_showing_non_ad_income": "2/9",
+   "median_share_videos_8min_plus": 0,
+   "trend": "no data"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: anatomy curiosity, not health purchase decisions (judgment, one step below 'health'). difficulty 4: 3D organ/anatomy scenes. risk medium: medical claims."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated psychology and behaviour [SHORTS]",
+  "format": "animated psychology and behaviour",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 0 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 35,
+  "scores": {
+   "demand": null,
+   "breakout": 0,
+   "openness": null,
+   "money_signal": 56,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 0,
+   "median_of_channel_medians": null,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 0,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": null,
+   "channels_showing_non_ad_income": "3/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult self-improvement/psychology. difficulty 2: stick-figure / simple 2D templates. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated mythology and folklore [SHORTS]",
+  "format": "animated mythology and folklore",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 35,
+  "scores": {
+   "demand": 50,
+   "breakout": 15,
+   "openness": 13,
+   "money_signal": 53,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 32650,
+   "channels_with_3x_outlier": [
+    "Gromore Studio Series"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 16,
+   "openness_median_reach": 13,
+   "channels_from_relevance_search": 2,
+   "tubelab_market_size_formula": 38,
+   "channels_showing_non_ad_income": "1/6",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult culture/history. difficulty 3: custom 2D illustration. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "história e mapas animados (PT) [SHORTS]",
+  "format": "história e mapas animados (PT)",
+  "language": "pt",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 0 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 33,
+  "scores": {
+   "demand": null,
+   "breakout": 0,
+   "openness": null,
+   "money_signal": 52,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 0,
+   "median_of_channel_medians": null,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 0,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 9,
+   "tubelab_market_size_formula": null,
+   "channels_showing_non_ad_income": "1/9",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: adult history. difficulty 2. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "espaço e escala 3D (PT) [SHORTS]",
+  "format": "espaço e escala 3D (PT)",
+  "language": "pt",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 0 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 33,
+  "scores": {
+   "demand": null,
+   "breakout": 0,
+   "openness": null,
+   "money_signal": 60,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 0,
+   "median_of_channel_medians": null,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 0,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": null,
+   "channels_showing_non_ad_income": "2/4",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult science. difficulty 3: reused 3D scale scenes. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "3D dinosaurs and prehistoric life [SHORTS]",
+  "format": "3D dinosaurs and prehistoric life",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 32,
+  "scores": {
+   "demand": 65,
+   "breakout": 15,
+   "openness": 16,
+   "money_signal": 25,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 87000,
+   "channels_with_3x_outlier": [
+    "Seal Animations"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Seal Animations"
+   ],
+   "openness_tubelab_formula": 17,
+   "openness_median_reach": 16,
+   "channels_from_relevance_search": 3,
+   "tubelab_market_size_formula": 37,
+   "channels_showing_non_ad_income": "0/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: strong kid appeal. difficulty 4: animated 3D creatures. risk medium: made-for-kids risk."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "3D ancient-civilisation reconstructions [SHORTS]",
+  "format": "3D ancient-civilisation reconstructions",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 31,
+  "scores": {
+   "demand": 50,
+   "breakout": 15,
+   "openness": 1,
+   "money_signal": 52,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 32000,
+   "channels_with_3x_outlier": [
+    "Universe Inside You"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 3,
+   "openness_median_reach": 1,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 29,
+   "channels_showing_non_ad_income": "1/9",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: adult history. difficulty 4: 3D or AI-rendered reconstructions. risk medium: heavy AI visuals, speculative 'mystery solved' claims."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "ciencia y curiosidades animadas (ES) [SHORTS]",
+  "format": "ciencia y curiosidades animadas (ES)",
+  "language": "es",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 29,
+  "scores": {
+   "demand": 9,
+   "breakout": 20,
+   "openness": null,
+   "money_signal": 50,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 1800,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [
+    "AstrofísicaDeSofa"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 1,
+   "tubelab_market_size_formula": 0,
+   "channels_showing_non_ad_income": "0/3",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult science. difficulty 3. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "survival and what-if scenarios [SHORTS]",
+  "format": "survival and what-if scenarios",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 28,
+  "scores": {
+   "demand": 16,
+   "breakout": 45,
+   "openness": 7,
+   "money_signal": 27,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 3000,
+   "channels_with_3x_outlier": [
+    "Wild Instinct",
+    "Species | Documenting AGI",
+    "Galactic Highway"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 7,
+   "openness_median_reach": 9,
+   "channels_from_relevance_search": 8,
+   "tubelab_market_size_formula": 10,
+   "channels_showing_non_ad_income": "1/12",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: titles target teens (crush, school, zombie). difficulty 3: custom 2D characters. risk medium: AI 2D mass production common."
+  },
+  "excluded": [
+   "Wild Instinct: reach 0.34 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "terror animado (ES) [SHORTS]",
+  "format": "terror animado (ES)",
+  "language": "es",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 27,
+  "scores": {
+   "demand": 27,
+   "breakout": 30,
+   "openness": 6,
+   "money_signal": 29,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 6600,
+   "channels_with_3x_outlier": [
+    "Arandano 13 (Animado)",
+    "MomentoCreepy"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 6,
+   "openness_median_reach": 9,
+   "channels_from_relevance_search": 1,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "1/5",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: teen horror. difficulty 3. risk medium."
+  },
+  "excluded": [
+   "MomentoCreepy: reach 1.96 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "animated micro-documentaries [SHORTS]",
+  "format": "animated micro-documentaries",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 27,
+  "scores": {
+   "demand": 8,
+   "breakout": 35,
+   "openness": 0,
+   "money_signal": 50,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 1725,
+   "channels_with_3x_outlier": [
+    "History of Simple Things"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [
+    "Before Chai"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 0,
+   "openness_median_reach": 0,
+   "channels_from_relevance_search": 1,
+   "tubelab_market_size_formula": 1,
+   "channels_showing_non_ad_income": "0/3",
+   "median_share_videos_8min_plus": 0,
+   "trend": "no data"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult history/current affairs. difficulty 3: 2D illustration + maps. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "corpo humano 3D (PT) [SHORTS]",
+  "format": "corpo humano 3D (PT)",
+  "language": "pt",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 27,
+  "scores": {
+   "demand": 0,
+   "breakout": 45,
+   "openness": 2,
+   "money_signal": 55,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 174,
+   "channels_with_3x_outlier": [
+    "Corpo Sem Mistério",
+    "Com Ciência",
+    "Dr Mário Abreu PHD"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 5,
+   "openness_median_reach": 2,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 4,
+   "channels_showing_non_ad_income": "1/4",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: anatomy curiosity. difficulty 4: 3D. risk medium: medical claims."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "life in the past (medieval, everyday) [SHORTS]",
+  "format": "life in the past (medieval, everyday)",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 26,
+  "scores": {
+   "demand": 0,
+   "breakout": 15,
+   "openness": 19,
+   "money_signal": 62,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 670,
+   "channels_with_3x_outlier": [
+    "Brass & Blood"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 20,
+   "openness_median_reach": 19,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 1,
+   "channels_showing_non_ad_income": "3/5",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult history. difficulty 3: custom 2D. risk low."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "\"E se\" e curiosidades animadas (PT) [SHORTS]",
+  "format": "\"E se\" e curiosidades animadas (PT)",
+  "language": "pt",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 1 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 24,
+  "scores": {
+   "demand": 14,
+   "breakout": 15,
+   "openness": 31,
+   "money_signal": 25,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 1,
+   "median_of_channel_medians": 2600,
+   "channels_with_3x_outlier": [
+    "Mundo Curioso S2"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 86,
+   "openness_median_reach": 31,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 3,
+   "channels_showing_non_ad_income": "0/4",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: teen what-if. difficulty 3. risk medium: AI 2D mass production."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "animated moral stories and fables (adult) [SHORTS]",
+  "format": "animated moral stories and fables (adult)",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 22,
+  "scores": {
+   "demand": 5,
+   "breakout": 30,
+   "openness": 12,
+   "money_signal": 25,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 1400,
+   "channels_with_3x_outlier": [
+    "Ghibli Dream World Buxar ",
+    "Animated Stories"
+   ],
+   "channels_with_2x_outlier": 2,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 21,
+   "openness_median_reach": 12,
+   "channels_from_relevance_search": 3,
+   "tubelab_market_size_formula": 1,
+   "channels_showing_non_ad_income": "0/5",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "high",
+   "notes": "tier: kids. difficulty 3. risk high: kid-directed cartoons."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "lendas e folclore animados (PT) [SHORTS]",
+  "format": "lendas e folclore animados (PT)",
+  "language": "pt",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 0 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 22,
+  "scores": {
+   "demand": null,
+   "breakout": 0,
+   "openness": null,
+   "money_signal": 30,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 0,
+   "median_of_channel_medians": null,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 0,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": null,
+   "channels_showing_non_ad_income": "1/4",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: folklore content skews to children in the sample (school/cartoon framing). difficulty 3. risk medium: made-for-kids risk."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "AI-generated sci-fi short films [SHORTS]",
+  "format": "AI-generated sci-fi short films",
+  "language": "en",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 0 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 20,
+  "scores": {
+   "demand": null,
+   "breakout": 0,
+   "openness": null,
+   "money_signal": 25,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 0,
+   "median_of_channel_medians": null,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 0,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 8,
+   "tubelab_market_size_formula": null,
+   "channels_showing_non_ad_income": "0/10",
+   "median_share_videos_8min_plus": 0,
+   "trend": "no data"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: entertainment, no buying intent. difficulty 3: AI video generation + editing, needs many generations per minute. risk medium: AI video with original scripts; slop risk if mass-produced."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "histórias animadas storytime (PT) [SHORTS]",
+  "format": "histórias animadas storytime (PT)",
+  "language": "pt",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 0 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 13,
+  "scores": {
+   "demand": null,
+   "breakout": 0,
+   "openness": null,
+   "money_signal": 25,
+   "production_ease": 20
+  },
+  "evidence": {
+   "channels_scored": 0,
+   "median_of_channel_medians": null,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 0,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 1,
+   "tubelab_market_size_formula": null,
+   "channels_showing_non_ad_income": "0/2",
+   "median_share_videos_8min_plus": 0,
+   "trend": "no data"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 5,
+   "policy_risk": "medium",
+   "notes": "tier: young audience. difficulty 5. risk medium."
+  },
+  "excluded": [],
+  "notes": []
+ }
+]

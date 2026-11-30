@@ -1,0 +1,16 @@
+{
+ "niche": "ciencia y curiosidades animadas (ES)",
+ "format": "ciencia y curiosidades animadas (ES)",
+ "language": "es",
+ "profiles": "E03_long_profiles.json",
+ "money": "E03_long_money.json",
+ "trends": "../raw/trends_es.json",
+ "trend_term": "curiosidades",
+ "channels_from_relevance_search": 1,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult science. difficulty 3. risk low."
+ }
+}

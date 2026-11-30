@@ -1,0 +1,16 @@
+{
+ "niche": "animated AI and tech explainers",
+ "format": "animated AI and tech explainers",
+ "language": "en",
+ "profiles": "N30_long_profiles.json",
+ "money": "N30_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "ai explained",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "high",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: technology/software. difficulty 3: custom 2D. risk low."
+ }
+}

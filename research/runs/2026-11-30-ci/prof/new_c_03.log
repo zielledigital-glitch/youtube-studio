@@ -1,0 +1,43 @@
+
+  Animated Chemistry   @AnimatedChemistryExplains  (yt-dlp public channel page (videos tab))
+    subs       9750  median       9450  reach 7.87  cv 1.92  momentum None
+    age 3.1 mo  first 20260828  newest 20261122  long videos 12  >=8min share 1.0
+    outliers 2x: 3  3x: 3  small & growing: True
+      60.11x     535,000  Nobody Ever Explained PERIODIC TABLE Like THIS!
+      22.06x     150,000  Nobody Explained the ATOM Like This BEFORE!
+       6.58x      48,000  Chemical Bonds Were NEVER About Sharing Electrons. Here's wh
+  yt-dlp failed on https://www.youtube.com/watch?v=_4p7TddZoVk: ERROR: [youtube] _4p7TddZoVk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  No Fluff Academy  @NoFluffAcademy  (yt-dlp public channel page (videos tab))
+    subs     119000  median      18000  reach 1.0  cv 4.16  momentum 0.29
+    age 9.3 mo  first 20260220  newest None  long videos 58  >=8min share 0.95
+    outliers 2x: 17  3x: 13  small & growing: False  [FADING]
+      82.61x   3,800,000  Calculus Explained Like You Are 5 Years Old
+      12.06x     217,000  Aerospace Engineering Simply Explained
+       8.13x     244,000  Algebra Explained Like You're 5 Years Old
+
+  Bub Explains  @Bub.Explains  (yt-dlp public channel page (videos tab))
+    subs     105000  median      15000  reach 0.29  cv 1.44  momentum 0.62
+    age 11.3 mo  first 20251220  newest 20261126  long videos 79  >=8min share 0.98
+    outliers 2x: 11  3x: 8  small & growing: False
+      11.66x     239,000  Literally Everything There Is To Know About Chemistry (Expla
+       9.83x     177,000  Fall Asleep As I Try To Explain Quantum Mechanics To You
+       7.52x     188,000  The Entire History Of Computer Science (For Sleep)
+
+  Disasters Explained  @DisastersExplained1  (yt-dlp public channel page (videos tab))
+    subs      30800  median      36500  reach 6.59  cv 2.68  momentum 0.38
+    age 12.5 mo  first 20251115  newest 20261123  long videos 72  >=8min share 1.0
+    outliers 2x: 25  3x: 17  small & growing: False  [FADING]
+      67.92x   3,600,000  Every Tornado Type Explained
+      36.95x     388,000  The MOST DANGEROUS Tornado Shapes Explained
+      25.64x   2,000,000  Every Tornado Shape Explained
+
+  Speclizer  @Speclizer  (yt-dlp public channel page (videos tab))
+    subs      62800  median      27000  reach 1.42  cv 2.32  momentum 0.77
+    age 101.2 mo  first 20180629  newest 20261127  long videos 301  >=8min share 0.4
+    outliers 2x: 17  3x: 14  small & growing: False
+      93.75x   1,500,000  Inside the Engine Behind GTA VI
+      20.11x     372,000  ALL Lost Levels in The Last of Us Part II Remastered
+      13.69x     527,000  Busting Myths with MODS in The Last of Us Part I
+
+  5 profiles -> prof/new_c_03.json

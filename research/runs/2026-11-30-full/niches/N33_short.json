@@ -1,0 +1,16 @@
+{
+ "niche": "iceberg explained videos [SHORTS]",
+ "format": "iceberg explained videos",
+ "language": "en",
+ "profiles": "N33_short_profiles.json",
+ "money": "N33_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "iceberg explained",
+ "channels_from_relevance_search": 7,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 1,
+  "policy_risk": "medium",
+  "notes": "tier: adult internet-culture. difficulty 1: images + text tiers + voice. risk medium: relies on third-party clips/images."
+ }
+}

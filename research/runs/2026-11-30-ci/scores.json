@@ -1,0 +1,221 @@
+[
+ {
+  "niche": "SCI expanded (N03 + new channels)",
+  "format": "SCI",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: demand 47<50",
+  "opportunity": 86,
+  "scores": {
+   "demand": 47,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 68,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 14,
+   "median_of_channel_medians": 25750,
+   "channels_with_3x_outlier": [
+    "Mr Space Explainer",
+    "Animated Physics",
+    "Dumb Doggo",
+    "Brain Station Advanced",
+    "Decoded Minds",
+    "Bluntly Explained",
+    "Exard Flash Dream",
+    "Animated Chemistry ",
+    "No Fluff Academy",
+    "Bub Explains",
+    "Disasters Explained",
+    "Speclizer",
+    "Amoeba Sisters"
+   ],
+   "channels_with_2x_outlier": 14,
+   "small_growing": [
+    "Animated Physics",
+    "Bluntly Explained",
+    "Exard Flash Dream",
+    "Animated Chemistry "
+   ],
+   "channels_over_1M_subs": 2,
+   "fading": [
+    "No Fluff Academy",
+    "Disasters Explained",
+    "Amoeba Sisters"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 10,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "5/13",
+   "median_share_videos_8min_plus": 0.945,
+   "trend": "rising"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult general science. difficulty 3: custom 2D illustration with limited animation. risk low: original scripts, educational."
+  },
+  "excluded": [
+   "Animated Chemistry : reach 7.87 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "ECO expanded (N22 + new channels)",
+  "format": "ECO",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: demand 35<50",
+  "opportunity": 77,
+  "scores": {
+   "demand": 35,
+   "breakout": 100,
+   "openness": 86,
+   "money_signal": 90,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 16,
+   "median_of_channel_medians": 11500,
+   "channels_with_3x_outlier": [
+    "Mogulnomics",
+    "HinExp",
+    "LITTLE BIT BETTER",
+    "Martik Finance",
+    "Explained Like You´re Five",
+    "Crayon Capital",
+    "Jet Crumbs",
+    "Time In Minutes",
+    "Bille Finance",
+    "PENNY",
+    "The Business Vault",
+    "The Finance Note ",
+    "ChronoShift",
+    "The History Room ",
+    "Economics Explained"
+   ],
+   "channels_with_2x_outlier": 16,
+   "small_growing": [
+    "Jet Crumbs",
+    "PENNY"
+   ],
+   "channels_over_1M_subs": 2,
+   "fading": [
+    "LITTLE BIT BETTER",
+    "Explained Like You´re Five",
+    "Bille Finance",
+    "The Business Vault",
+    "The History Room "
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 86,
+   "channels_from_relevance_search": 14,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "8/16",
+   "median_share_videos_8min_plus": 0.945,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "high",
+   "production_difficulty": 2,
+   "policy_risk": "low",
+   "notes": "tier: personal finance/business. difficulty 2: simple 2D/icons. risk low."
+  },
+  "excluded": [
+   "Jet Crumbs: reach 10.41 > 3x sample median, left out of Openness",
+   "PENNY: reach 8.59 > 3x sample median, left out of Openness",
+   "The Finance Note : reach 18.88 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "POV expanded (N32 + new channels)",
+  "format": "POV",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: demand 49<50",
+  "opportunity": 76,
+  "scores": {
+   "demand": 49,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 66,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 23,
+   "median_of_channel_medians": 30000,
+   "channels_with_3x_outlier": [
+    "Time Travelling Guy",
+    "Lost Legacy",
+    "In Their Shoes",
+    "You Are History",
+    "Born in Lore",
+    "POV History Files",
+    "Beariosity",
+    "stick figurist",
+    "Baldy POV",
+    "Hypothetically",
+    "Odd Dude Explained",
+    "TimeWarp Cities",
+    "TheEmpirePOV",
+    "The Badd Lad",
+    "POV Tales",
+    "SideQuest - Animated History",
+    "The Basic Ages",
+    "Frank Unseen",
+    "POVrank",
+    "Wallace",
+    "Drewno",
+    "game.mp4"
+   ],
+   "channels_with_2x_outlier": 22,
+   "small_growing": [
+    "In Their Shoes",
+    "You Are History",
+    "Ink Story",
+    "Born in Lore",
+    "Beariosity",
+    "Odd Dude Explained",
+    "TheEmpirePOV",
+    "POVrank"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Time Travelling Guy",
+    "stick figurist",
+    "Baldy POV",
+    "Hypothetically",
+    "The Badd Lad",
+    "SideQuest - Animated History",
+    "Frank Unseen",
+    "Drewno"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 19,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "7/23",
+   "median_share_videos_8min_plus": 1.0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult history. difficulty 3: custom 2D/AI illustration. risk low."
+  },
+  "excluded": [
+   "In Their Shoes: reach 23.28 > 3x sample median, left out of Openness",
+   "You Are History: reach 12.72 > 3x sample median, left out of Openness",
+   "Ink Story: reach 47.32 > 3x sample median, left out of Openness",
+   "Born in Lore: reach 21.84 > 3x sample median, left out of Openness",
+   "TheEmpirePOV: reach 13.9 > 3x sample median, left out of Openness",
+   "The Basic Ages: reach 67.5 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ }
+]

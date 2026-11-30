@@ -1,0 +1,235 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "worldwide",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "animation": {
+   "signal": "flat",
+   "first4_mean": 53.8,
+   "last4_mean": 62.0,
+   "peak": 66,
+   "mean": 53.2,
+   "slope_per_week": 0.114,
+   "rising_queries": [
+    {
+     "query": "animal hospital",
+     "value": 21350
+    },
+    {
+     "query": "gojo vs sukuna fan animation",
+     "value": 130
+    },
+    {
+     "query": "toei animation",
+     "value": 100
+    },
+    {
+     "query": "gojo vs sukuna animation",
+     "value": 90
+    },
+    {
+     "query": "gojo vs sukuna",
+     "value": 90
+    },
+    {
+     "query": "poop animation",
+     "value": 70
+    },
+    {
+     "query": "poppy playtime animation",
+     "value": 70
+    },
+    {
+     "query": "inflation animation",
+     "value": 70
+    },
+    {
+     "query": "bible animation",
+     "value": 70
+    },
+    {
+     "query": "animation vs animator",
+     "value": 70
+    }
+   ]
+  },
+  "what if": {
+   "signal": "rising",
+   "first4_mean": 12.2,
+   "last4_mean": 18.2,
+   "peak": 21,
+   "mean": 14.6,
+   "slope_per_week": 0.109,
+   "rising_queries": [
+    {
+     "query": "what if i miss you for the rest of my life",
+     "value": 354300
+    },
+    {
+     "query": "janine berdin what if i miss you",
+     "value": 136500
+    },
+    {
+     "query": "what if i miss you for the rest of my life lyrics",
+     "value": 53200
+    },
+    {
+     "query": "what if i miss you",
+     "value": 9500
+    },
+    {
+     "query": "what if i'm one hell of a fighter",
+     "value": 8300
+    },
+    {
+     "query": "neptunica what if",
+     "value": 7700
+    },
+    {
+     "query": "what if im one hell of a fighter",
+     "value": 4500
+    },
+    {
+     "query": "what if muffet evacuated",
+     "value": 3400
+    },
+    {
+     "query": "what if susie overswing",
+     "value": 2200
+    },
+    {
+     "query": "what if i call",
+     "value": 1100
+    }
+   ]
+  },
+  "3d animation": {
+   "signal": "rising",
+   "first4_mean": 2.0,
+   "last4_mean": 3.0,
+   "peak": 3,
+   "mean": 2.1,
+   "slope_per_week": 0.01,
+   "rising_queries": [
+    {
+     "query": "3d animation software for beginners",
+     "value": 300
+    },
+    {
+     "query": "funny 3d animation",
+     "value": 70
+    },
+    {
+     "query": "3d animation ai",
+     "value": 60
+    },
+    {
+     "query": "3d character animation",
+     "value": 50
+    }
+   ]
+  },
+  "explained": {
+   "signal": "rising",
+   "first4_mean": 36.5,
+   "last4_mean": 48.5,
+   "peak": 53,
+   "mean": 40.7,
+   "slope_per_week": 0.199,
+   "rising_queries": [
+    {
+     "query": "backrooms movie explained",
+     "value": 6400
+    },
+    {
+     "query": "reanimal explained",
+     "value": 2400
+    },
+    {
+     "query": "obsession explained",
+     "value": 2250
+    },
+    {
+     "query": "iron lung explained",
+     "value": 2000
+    },
+    {
+     "query": "the odyssey explained",
+     "value": 1350
+    },
+    {
+     "query": "epstein files explained",
+     "value": 1000
+    },
+    {
+     "query": "backrooms explained",
+     "value": 850
+    },
+    {
+     "query": "odyssey explained",
+     "value": 600
+    },
+    {
+     "query": "the backrooms explained",
+     "value": 400
+    },
+    {
+     "query": "blue film movie explained",
+     "value": 350
+    }
+   ]
+  },
+  "documentary": {
+   "signal": "flat",
+   "first4_mean": 22.8,
+   "last4_mean": 26.2,
+   "peak": 100,
+   "mean": 26.2,
+   "slope_per_week": 0.054,
+   "rising_queries": [
+    {
+     "query": "documentary 2026",
+     "value": 9700
+    },
+    {
+     "query": "edp445 documentary",
+     "value": 4700
+    },
+    {
+     "query": "edp documentary",
+     "value": 4650
+    },
+    {
+     "query": "edp445",
+     "value": 4650
+    },
+    {
+     "query": "edp documentary trailer",
+     "value": 3000
+    },
+    {
+     "query": "song sung blue documentary",
+     "value": 2900
+    },
+    {
+     "query": "elizabeth holmes documentary",
+     "value": 2000
+    },
+    {
+     "query": "operation sindoor documentary",
+     "value": 1350
+    },
+    {
+     "query": "50 cent diddy documentary",
+     "value": 1250
+    },
+    {
+     "query": "the game documentary 3",
+     "value": 850
+    }
+   ]
+  }
+ }
+}

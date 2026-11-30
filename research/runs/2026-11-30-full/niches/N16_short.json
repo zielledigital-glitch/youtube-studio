@@ -1,0 +1,16 @@
+{
+ "niche": "3D dinosaurs and prehistoric life [SHORTS]",
+ "format": "3D dinosaurs and prehistoric life",
+ "language": "en",
+ "profiles": "N16_short_profiles.json",
+ "money": "N16_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "dinosaurs",
+ "channels_from_relevance_search": 3,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: strong kid appeal. difficulty 4: animated 3D creatures. risk medium: made-for-kids risk."
+ }
+}

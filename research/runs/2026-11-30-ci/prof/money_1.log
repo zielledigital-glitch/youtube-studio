@@ -1,0 +1,13 @@
+  Baldy POV                           read 3  methods none seen  likes/view 0.026
+  TimeWarp Cities                     read 3  methods none seen  likes/view 0.0089
+  POV Tales                           read 3  methods none seen  likes/view 0.0098
+  Frank Unseen                        read 3  methods none seen  likes/view 0.0237
+  Drewno                              read 3  methods none seen  likes/view 0.0231
+  No Fluff Academy                    read 3  methods {'patreon_membership': 3, 'course': 1, 'sponsor': 1}  likes/view 0.0283
+  yt-dlp failed on https://www.youtube.com/watch?v=CK-bTHqdy-Y: ERROR: [youtube] CK-bTHqdy-Y: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+  Speclizer                           read 2  methods {'patreon_membership': 2}  likes/view 0.0115
+  yt-dlp failed on https://www.youtube.com/watch?v=R1YyfVI5pwM: ERROR: [youtube] R1YyfVI5pwM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+  Bille Finance                       read 2  methods none seen  likes/view 0.0107
+  The Finance Note                    read 3  methods none seen  likes/view None
+  The History Room                    read 3  methods {'course': 1}  likes/view 0.016
+  -> prof/money_1.json

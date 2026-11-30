@@ -1,0 +1,163 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "worldwide",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "geography": {
+   "signal": "flat",
+   "first4_mean": 80.8,
+   "last4_mean": 69.5,
+   "peak": 100,
+   "mean": 74.1,
+   "slope_per_week": -0.23,
+   "rising_queries": [
+    {
+     "query": "world geography some glimpses",
+     "value": 8750
+    },
+    {
+     "query": "world geography some glimpses class 8",
+     "value": 7100
+    },
+    {
+     "query": "extra geography trailer",
+     "value": 500
+    },
+    {
+     "query": "geography grade 8 term 4",
+     "value": 100
+    },
+    {
+     "query": "geography grade 11 term 4 paper 2",
+     "value": 80
+    },
+    {
+     "query": "geography grade 10 term 4 paper 1",
+     "value": 70
+    },
+    {
+     "query": "geography documentary",
+     "value": 70
+    },
+    {
+     "query": "geography grade 12 paper 2",
+     "value": 70
+    },
+    {
+     "query": "geography by geoff",
+     "value": 60
+    },
+    {
+     "query": "odisha geography",
+     "value": 60
+    }
+   ]
+  },
+  "bible stories": {
+   "signal": "flat",
+   "first4_mean": 10.5,
+   "last4_mean": 13.0,
+   "peak": 15,
+   "mean": 11.9,
+   "slope_per_week": 0.025,
+   "rising_queries": [
+    {
+     "query": "trap bible stories",
+     "value": 1250
+    },
+    {
+     "query": "veggie tales bible stories",
+     "value": 180
+    },
+    {
+     "query": "bible stories for adults",
+     "value": 120
+    },
+    {
+     "query": "ai bible stories",
+     "value": 70
+    },
+    {
+     "query": "bi",
+     "value": 40
+    }
+   ]
+  },
+  "animal facts": {
+   "signal": "flat",
+   "first4_mean": 1.0,
+   "last4_mean": 1.0,
+   "peak": 1,
+   "mean": 0.9,
+   "slope_per_week": 0.006,
+   "rising_queries": [
+    {
+     "query": "weirdest animal facts",
+     "value": 120
+    },
+    {
+     "query": "animal documentary",
+     "value": 50
+    }
+   ]
+  },
+  "moral story": {
+   "signal": "flat",
+   "first4_mean": 10.2,
+   "last4_mean": 10.8,
+   "peak": 22,
+   "mean": 10.6,
+   "slope_per_week": 0.03,
+   "rising_queries": [
+    {
+     "query": "moral of the story x stop the wedding",
+     "value": 15900
+    },
+    {
+     "query": "kids moral story",
+     "value": 80
+    },
+    {
+     "query": "moral story for kids",
+     "value": 70
+    },
+    {
+     "query": "moral story in urdu",
+     "value": 50
+    }
+   ]
+  },
+  "history for sleep": {
+   "signal": "rising",
+   "first4_mean": 1.0,
+   "last4_mean": 1.8,
+   "peak": 2,
+   "mean": 1.1,
+   "slope_per_week": 0.006,
+   "rising_queries": [
+    {
+     "query": "documentaries",
+     "value": 200
+    },
+    {
+     "query": "documentaries history",
+     "value": 110
+    },
+    {
+     "query": "documentary history",
+     "value": 110
+    },
+    {
+     "query": "history documentary",
+     "value": 100
+    },
+    {
+     "query": "documentary",
+     "value": 100
+    }
+   ]
+  }
+ }
+}

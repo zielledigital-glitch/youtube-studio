@@ -1,0 +1,63 @@
+
+  677 videos across 14 channels, outliers at 3.0x or better
+
+    577.46x  4,100,000  vs     7,100 median   Decoded Minds          EVERY LEVEL OF DREAMING
+            Unclassified
+    521.13x  3,700,000  vs     7,100 median   Decoded Minds          Every Mental Disorder Explained in 6 Minutes
+            The Clock
+    380.28x  2,700,000  vs     7,100 median   Decoded Minds          EVERY LEVEL OF CONSCIOUSNESS
+            Unclassified
+    211.27x  1,500,000  vs     7,100 median   Decoded Minds          PSYCHOPATH vs SOCIOPATH
+            The Comparison
+    211.11x  3,800,000  vs    18,000 median   No Fluff Academy       Calculus Explained Like You Are 5 Years Old
+            Unclassified
+    98.63x  3,600,000  vs    36,500 median   Disasters Explained    Every Tornado Type Explained
+            Unclassified
+    62.29x    872,000  vs    14,000 median   Animated Physics       Nobody Explained Maxwell's Equations Like THIS!
+            Unclassified
+    56.61x    535,000  vs     9,450 median   Animated Chemistry     Nobody Ever Explained PERIODIC TABLE Like THIS!
+            Unclassified
+    55.56x  1,500,000  vs    27,000 median   Speclizer              Inside the Engine Behind GTA VI
+            Unclassified
+    54.79x  2,000,000  vs    36,500 median   Disasters Explained    Every Tornado Shape Explained
+            Unclassified
+    51.55x    366,000  vs     7,100 median   Decoded Minds          EVERY LEVEL OF MANIPULATION
+            Unclassified
+    51.36x    719,000  vs    14,000 median   Animated Physics       The Speed of Light Was NEVER About Light. Here's Why
+            The Impossible Claim
+    40.38x  4,300,000  vs   106,500 median   Amoeba Sisters         Nervous System
+            Unclassified
+    36.62x  3,900,000  vs   106,500 median   Amoeba Sisters         Biomolecules (Updated 2023)
+            Unclassified
+    36.20x    257,000  vs     7,100 median   Decoded Minds          IQ 70 vs IQ 160: What Brilliant Minds Can’t See
+            The Comparison
+    32.88x  1,200,000  vs    36,500 median   Disasters Explained    Every MIND-BLOWING Tornado Type Explained In 23 Minu
+            The Clock
+    29.11x    524,000  vs    18,000 median   No Fluff Academy       Trigonometry Explained Like You Are 5 Years Old
+            Unclassified
+    27.34x    998,000  vs    36,500 median   Disasters Explained    Every BRUTAL Tornado Shape Explained In 8 Minutes
+            The Clock
+    24.69x  1,000,000  vs    40,500 median   Mr Space Explainer     Every Law Of Physics Finally Explained Like You're 5
+            Unclassified
+    24.41x  2,600,000  vs   106,500 median   Amoeba Sisters         Cell Organelles and Structures Review
+            Unclassified
+    23.09x    508,000  vs    22,000 median   Brain Station Advanced Bad Teachers Destroy The Beauty of MATHS!
+            Unclassified
+    22.54x  2,400,000  vs   106,500 median   Amoeba Sisters         Human Body Systems Overview (Updated 2024)
+            Unclassified
+    22.39x    159,000  vs     7,100 median   Decoded Minds          EVERY BRAIN GLITCH EXPLAINED
+            Unclassified
+    21.28x  1,500,000  vs    70,500 median   Exard Flash Dream      IF ZUNESHA EVOLVED NATURALLY - Speculative Phylogeni
+            Unclassified
+    21.13x    150,000  vs     7,100 median   Decoded Minds          VERBAL IQ vs MATH IQ
+            The Comparison
+
+  formulas among the outliers
+    96x  Unclassified
+    16x  The Clock
+     8x  The Comparison
+     6x  The Teardown
+     4x  The List
+     3x  The Impossible Claim
+     3x  The Question
+

@@ -1,0 +1,16 @@
+{
+ "niche": "3D \"what happens if\" curiosity Shorts (Zack D-style) [SHORTS]",
+ "format": "3D \"what happens if\" curiosity Shorts (Zack D-style)",
+ "language": "en",
+ "profiles": "N01_short_profiles.json",
+ "money": "N01_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "what happens if",
+ "channels_from_relevance_search": 2,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: general curiosity about body/science, but Shorts viewers skew young (judgment). difficulty 4: outliers are 3D character scenes with camera moves. risk medium: heavy AI 3D, some body/medical claims."
+ }
+}

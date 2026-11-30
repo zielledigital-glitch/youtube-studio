@@ -1,0 +1,16 @@
+{
+ "niche": "animated geography and borders [SHORTS]",
+ "format": "animated geography and borders",
+ "language": "en",
+ "profiles": "N25_short_profiles.json",
+ "money": "N25_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "geography",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: adult geography. difficulty 2: maps. risk low."
+ }
+}

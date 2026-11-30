@@ -1,0 +1,16 @@
+{
+ "niche": "lendas e folclore animados (PT) [SHORTS]",
+ "format": "lendas e folclore animados (PT)",
+ "language": "pt",
+ "profiles": "P17_short_profiles.json",
+ "money": "P17_short_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "não medido",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: folklore content skews to children in the sample (school/cartoon framing). difficulty 3. risk medium: made-for-kids risk."
+ }
+}

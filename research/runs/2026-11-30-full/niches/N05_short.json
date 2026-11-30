@@ -1,0 +1,16 @@
+{
+ "niche": "animated psychology and behaviour [SHORTS]",
+ "format": "animated psychology and behaviour",
+ "language": "en",
+ "profiles": "N05_short_profiles.json",
+ "money": "N05_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "psychology",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: adult self-improvement/psychology. difficulty 2: stick-figure / simple 2D templates. risk low."
+ }
+}

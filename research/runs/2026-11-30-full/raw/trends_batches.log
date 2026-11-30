@@ -1,0 +1,218 @@
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py 'what happens if' 'human body animation' 'science explained' 'how it works' psychology -o raw/trends_1.json
+  what happens if                flat      first4 14.2  last4 16.2  mean 15.0
+      rising: what happens if trump loses midterms (11250)
+      rising: what happens if democrats win midterms (6950)
+      rising: what happens if you do planks everyday (2750)
+      rising: what happens if you stop using shampoo (300)
+      rising: what happens if you masturbate every day (250)
+  human body animation           no data   first4 0.0  last4 0.0  mean 0.0
+  science explained              rising    first4 1.5  last4 3.0  mean 1.6
+      rising: project hail mary (62450)
+      rising: project hail mary science explained (57650)
+      rising: science facts (200)
+      rising: history explained (160)
+      rising: history (150)
+  how it works                   flat      first4 7.5  last4 9.0  mean 7.8
+      rising: mrna vaccine how it works (170)
+      rising: what is ipo and how it works (160)
+      rising: what is sip and how it works (100)
+      rising: ai how it works (60)
+  psychology                     flat      first4 76.5  last4 73.0  mean 72.3
+      rising: introvert psychology (140)
+      rising: psychology says (120)
+      rising: trading psychology for beginners (70)
+      rising: sports psychology (50)
+      rising: dog psychology (50)
+  -> raw/trends_1.json
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py philosophy stoicism 'unsolved mysteries' 'history map' 'ancient civilizations' -o raw/trends_2.json
+  philosophy                     flat      first4 26.5  last4 26.2  mean 28.4
+      rising: philosophy di lorenzo serafini (900)
+      rising: joe bart philosophy (200)
+      rising: machiavelli philosophy (180)
+      rising: philosophy of science (150)
+      rising: joe bartolozzi (140)
+  stoicism                       flat      first4 4.8  last4 4.2  mean 4.2
+      rising: dark psychology and stoicism (750)
+      rising: epicureanism vs stoicism (350)
+      rising: stoicism explained (80)
+      rising: stoicism podcast (70)
+      rising: stoicism mindset (70)
+  unsolved mysteries             rising    first4 3.5  last4 5.2  mean 3.7
+      rising: unsolved mysteries channel (400)
+      rising: unsolved internet mysteries (130)
+      rising: unsolved historical mysteries (90)
+      rising: greatest unsolved mysteries (70)
+      rising: unsolved mysteries with robert stack (60)
+  history map                    flat      first4 2.5  last4 2.8  mean 2.7
+      rising: adams synchronological chart or map of history (900)
+      rising: adams map of history (500)
+  ancient civilizations          flat      first4 1.0  last4 1.0  mean 1.3
+      rising: quest for ancient civilizations (400)
+      rising: ancient civilizations documentary (120)
+  -> raw/trends_2.json
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py 'sci fi animation' survival 'mini documentary' 'animated story' space -o raw/trends_3.json
+Google Trends refused (TooManyRequestsError: The request failed: Google returned a response with code 429). Use trends.google.com by hand or web search; do NOT guess a direction.
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py 'deep sea' dinosaurs mythology 'horror story' 'plane crash' -o raw/trends_4.json
+  deep sea                       flat      first4 4.0  last4 5.0  mean 5.0
+      rising: deep sea diver swimming with the fishes (47350)
+      rising: deep sea swarm coc (28700)
+      rising: i need a deep sea diver swimming with the fishes (9250)
+      rising: deep sea diver song (3350)
+      rising: dances (3150)
+  dinosaurs                      flat      first4 43.0  last4 41.2  mean 41.9
+      rising: the dinosaurs 2026 (3900)
+      rising: the dinosaurs netflix (1700)
+      rising: dinosaurs in mexico (1650)
+      rising: dinosaurs toys (350)
+      rising: dinosaurs battle (250)
+  mythology                      flat      first4 5.2  last4 6.5  mean 5.5
+      rising: age of mythology retold obsidian mirror (10100)
+      rising: age of mythology retold aztec (2500)
+      rising: the odyssey (250)
+      rising: odyssey (200)
+      rising: pantheon mythology (80)
+  horror story                   flat      first4 69.5  last4 80.5  mean 78.9
+      rising: american horror story season 13 (1150)
+  plane crash                    rising    first4 11.2  last4 27.0  mean 12.7
+      rising: plane crash ajit pawar (486850)
+      rising: biffle plane crash (82450)
+      rising: greg biffle plane crash (70550)
+      rising: plane crash palm beach (50550)
+      rising: ajit pawar plane crash video (42850)
+  -> raw/trends_4.json
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py military megaprojects 'economics explained' heist medieval -o raw/trends_5.json
+  military                       flat      first4 81.5  last4 83.5  mean 79.0
+      rising: kure kure military song (36850)
+      rising: edinburgh military tattoo 2026 (4450)
+      rising: gta 6 military base (1350)
+      rising: military calisthenics workout for beginners (1300)
+      rising: military calisthenics workout (850)
+  megaprojects                   rising    first4 0.0  last4 1.0  mean 0.2
+      rising: places (60)
+  economics explained            flat      first4 1.0  last4 1.0  mean 1.2
+      rising: finance (70)
+  heist                          flat      first4 32.5  last4 32.2  mean 29.4
+      rising: kortz center heist (242200)
+      rising: gta kortz center heist (106050)
+      rising: gta 5 kortz center heist (52700)
+      rising: gta online kortz center heist (49450)
+      rising: aniimo egg heist (32200)
+  medieval                       flat      first4 35.8  last4 31.8  mean 31.9
+      rising: medieval 3 total war (800)
+      rising: medieval mindset (550)
+      rising: chronicles medieval gameplay (200)
+      rising: medieval chronicles (190)
+      rising: golden brown (160)
+  -> raw/trends_5.json
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py geography 'bible stories' 'animal facts' 'moral story' 'history for sleep' -o raw/trends_6.json
+  geography                      flat      first4 80.8  last4 69.5  mean 74.1
+      rising: world geography some glimpses (8750)
+      rising: world geography some glimpses class 8 (7100)
+      rising: extra geography trailer (500)
+      rising: geography grade 8 term 4 (100)
+      rising: geography grade 11 term 4 paper 2 (80)
+  bible stories                  flat      first4 10.5  last4 13.0  mean 11.9
+      rising: trap bible stories (1250)
+      rising: veggie tales bible stories (180)
+      rising: bible stories for adults (120)
+      rising: ai bible stories (70)
+      rising: bi (40)
+  animal facts                   flat      first4 1.0  last4 1.0  mean 0.9
+      rising: weirdest animal facts (120)
+      rising: animal documentary (50)
+  moral story                    flat      first4 10.2  last4 10.8  mean 10.6
+      rising: moral of the story x stop the wedding (15900)
+      rising: kids moral story (80)
+      rising: moral story for kids (70)
+      rising: moral story in urdu (50)
+  history for sleep              rising    first4 1.0  last4 1.8  mean 1.1
+      rising: documentaries (200)
+      rising: documentaries history (110)
+      rising: documentary history (110)
+      rising: history documentary (100)
+      rising: documentary (100)
+  -> raw/trends_6.json
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py 'ai explained' 'food history' pov 'iceberg explained' etymology -o raw/trends_7.json
+  ai explained                   flat      first4 1.2  last4 1.5  mean 0.8
+      rising: ai bubble (200)
+      rising: ai bubble explained (200)
+      rising: generative ai explained (140)
+      rising: ai explained simply (130)
+      rising: ai tools explained (70)
+  food history                   rising    first4 0.0  last4 0.8  mean 0.2
+      rising: history of italian food (160)
+      rising: food preservation history (60)
+      rising: max miller (50)
+      rising: documentary (50)
+      rising: history documentary (50)
+  pov                            flat      first4 36.8  last4 45.2  mean 41.2
+      rising: horse riding pov (300)
+      rising: falcons flight pov (190)
+  iceberg explained              rising    first4 0.0  last4 0.2  mean 0.0
+  etymology                      rising    first4 0.0  last4 0.0  mean 0.1
+      rising: etymology pronunciation (450)
+      rising: greek etymology (350)
+      rising: etymology dictionary (250)
+      rising: etymology definition (170)
+      rising: etymology online (170)
+  -> raw/trends_7.json
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py curiosidades 'e se' $'hist\303\263ria' $'mist\303\251rios' 'histórias animadas' --geo BR -o raw/trends_pt.json
+  curiosidades                   flat      first4 5.0  last4 6.0  mean 5.2
+      rising: curiosidades da copa do mundo (1750)
+      rising: michael jackson curiosidades (350)
+      rising: curiosidades da amazônia (300)
+      rising: o gabinete de curiosidades netflix (130)
+      rising: curiosidades sobre animais (100)
+  e se                           flat      first4 87.0  last4 85.8  mean 85.7
+      rising: se eu ficar e nem me testa (59150)
+      rising: nao sei se e fanatismo (9600)
+      rising: se piorou relaxa jorge e mateus (8150)
+      rising: nao sei porque você se foi gostava tanto de você (190)
+      rising: e se ele nao quiser fazer o mar se acalmar (90)
+  história                       flat      first4 83.0  last4 78.0  mean 83.6
+      rising: a história de joana novela mexicana (3750)
+      rising: a história de joana (3500)
+      rising: história de joana (1700)
+      rising: historia dos 3 porquinhos (190)
+      rising: historia de casal (80)
+  mistérios                      flat      first4 2.0  last4 2.2  mean 2.1
+      rising: liga mistério (700)
+      rising: os mistérios de olam (140)
+      rising: senhor dos mistérios (90)
+      rising: mistérios do espaço (50)
+      rising: caçadores de mistérios (50)
+  histórias animadas             no data   first4 0.0  last4 0.0  mean 0.0
+  -> raw/trends_pt.json
++ sleep 40
++ python3 /home/user/youtube-studio/.claude/skills/youtube-niche-finder-free/scripts/trends.py curiosidades 'qué pasaría si' historia misterios 'historias animadas' --geo MX -o raw/trends_es.json
+  curiosidades                   flat      first4 5.0  last4 3.8  mean 4.3
+      rising: curiosidades humanas (21550)
+      rising: curiosidades de michael jackson (600)
+      rising: michael jackson curiosidades (400)
+      rising: curiosidades de stranger things (250)
+      rising: stranger things curiosidades (200)
+  qué pasaría si                 rising    first4 1.0  last4 1.8  mean 1.3
+      rising: qué pasaría si méxico gana el mundial (31200)
+      rising: qué pasaría si la luna no existiera (10550)
+  historia                       flat      first4 89.5  last4 87.8  mean 90.4
+      rising: solo tu y yo conocemos la historia (2050)
+      rising: la historia de ella (150)
+      rising: la arrolladora banda el limón el final de nuestra historia (150)
+      rising: historia de un milagro (140)
+      rising: la historia de beto (100)
+  misterios                      flat      first4 5.0  last4 5.0  mean 4.9
+      rising: los mismos (250)
+      rising: misterios de la humanidad (180)
+      rising: misterios del internet (170)
+      rising: misterios del mundo (170)
+      rising: misterios de internet (100)
+  historias animadas             flat      first4 1.0  last4 1.0  mean 1.0
+      rising: historias biblicas animadas (120)
+  -> raw/trends_es.json

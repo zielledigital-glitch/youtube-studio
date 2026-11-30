@@ -1,0 +1,16 @@
+{
+ "niche": "animated micro-documentaries [SHORTS]",
+ "format": "animated micro-documentaries",
+ "language": "en",
+ "profiles": "N12_short_profiles.json",
+ "money": "N12_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "mini documentary",
+ "channels_from_relevance_search": 1,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult history/current affairs. difficulty 3: 2D illustration + maps. risk low."
+ }
+}

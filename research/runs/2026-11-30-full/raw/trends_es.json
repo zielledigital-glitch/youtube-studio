@@ -1,0 +1,187 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "MX",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "curiosidades": {
+   "signal": "flat",
+   "first4_mean": 5.0,
+   "last4_mean": 3.8,
+   "peak": 5,
+   "mean": 4.3,
+   "slope_per_week": -0.016,
+   "rising_queries": [
+    {
+     "query": "curiosidades humanas",
+     "value": 21550
+    },
+    {
+     "query": "curiosidades de michael jackson",
+     "value": 600
+    },
+    {
+     "query": "michael jackson curiosidades",
+     "value": 400
+    },
+    {
+     "query": "curiosidades de stranger things",
+     "value": 250
+    },
+    {
+     "query": "stranger things curiosidades",
+     "value": 200
+    },
+    {
+     "query": "gta 6 curiosidades",
+     "value": 200
+    },
+    {
+     "query": "curiosidades del cuerpo humano",
+     "value": 190
+    },
+    {
+     "query": "curiosidades de fnaf",
+     "value": 90
+    },
+    {
+     "query": "fnaf curiosidades",
+     "value": 60
+    },
+    {
+     "query": "gabinete de curiosidades",
+     "value": 40
+    }
+   ]
+  },
+  "qué pasaría si": {
+   "signal": "rising",
+   "first4_mean": 1.0,
+   "last4_mean": 1.8,
+   "peak": 2,
+   "mean": 1.3,
+   "slope_per_week": 0.01,
+   "rising_queries": [
+    {
+     "query": "qué pasaría si méxico gana el mundial",
+     "value": 31200
+    },
+    {
+     "query": "qué pasaría si la luna no existiera",
+     "value": 10550
+    }
+   ]
+  },
+  "historia": {
+   "signal": "flat",
+   "first4_mean": 89.5,
+   "last4_mean": 87.8,
+   "peak": 100,
+   "mean": 90.4,
+   "slope_per_week": 0.079,
+   "rising_queries": [
+    {
+     "query": "solo tu y yo conocemos la historia",
+     "value": 2050
+    },
+    {
+     "query": "la historia de ella",
+     "value": 150
+    },
+    {
+     "query": "la arrolladora banda el limón el final de nuestra historia",
+     "value": 150
+    },
+    {
+     "query": "historia de un milagro",
+     "value": 140
+    },
+    {
+     "query": "la historia de beto",
+     "value": 100
+    },
+    {
+     "query": "el fin de nuestra historia",
+     "value": 70
+    },
+    {
+     "query": "para entender la historia de five nights at freddy's",
+     "value": 60
+    },
+    {
+     "query": "fnaf historia completa",
+     "value": 60
+    },
+    {
+     "query": "historia para dormir",
+     "value": 50
+    }
+   ]
+  },
+  "misterios": {
+   "signal": "flat",
+   "first4_mean": 5.0,
+   "last4_mean": 5.0,
+   "peak": 6,
+   "mean": 4.9,
+   "slope_per_week": -0.001,
+   "rising_queries": [
+    {
+     "query": "los mismos",
+     "value": 250
+    },
+    {
+     "query": "misterios de la humanidad",
+     "value": 180
+    },
+    {
+     "query": "misterios del internet",
+     "value": 170
+    },
+    {
+     "query": "misterios del mundo",
+     "value": 170
+    },
+    {
+     "query": "misterios de internet",
+     "value": 100
+    },
+    {
+     "query": "misterios del amazonas",
+     "value": 80
+    },
+    {
+     "query": "misterios gloriosos del santo rosario",
+     "value": 70
+    },
+    {
+     "query": "los misterios del santo rosario",
+     "value": 60
+    },
+    {
+     "query": "misterios del oceano",
+     "value": 60
+    },
+    {
+     "query": "santo rosario misterios gloriosos",
+     "value": 50
+    }
+   ]
+  },
+  "historias animadas": {
+   "signal": "flat",
+   "first4_mean": 1.0,
+   "last4_mean": 1.0,
+   "peak": 1,
+   "mean": 1.0,
+   "slope_per_week": 0.0,
+   "rising_queries": [
+    {
+     "query": "historias biblicas animadas",
+     "value": 120
+    }
+   ]
+  }
+ }
+}

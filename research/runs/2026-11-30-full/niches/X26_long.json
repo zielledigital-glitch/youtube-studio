@@ -1,0 +1,16 @@
+{
+ "niche": "Biblia animada (PT/ES)",
+ "format": "Biblia animada (PT/ES)",
+ "language": "pt/es",
+ "profiles": "X26_long_profiles.json",
+ "money": "X26_long_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "no medido",
+ "channels_from_relevance_search": 3,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: faith audience. difficulty 4. risk medium."
+ }
+}

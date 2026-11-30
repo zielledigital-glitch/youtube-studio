@@ -1,0 +1,16 @@
+{
+ "niche": "2D animated storytime (narrator character) [SHORTS]",
+ "format": "2D animated storytime (narrator character)",
+ "language": "en",
+ "profiles": "N13_short_profiles.json",
+ "money": "N13_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "animated story",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 5,
+  "policy_risk": "medium",
+  "notes": "tier: young audience. difficulty 5: character animation and acting. risk medium: kid appeal."
+ }
+}

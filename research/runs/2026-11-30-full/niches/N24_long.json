@@ -1,0 +1,16 @@
+{
+ "niche": "life in the past (medieval, everyday)",
+ "format": "life in the past (medieval, everyday)",
+ "language": "en",
+ "profiles": "N24_long_profiles.json",
+ "money": "N24_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "medieval",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult history. difficulty 3: custom 2D. risk low."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "niche": "3D inside-the-human-body explainers [SHORTS]",
+ "format": "3D inside-the-human-body explainers",
+ "language": "en",
+ "profiles": "N02_short_profiles.json",
+ "money": "N02_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "human body animation",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: anatomy curiosity, not health purchase decisions (judgment, one step below 'health'). difficulty 4: 3D organ/anatomy scenes. risk medium: medical claims."
+ }
+}

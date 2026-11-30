@@ -1,0 +1,183 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "worldwide",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "military": {
+   "signal": "flat",
+   "first4_mean": 81.5,
+   "last4_mean": 83.5,
+   "peak": 100,
+   "mean": 79.0,
+   "slope_per_week": -0.213,
+   "rising_queries": [
+    {
+     "query": "kure kure military song",
+     "value": 36850
+    },
+    {
+     "query": "edinburgh military tattoo 2026",
+     "value": 4450
+    },
+    {
+     "query": "gta 6 military base",
+     "value": 1350
+    },
+    {
+     "query": "military calisthenics workout for beginners",
+     "value": 1300
+    },
+    {
+     "query": "military calisthenics workout",
+     "value": 850
+    },
+    {
+     "query": "chinese military dance",
+     "value": 800
+    },
+    {
+     "query": "military calisthenics",
+     "value": 700
+    },
+    {
+     "query": "military dance trend",
+     "value": 600
+    },
+    {
+     "query": "chinese military dance trend",
+     "value": 600
+    },
+    {
+     "query": "military trend",
+     "value": 550
+    }
+   ]
+  },
+  "megaprojects": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 1.0,
+   "peak": 1,
+   "mean": 0.2,
+   "slope_per_week": 0.015,
+   "rising_queries": [
+    {
+     "query": "places",
+     "value": 60
+    }
+   ]
+  },
+  "economics explained": {
+   "signal": "flat",
+   "first4_mean": 1.0,
+   "last4_mean": 1.0,
+   "peak": 11,
+   "mean": 1.2,
+   "slope_per_week": -0.019,
+   "rising_queries": [
+    {
+     "query": "finance",
+     "value": 70
+    }
+   ]
+  },
+  "heist": {
+   "signal": "flat",
+   "first4_mean": 32.5,
+   "last4_mean": 32.2,
+   "peak": 60,
+   "mean": 29.4,
+   "slope_per_week": 0.02,
+   "rising_queries": [
+    {
+     "query": "kortz center heist",
+     "value": 242200
+    },
+    {
+     "query": "gta kortz center heist",
+     "value": 106050
+    },
+    {
+     "query": "gta 5 kortz center heist",
+     "value": 52700
+    },
+    {
+     "query": "gta online kortz center heist",
+     "value": 49450
+    },
+    {
+     "query": "aniimo egg heist",
+     "value": 32200
+    },
+    {
+     "query": "the kortz center heist",
+     "value": 26200
+    },
+    {
+     "query": "kortz center heist guide",
+     "value": 16850
+    },
+    {
+     "query": "pink paws heist guide",
+     "value": 15600
+    },
+    {
+     "query": "gta 5 online kortz center heist",
+     "value": 8600
+    },
+    {
+     "query": "mumbai heist",
+     "value": 1650
+    }
+   ]
+  },
+  "medieval": {
+   "signal": "flat",
+   "first4_mean": 35.8,
+   "last4_mean": 31.8,
+   "peak": 37,
+   "mean": 31.9,
+   "slope_per_week": -0.055,
+   "rising_queries": [
+    {
+     "query": "medieval 3 total war",
+     "value": 800
+    },
+    {
+     "query": "medieval mindset",
+     "value": 550
+    },
+    {
+     "query": "chronicles medieval gameplay",
+     "value": 200
+    },
+    {
+     "query": "medieval chronicles",
+     "value": 190
+    },
+    {
+     "query": "golden brown",
+     "value": 160
+    },
+    {
+     "query": "bellwright",
+     "value": 90
+    },
+    {
+     "query": "going medieval",
+     "value": 60
+    },
+    {
+     "query": "going medieval gameplay",
+     "value": 60
+    },
+    {
+     "query": "medieval total war",
+     "value": 40
+    }
+   ]
+  }
+ }
+}

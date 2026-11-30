@@ -1,0 +1,16 @@
+{
+ "niche": "3D space and scale comparisons",
+ "format": "3D space and scale comparisons",
+ "language": "en",
+ "profiles": "N14_long_profiles.json",
+ "money": "N14_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "space",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult science. difficulty 3: reused 3D scale scenes (4 minus 1 for the reused rig). risk low."
+ }
+}

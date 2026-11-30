@@ -1,0 +1,16 @@
+{
+ "niche": "storytime animado (ES)",
+ "format": "storytime animado (ES)",
+ "language": "es",
+ "profiles": "E13_long_profiles.json",
+ "money": "E13_long_money.json",
+ "trends": "../raw/trends_es.json",
+ "trend_term": "historias animadas",
+ "channels_from_relevance_search": 1,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 5,
+  "policy_risk": "medium",
+  "notes": "tier: young audience. difficulty 5. risk medium."
+ }
+}

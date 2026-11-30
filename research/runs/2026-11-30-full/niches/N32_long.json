@@ -1,0 +1,16 @@
+{
+ "niche": "POV \"your life as\" history",
+ "format": "POV \"your life as\" history",
+ "language": "en",
+ "profiles": "N32_long_profiles.json",
+ "money": "N32_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "pov",
+ "channels_from_relevance_search": 5,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult history. difficulty 3: custom 2D/AI illustration. risk low."
+ }
+}

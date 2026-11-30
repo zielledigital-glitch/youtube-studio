@@ -1,0 +1,16 @@
+{
+ "niche": "\"E se\" e curiosidades animadas (PT)",
+ "format": "\"E se\" e curiosidades animadas (PT)",
+ "language": "pt",
+ "profiles": "P01_long_profiles.json",
+ "money": "P01_long_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "e se",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: teen what-if. difficulty 3. risk medium: AI 2D mass production."
+ }
+}

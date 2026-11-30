@@ -1,0 +1,215 @@
+{
+ "source": "Google Trends via pytrends",
+ "gprop": "youtube",
+ "geo": "worldwide",
+ "timeframe": "today 12-m",
+ "note": "relative index 0-100, not volume",
+ "terms": {
+  "deep sea": {
+   "signal": "flat",
+   "first4_mean": 4.0,
+   "last4_mean": 5.0,
+   "peak": 9,
+   "mean": 5.0,
+   "slope_per_week": 0.026,
+   "rising_queries": [
+    {
+     "query": "deep sea diver swimming with the fishes",
+     "value": 47350
+    },
+    {
+     "query": "deep sea swarm coc",
+     "value": 28700
+    },
+    {
+     "query": "i need a deep sea diver swimming with the fishes",
+     "value": 9250
+    },
+    {
+     "query": "deep sea diver song",
+     "value": 3350
+    },
+    {
+     "query": "dances",
+     "value": 3150
+    },
+    {
+     "query": "coconut water",
+     "value": 2400
+    },
+    {
+     "query": "rust deep sea",
+     "value": 2250
+    },
+    {
+     "query": "deep sea flashback",
+     "value": 1650
+    },
+    {
+     "query": "deep sea diver lyrics",
+     "value": 1650
+    },
+    {
+     "query": "deep sea diver",
+     "value": 700
+    }
+   ]
+  },
+  "dinosaurs": {
+   "signal": "flat",
+   "first4_mean": 43.0,
+   "last4_mean": 41.2,
+   "peak": 47,
+   "mean": 41.9,
+   "slope_per_week": -0.063,
+   "rising_queries": [
+    {
+     "query": "the dinosaurs 2026",
+     "value": 3900
+    },
+    {
+     "query": "the dinosaurs netflix",
+     "value": 1700
+    },
+    {
+     "query": "dinosaurs in mexico",
+     "value": 1650
+    },
+    {
+     "query": "dinosaurs toys",
+     "value": 350
+    },
+    {
+     "query": "dinosaurs battle",
+     "value": 250
+    },
+    {
+     "query": "dinosaur toys",
+     "value": 140
+    },
+    {
+     "query": "jurassic world evolution 3",
+     "value": 140
+    },
+    {
+     "query": "lego",
+     "value": 120
+    },
+    {
+     "query": "lego dinosaurs",
+     "value": 120
+    },
+    {
+     "query": "din",
+     "value": 90
+    }
+   ]
+  },
+  "mythology": {
+   "signal": "flat",
+   "first4_mean": 5.2,
+   "last4_mean": 6.5,
+   "peak": 10,
+   "mean": 5.5,
+   "slope_per_week": 0.029,
+   "rising_queries": [
+    {
+     "query": "age of mythology retold obsidian mirror",
+     "value": 10100
+    },
+    {
+     "query": "age of mythology retold aztec",
+     "value": 2500
+    },
+    {
+     "query": "the odyssey",
+     "value": 250
+    },
+    {
+     "query": "odyssey",
+     "value": 200
+    },
+    {
+     "query": "pantheon mythology",
+     "value": 80
+    },
+    {
+     "query": "aztec mythology",
+     "value": 70
+    },
+    {
+     "query": "greek mythology explained",
+     "value": 50
+    },
+    {
+     "query": "mythology explained",
+     "value": 40
+    }
+   ]
+  },
+  "horror story": {
+   "signal": "flat",
+   "first4_mean": 69.5,
+   "last4_mean": 80.5,
+   "peak": 100,
+   "mean": 78.9,
+   "slope_per_week": 0.152,
+   "rising_queries": [
+    {
+     "query": "american horror story season 13",
+     "value": 1150
+    }
+   ]
+  },
+  "plane crash": {
+   "signal": "rising",
+   "first4_mean": 11.2,
+   "last4_mean": 27.0,
+   "peak": 66,
+   "mean": 12.7,
+   "slope_per_week": 0.042,
+   "rising_queries": [
+    {
+     "query": "plane crash ajit pawar",
+     "value": 486850
+    },
+    {
+     "query": "biffle plane crash",
+     "value": 82450
+    },
+    {
+     "query": "greg biffle plane crash",
+     "value": 70550
+    },
+    {
+     "query": "plane crash palm beach",
+     "value": 50550
+    },
+    {
+     "query": "ajit pawar plane crash video",
+     "value": 42850
+    },
+    {
+     "query": "plane crash florida audio",
+     "value": 37850
+    },
+    {
+     "query": "ajit pawar plane crash news",
+     "value": 35700
+    },
+    {
+     "query": "baramati plane crash",
+     "value": 14550
+    },
+    {
+     "query": "ajeet pawar plane crash",
+     "value": 11800
+    },
+    {
+     "query": "west palm beach plane crash",
+     "value": 10850
+    }
+   ]
+  }
+ }
+}

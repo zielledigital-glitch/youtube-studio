@@ -70,17 +70,17 @@ def upload_date(video_id):
     d = ytdlp_json(f"https://www.youtube.com/watch?v={video_id}", timeout=90)
     return d.get("upload_date") if d else None
 
-def from_ytdlp(chan, n, dates):
+def from_ytdlp(chan, n, dates, tab="videos"):
     url = chan if chan.startswith("http") else (
-        f"https://www.youtube.com/{chan}/videos" if chan.startswith("@")
-        else f"https://www.youtube.com/channel/{chan}/videos")
+        f"https://www.youtube.com/{chan}/{tab}" if chan.startswith("@")
+        else f"https://www.youtube.com/channel/{chan}/{tab}")
     d = ytdlp_json(url, ["--flat-playlist", "-I", f"1:{n}"])
     if not d: return None
     vids = [{"id": e.get("id"), "title": e.get("title"), "views": e.get("view_count"),
              "duration": e.get("duration"), "url": f"https://www.youtube.com/watch?v={e.get('id')}"}
             for e in d.get("entries") or [] if e.get("id")]
     subs = d.get("channel_follower_count")
-    p = {"source": "yt-dlp public channel page", "channel": d.get("channel"),
+    p = {"source": f"yt-dlp public channel page ({tab} tab)", "tab": tab, "channel": d.get("channel"),
          "channel_id": d.get("channel_id"), "handle": d.get("uploader_id"),
          "url": f"https://www.youtube.com/channel/{d.get('channel_id')}",
          **stats([v["views"] for v in vids], subs, [v["duration"] for v in vids if v["duration"]])}
@@ -167,6 +167,8 @@ def main():
     ap.add_argument("--dates", action="store_true", help="fetch exact first/newest upload dates")
     ap.add_argument("--small-subs", type=int, default=100_000)
     ap.add_argument("--reflag", help="recompute outliers and flags on a saved profiles.json (no network)")
+    ap.add_argument("--tab", choices=["videos", "shorts"], default="videos",
+                    help="channel tab to sample: long-form (videos, default) or shorts; same math on both")
     ap.add_argument("-o", "--out")
     a = ap.parse_args()
     if a.reflag:
@@ -179,7 +181,7 @@ def main():
     if not a.channels and not a.tubelab: ap.error("give channels or --tubelab files")
     profiles = []
     for c in a.channels:
-        p = from_ytdlp(c, a.n, a.dates)
+        p = from_ytdlp(c, a.n, a.dates, a.tab)
         if p: profiles.append(flag(p, a.small_subs)); show(profiles[-1])
         else: print(f"  could not read {c}", file=sys.stderr)
     for t in a.tubelab:

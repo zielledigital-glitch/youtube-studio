@@ -1,0 +1,16 @@
+{
+ "niche": "espaço e escala 3D (PT)",
+ "format": "espaço e escala 3D (PT)",
+ "language": "pt",
+ "profiles": "P14_long_profiles.json",
+ "money": "P14_long_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "não medido",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult science. difficulty 3: reused 3D scale scenes. risk low."
+ }
+}

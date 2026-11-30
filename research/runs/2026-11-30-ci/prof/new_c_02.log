@@ -1,0 +1,43 @@
+
+  Frank Unseen  @FrankUnseen  (yt-dlp public channel page (videos tab))
+    subs      25300  median      20000  reach 1.22  cv 0.94  momentum 0.47
+    age 6.5 mo  first 20260515  newest 20261130  long videos 188  >=8min share 0.98
+    outliers 2x: 14  3x: 8  small & growing: False  [FADING]
+       7.02x     144,000  What Happened on a Death Row Inmate's Last Day Before Execut
+       6.17x      50,000  How ADX Florence (America's Most Secure Prison) Treats You a
+       6.12x     104,000  What Killing Someone Really Costs You at Every Level
+
+  POVrank  @POVrank  (yt-dlp public channel page (videos tab))
+    subs      75300  median      62500  reach 2.06  cv 1.31  momentum 1.15
+    age 6.4 mo  first 20260520  newest 20261123  long videos 87  >=8min share 0.95
+    outliers 2x: 20  3x: 14  small & growing: True
+      11.09x     599,000  Your Life as Every Rank in the Mafia
+       8.52x     362,000  Your Life as Every Rank in the Chinese Communist Party
+       7.72x     274,000  Your Life as Every Rank in the Aztec Empire
+
+  Wallace  @WallaceAnimation  (yt-dlp public channel page (videos tab))
+    subs     229000  median     626500  reach 4.43  cv 1.01  momentum 2.41
+    age 22.9 mo  first 20250103  newest 20261029  long videos 42  >=8min share 1.0
+    outliers 2x: 11  3x: 6  small & growing: False
+       8.03x   3,000,000  Your Life as Every Viltrumite Rank
+       7.31x   2,900,000  How You Would Die in Every Fallout Vault
+       5.91x   4,400,000  Why It Sucks To Be a Halo Spartan
+  yt-dlp failed on https://www.youtube.com/watch?v=PN4qp16OfCA: ERROR: [youtube] PN4qp16OfCA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Drewno  @Drewno13yt  (yt-dlp public channel page (videos tab))
+    subs      68100  median      27000  reach 2.03  cv 2.5  momentum 0.43
+    age 18.6 mo  first 20250514  newest None  long videos 45  >=8min share 0.98
+    outliers 2x: 10  3x: 6  small & growing: False  [FADING]
+      11.52x   2,200,000  Your Life as Every Level Of The Illuminati
+       8.58x     575,000  Your Life as Every level of Satanic Celebrity
+       6.73x     636,000  Your Life as Every Level of Serial Killer
+
+  game.mp4  @game.mp4  (yt-dlp public channel page (videos tab))
+    subs     204000  median     732000  reach 4.56  cv 0.75  momentum 0.5
+    age 33.1 mo  first 20240227  newest 20261129  long videos 34  >=8min share 0.94
+    outliers 2x: 6  3x: 2  small & growing: False
+      46.43x   1,300,000  the history of Elden Ring, i guess
+       3.69x   2,200,000  your life in Warhammer 40k (Imperium of Man)
+       2.88x   1,600,000  Why It Sucks To Be Born As A Tarnished
+
+  5 profiles -> prof/new_c_02.json

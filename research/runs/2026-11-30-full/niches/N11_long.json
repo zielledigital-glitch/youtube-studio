@@ -1,0 +1,16 @@
+{
+ "niche": "survival and what-if scenarios",
+ "format": "survival and what-if scenarios",
+ "language": "en",
+ "profiles": "N11_long_profiles.json",
+ "money": "N11_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "survival",
+ "channels_from_relevance_search": 8,
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: titles target teens (crush, school, zombie). difficulty 3: custom 2D characters. risk medium: AI 2D mass production common."
+ }
+}

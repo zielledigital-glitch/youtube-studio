@@ -1,0 +1,16 @@
+{
+ "niche": "animated mythology and folklore [SHORTS]",
+ "format": "animated mythology and folklore",
+ "language": "en",
+ "profiles": "N17_short_profiles.json",
+ "money": "N17_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "mythology",
+ "channels_from_relevance_search": 2,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult culture/history. difficulty 3: custom 2D illustration. risk low."
+ }
+}

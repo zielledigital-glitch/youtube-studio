@@ -1,0 +1,16 @@
+{
+ "niche": "animated science explainers (2D)",
+ "format": "animated science explainers (2D)",
+ "language": "en",
+ "profiles": "N03_long_profiles.json",
+ "money": "N03_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "science explained",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult general science. difficulty 3: custom 2D illustration with limited animation. risk low: original scripts, educational."
+ }
+}

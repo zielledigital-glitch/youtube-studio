@@ -1,0 +1,16 @@
+{
+ "niche": "ECO expanded (N22 + new channels)",
+ "format": "ECO",
+ "language": "en",
+ "profiles": "ECO_profiles.json",
+ "money": "ECO_money.json",
+ "trends": "../../2026-11-30-full/raw/trends_en.json",
+ "trend_term": "economics explained",
+ "channels_from_relevance_search": 14,
+ "judgment": {
+  "advertiser_tier": "high",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: personal finance/business. difficulty 2: simple 2D/icons. risk low."
+ }
+}

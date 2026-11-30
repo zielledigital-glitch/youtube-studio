@@ -1,0 +1,16 @@
+{
+ "niche": "animated philosophy and stoicism",
+ "format": "animated philosophy and stoicism",
+ "language": "en",
+ "profiles": "N06_long_profiles.json",
+ "money": "N06_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "stoicism",
+ "channels_from_relevance_search": 3,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "medium",
+  "notes": "tier: adult self-improvement. difficulty 2: simple 2D, often AI stills. risk medium: many channels are templated AI voice + AI images (stoic 'relationship stories')."
+ }
+}

@@ -1,0 +1,1393 @@
+{
+ "source": "merged trends_broad + trends_1..7 (each call scales its own 5 terms)",
+ "terms": {
+  "animation": {
+   "signal": "flat",
+   "first4_mean": 53.8,
+   "last4_mean": 62.0,
+   "peak": 66,
+   "mean": 53.2,
+   "slope_per_week": 0.114,
+   "rising_queries": [
+    {
+     "query": "animal hospital",
+     "value": 21350
+    },
+    {
+     "query": "gojo vs sukuna fan animation",
+     "value": 130
+    },
+    {
+     "query": "toei animation",
+     "value": 100
+    },
+    {
+     "query": "gojo vs sukuna animation",
+     "value": 90
+    },
+    {
+     "query": "gojo vs sukuna",
+     "value": 90
+    },
+    {
+     "query": "poop animation",
+     "value": 70
+    },
+    {
+     "query": "poppy playtime animation",
+     "value": 70
+    },
+    {
+     "query": "inflation animation",
+     "value": 70
+    },
+    {
+     "query": "bible animation",
+     "value": 70
+    },
+    {
+     "query": "animation vs animator",
+     "value": 70
+    }
+   ],
+   "file": "raw/trends_broad.json"
+  },
+  "what if": {
+   "signal": "rising",
+   "first4_mean": 12.2,
+   "last4_mean": 18.2,
+   "peak": 21,
+   "mean": 14.6,
+   "slope_per_week": 0.109,
+   "rising_queries": [
+    {
+     "query": "what if i miss you for the rest of my life",
+     "value": 354300
+    },
+    {
+     "query": "janine berdin what if i miss you",
+     "value": 136500
+    },
+    {
+     "query": "what if i miss you for the rest of my life lyrics",
+     "value": 53200
+    },
+    {
+     "query": "what if i miss you",
+     "value": 9500
+    },
+    {
+     "query": "what if i'm one hell of a fighter",
+     "value": 8300
+    },
+    {
+     "query": "neptunica what if",
+     "value": 7700
+    },
+    {
+     "query": "what if im one hell of a fighter",
+     "value": 4500
+    },
+    {
+     "query": "what if muffet evacuated",
+     "value": 3400
+    },
+    {
+     "query": "what if susie overswing",
+     "value": 2200
+    },
+    {
+     "query": "what if i call",
+     "value": 1100
+    }
+   ],
+   "file": "raw/trends_broad.json"
+  },
+  "3d animation": {
+   "signal": "rising",
+   "first4_mean": 2.0,
+   "last4_mean": 3.0,
+   "peak": 3,
+   "mean": 2.1,
+   "slope_per_week": 0.01,
+   "rising_queries": [
+    {
+     "query": "3d animation software for beginners",
+     "value": 300
+    },
+    {
+     "query": "funny 3d animation",
+     "value": 70
+    },
+    {
+     "query": "3d animation ai",
+     "value": 60
+    },
+    {
+     "query": "3d character animation",
+     "value": 50
+    }
+   ],
+   "file": "raw/trends_broad.json"
+  },
+  "explained": {
+   "signal": "rising",
+   "first4_mean": 36.5,
+   "last4_mean": 48.5,
+   "peak": 53,
+   "mean": 40.7,
+   "slope_per_week": 0.199,
+   "rising_queries": [
+    {
+     "query": "backrooms movie explained",
+     "value": 6400
+    },
+    {
+     "query": "reanimal explained",
+     "value": 2400
+    },
+    {
+     "query": "obsession explained",
+     "value": 2250
+    },
+    {
+     "query": "iron lung explained",
+     "value": 2000
+    },
+    {
+     "query": "the odyssey explained",
+     "value": 1350
+    },
+    {
+     "query": "epstein files explained",
+     "value": 1000
+    },
+    {
+     "query": "backrooms explained",
+     "value": 850
+    },
+    {
+     "query": "odyssey explained",
+     "value": 600
+    },
+    {
+     "query": "the backrooms explained",
+     "value": 400
+    },
+    {
+     "query": "blue film movie explained",
+     "value": 350
+    }
+   ],
+   "file": "raw/trends_broad.json"
+  },
+  "documentary": {
+   "signal": "flat",
+   "first4_mean": 22.8,
+   "last4_mean": 26.2,
+   "peak": 100,
+   "mean": 26.2,
+   "slope_per_week": 0.054,
+   "rising_queries": [
+    {
+     "query": "documentary 2026",
+     "value": 9700
+    },
+    {
+     "query": "edp445 documentary",
+     "value": 4700
+    },
+    {
+     "query": "edp documentary",
+     "value": 4650
+    },
+    {
+     "query": "edp445",
+     "value": 4650
+    },
+    {
+     "query": "edp documentary trailer",
+     "value": 3000
+    },
+    {
+     "query": "song sung blue documentary",
+     "value": 2900
+    },
+    {
+     "query": "elizabeth holmes documentary",
+     "value": 2000
+    },
+    {
+     "query": "operation sindoor documentary",
+     "value": 1350
+    },
+    {
+     "query": "50 cent diddy documentary",
+     "value": 1250
+    },
+    {
+     "query": "the game documentary 3",
+     "value": 850
+    }
+   ],
+   "file": "raw/trends_broad.json"
+  },
+  "what happens if": {
+   "signal": "flat",
+   "first4_mean": 14.2,
+   "last4_mean": 16.2,
+   "peak": 20,
+   "mean": 15.0,
+   "slope_per_week": -0.031,
+   "rising_queries": [
+    {
+     "query": "what happens if trump loses midterms",
+     "value": 11250
+    },
+    {
+     "query": "what happens if democrats win midterms",
+     "value": 6950
+    },
+    {
+     "query": "what happens if you do planks everyday",
+     "value": 2750
+    },
+    {
+     "query": "what happens if you stop using shampoo",
+     "value": 300
+    },
+    {
+     "query": "what happens if you masturbate every day",
+     "value": 250
+    },
+    {
+     "query": "what happens if you stare at a mirror for too long",
+     "value": 250
+    },
+    {
+     "query": "what happens if you leave lumiose city",
+     "value": 200
+    },
+    {
+     "query": "what happens if you do 100 squats a day",
+     "value": 120
+    },
+    {
+     "query": "what happens if you never sleep",
+     "value": 120
+    },
+    {
+     "query": "what happens if you sell your soul in demonology roblox",
+     "value": 120
+    }
+   ],
+   "file": "raw/trends_1.json"
+  },
+  "human body animation": {
+   "signal": "no data",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 0,
+   "mean": 0.0,
+   "slope_per_week": 0.0,
+   "rising_queries": [],
+   "file": "raw/trends_1.json"
+  },
+  "science explained": {
+   "signal": "rising",
+   "first4_mean": 1.5,
+   "last4_mean": 3.0,
+   "peak": 3,
+   "mean": 1.6,
+   "slope_per_week": 0.038,
+   "rising_queries": [
+    {
+     "query": "project hail mary",
+     "value": 62450
+    },
+    {
+     "query": "project hail mary science explained",
+     "value": 57650
+    },
+    {
+     "query": "science facts",
+     "value": 200
+    },
+    {
+     "query": "history explained",
+     "value": 160
+    },
+    {
+     "query": "history",
+     "value": 150
+    }
+   ],
+   "file": "raw/trends_1.json"
+  },
+  "how it works": {
+   "signal": "flat",
+   "first4_mean": 7.5,
+   "last4_mean": 9.0,
+   "peak": 10,
+   "mean": 7.8,
+   "slope_per_week": 0.028,
+   "rising_queries": [
+    {
+     "query": "mrna vaccine how it works",
+     "value": 170
+    },
+    {
+     "query": "what is ipo and how it works",
+     "value": 160
+    },
+    {
+     "query": "what is sip and how it works",
+     "value": 100
+    },
+    {
+     "query": "ai how it works",
+     "value": 60
+    }
+   ],
+   "file": "raw/trends_1.json"
+  },
+  "psychology": {
+   "signal": "flat",
+   "first4_mean": 76.5,
+   "last4_mean": 73.0,
+   "peak": 100,
+   "mean": 72.3,
+   "slope_per_week": -0.057,
+   "rising_queries": [
+    {
+     "query": "introvert psychology",
+     "value": 140
+    },
+    {
+     "query": "psychology says",
+     "value": 120
+    },
+    {
+     "query": "trading psychology for beginners",
+     "value": 70
+    },
+    {
+     "query": "sports psychology",
+     "value": 50
+    },
+    {
+     "query": "dog psychology",
+     "value": 50
+    },
+    {
+     "query": "body language psychology",
+     "value": 50
+    },
+    {
+     "query": "psychology documentary",
+     "value": 50
+    }
+   ],
+   "file": "raw/trends_1.json"
+  },
+  "philosophy": {
+   "signal": "flat",
+   "first4_mean": 26.5,
+   "last4_mean": 26.2,
+   "peak": 100,
+   "mean": 28.4,
+   "slope_per_week": -0.045,
+   "rising_queries": [
+    {
+     "query": "philosophy di lorenzo serafini",
+     "value": 900
+    },
+    {
+     "query": "joe bart philosophy",
+     "value": 200
+    },
+    {
+     "query": "machiavelli philosophy",
+     "value": 180
+    },
+    {
+     "query": "philosophy of science",
+     "value": 150
+    },
+    {
+     "query": "joe bartolozzi",
+     "value": 140
+    },
+    {
+     "query": "inspiring philosophy",
+     "value": 70
+    },
+    {
+     "query": "monty python philosophy football",
+     "value": 70
+    },
+    {
+     "query": "my new philosophy",
+     "value": 50
+    },
+    {
+     "query": "yoga philosophy",
+     "value": 40
+    }
+   ],
+   "file": "raw/trends_2.json"
+  },
+  "stoicism": {
+   "signal": "flat",
+   "first4_mean": 4.8,
+   "last4_mean": 4.2,
+   "peak": 5,
+   "mean": 4.2,
+   "slope_per_week": -0.013,
+   "rising_queries": [
+    {
+     "query": "dark psychology and stoicism",
+     "value": 750
+    },
+    {
+     "query": "epicureanism vs stoicism",
+     "value": 350
+    },
+    {
+     "query": "stoicism explained",
+     "value": 80
+    },
+    {
+     "query": "stoicism podcast",
+     "value": 70
+    },
+    {
+     "query": "stoicism mindset",
+     "value": 70
+    },
+    {
+     "query": "philosophy of stoicism",
+     "value": 60
+    }
+   ],
+   "file": "raw/trends_2.json"
+  },
+  "unsolved mysteries": {
+   "signal": "rising",
+   "first4_mean": 3.5,
+   "last4_mean": 5.2,
+   "peak": 6,
+   "mean": 3.7,
+   "slope_per_week": 0.023,
+   "rising_queries": [
+    {
+     "query": "unsolved mysteries channel",
+     "value": 400
+    },
+    {
+     "query": "unsolved internet mysteries",
+     "value": 130
+    },
+    {
+     "query": "unsolved historical mysteries",
+     "value": 90
+    },
+    {
+     "query": "greatest unsolved mysteries",
+     "value": 70
+    },
+    {
+     "query": "unsolved mysteries with robert stack",
+     "value": 60
+    },
+    {
+     "query": "unsolved mysteries documentary",
+     "value": 60
+    },
+    {
+     "query": "new unsolved mysteries",
+     "value": 60
+    },
+    {
+     "query": "unsolved mysteries music",
+     "value": 50
+    },
+    {
+     "query": "unsolved mysteries season 8",
+     "value": 50
+    },
+    {
+     "query": "creepiest unsolved mysteries",
+     "value": 50
+    }
+   ],
+   "file": "raw/trends_2.json"
+  },
+  "history map": {
+   "signal": "flat",
+   "first4_mean": 2.5,
+   "last4_mean": 2.8,
+   "peak": 6,
+   "mean": 2.7,
+   "slope_per_week": 0.004,
+   "rising_queries": [
+    {
+     "query": "adams synchronological chart or map of history",
+     "value": 900
+    },
+    {
+     "query": "adams map of history",
+     "value": 500
+    }
+   ],
+   "file": "raw/trends_2.json"
+  },
+  "ancient civilizations": {
+   "signal": "flat",
+   "first4_mean": 1.0,
+   "last4_mean": 1.0,
+   "peak": 11,
+   "mean": 1.3,
+   "slope_per_week": -0.017,
+   "rising_queries": [
+    {
+     "query": "quest for ancient civilizations",
+     "value": 400
+    },
+    {
+     "query": "ancient civilizations documentary",
+     "value": 120
+    }
+   ],
+   "file": "raw/trends_2.json"
+  },
+  "sci fi animation": {
+   "signal": "no data",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 0,
+   "mean": 0.0,
+   "slope_per_week": 0.0,
+   "rising_queries": [],
+   "file": "raw/trends_3.json"
+  },
+  "survival": {
+   "signal": "flat",
+   "first4_mean": 40.0,
+   "last4_mean": 43.8,
+   "peak": 46,
+   "mean": 39.5,
+   "slope_per_week": 0.024,
+   "rising_queries": [
+    {
+     "query": "bunker survival 1 year",
+     "value": 8900
+    },
+    {
+     "query": "survival for the fittest",
+     "value": 850
+    },
+    {
+     "query": "survival island full movie youtube",
+     "value": 600
+    },
+    {
+     "query": "survival the apocalypse",
+     "value": 350
+    },
+    {
+     "query": "survival of the thickest",
+     "value": 250
+    },
+    {
+     "query": "oxide survival island",
+     "value": 200
+    },
+    {
+     "query": "wilderness survival skills",
+     "value": 170
+    },
+    {
+     "query": "resident evil survival unit gameplay",
+     "value": 130
+    },
+    {
+     "query": "survival island movie",
+     "value": 110
+    },
+    {
+     "query": "palmon survival",
+     "value": 100
+    }
+   ],
+   "file": "raw/trends_3.json"
+  },
+  "mini documentary": {
+   "signal": "no data",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 0,
+   "mean": 0.0,
+   "slope_per_week": 0.0,
+   "rising_queries": [],
+   "file": "raw/trends_3.json"
+  },
+  "animated story": {
+   "signal": "flat",
+   "first4_mean": 5.0,
+   "last4_mean": 5.0,
+   "peak": 5,
+   "mean": 4.5,
+   "slope_per_week": -0.003,
+   "rising_queries": [
+    {
+     "query": "toy story animated storybook",
+     "value": 80
+    },
+    {
+     "query": "hindi animated story",
+     "value": 60
+    },
+    {
+     "query": "animated bible story",
+     "value": 50
+    }
+   ],
+   "file": "raw/trends_3.json"
+  },
+  "space": {
+   "signal": "flat",
+   "first4_mean": 67.8,
+   "last4_mean": 71.8,
+   "peak": 100,
+   "mean": 71.7,
+   "slope_per_week": 0.106,
+   "rising_queries": [
+    {
+     "query": "lesbian space princess",
+     "value": 14850
+    },
+    {
+     "query": "lesbian space princess trailer",
+     "value": 9800
+    },
+    {
+     "query": "lesbian space princess song",
+     "value": 9350
+    },
+    {
+     "query": "their brother lost in space",
+     "value": 9100
+    },
+    {
+     "query": "space king 5",
+     "value": 2100
+    },
+    {
+     "query": "tidal wave",
+     "value": 250
+    },
+    {
+     "query": "space probe",
+     "value": 190
+    },
+    {
+     "query": "thinking space 2",
+     "value": 190
+    },
+    {
+     "query": "thinking space",
+     "value": 180
+    },
+    {
+     "query": "space debris",
+     "value": 150
+    }
+   ],
+   "file": "raw/trends_3.json"
+  },
+  "deep sea": {
+   "signal": "flat",
+   "first4_mean": 4.0,
+   "last4_mean": 5.0,
+   "peak": 9,
+   "mean": 5.0,
+   "slope_per_week": 0.026,
+   "rising_queries": [
+    {
+     "query": "deep sea diver swimming with the fishes",
+     "value": 47350
+    },
+    {
+     "query": "deep sea swarm coc",
+     "value": 28700
+    },
+    {
+     "query": "i need a deep sea diver swimming with the fishes",
+     "value": 9250
+    },
+    {
+     "query": "deep sea diver song",
+     "value": 3350
+    },
+    {
+     "query": "dances",
+     "value": 3150
+    },
+    {
+     "query": "coconut water",
+     "value": 2400
+    },
+    {
+     "query": "rust deep sea",
+     "value": 2250
+    },
+    {
+     "query": "deep sea flashback",
+     "value": 1650
+    },
+    {
+     "query": "deep sea diver lyrics",
+     "value": 1650
+    },
+    {
+     "query": "deep sea diver",
+     "value": 700
+    }
+   ],
+   "file": "raw/trends_4.json"
+  },
+  "dinosaurs": {
+   "signal": "flat",
+   "first4_mean": 43.0,
+   "last4_mean": 41.2,
+   "peak": 47,
+   "mean": 41.9,
+   "slope_per_week": -0.063,
+   "rising_queries": [
+    {
+     "query": "the dinosaurs 2026",
+     "value": 3900
+    },
+    {
+     "query": "the dinosaurs netflix",
+     "value": 1700
+    },
+    {
+     "query": "dinosaurs in mexico",
+     "value": 1650
+    },
+    {
+     "query": "dinosaurs toys",
+     "value": 350
+    },
+    {
+     "query": "dinosaurs battle",
+     "value": 250
+    },
+    {
+     "query": "dinosaur toys",
+     "value": 140
+    },
+    {
+     "query": "jurassic world evolution 3",
+     "value": 140
+    },
+    {
+     "query": "lego",
+     "value": 120
+    },
+    {
+     "query": "lego dinosaurs",
+     "value": 120
+    },
+    {
+     "query": "din",
+     "value": 90
+    }
+   ],
+   "file": "raw/trends_4.json"
+  },
+  "mythology": {
+   "signal": "flat",
+   "first4_mean": 5.2,
+   "last4_mean": 6.5,
+   "peak": 10,
+   "mean": 5.5,
+   "slope_per_week": 0.029,
+   "rising_queries": [
+    {
+     "query": "age of mythology retold obsidian mirror",
+     "value": 10100
+    },
+    {
+     "query": "age of mythology retold aztec",
+     "value": 2500
+    },
+    {
+     "query": "the odyssey",
+     "value": 250
+    },
+    {
+     "query": "odyssey",
+     "value": 200
+    },
+    {
+     "query": "pantheon mythology",
+     "value": 80
+    },
+    {
+     "query": "aztec mythology",
+     "value": 70
+    },
+    {
+     "query": "greek mythology explained",
+     "value": 50
+    },
+    {
+     "query": "mythology explained",
+     "value": 40
+    }
+   ],
+   "file": "raw/trends_4.json"
+  },
+  "horror story": {
+   "signal": "flat",
+   "first4_mean": 69.5,
+   "last4_mean": 80.5,
+   "peak": 100,
+   "mean": 78.9,
+   "slope_per_week": 0.152,
+   "rising_queries": [
+    {
+     "query": "american horror story season 13",
+     "value": 1150
+    }
+   ],
+   "file": "raw/trends_4.json"
+  },
+  "plane crash": {
+   "signal": "rising",
+   "first4_mean": 11.2,
+   "last4_mean": 27.0,
+   "peak": 66,
+   "mean": 12.7,
+   "slope_per_week": 0.042,
+   "rising_queries": [
+    {
+     "query": "plane crash ajit pawar",
+     "value": 486850
+    },
+    {
+     "query": "biffle plane crash",
+     "value": 82450
+    },
+    {
+     "query": "greg biffle plane crash",
+     "value": 70550
+    },
+    {
+     "query": "plane crash palm beach",
+     "value": 50550
+    },
+    {
+     "query": "ajit pawar plane crash video",
+     "value": 42850
+    },
+    {
+     "query": "plane crash florida audio",
+     "value": 37850
+    },
+    {
+     "query": "ajit pawar plane crash news",
+     "value": 35700
+    },
+    {
+     "query": "baramati plane crash",
+     "value": 14550
+    },
+    {
+     "query": "ajeet pawar plane crash",
+     "value": 11800
+    },
+    {
+     "query": "west palm beach plane crash",
+     "value": 10850
+    }
+   ],
+   "file": "raw/trends_4.json"
+  },
+  "military": {
+   "signal": "flat",
+   "first4_mean": 81.5,
+   "last4_mean": 83.5,
+   "peak": 100,
+   "mean": 79.0,
+   "slope_per_week": -0.213,
+   "rising_queries": [
+    {
+     "query": "kure kure military song",
+     "value": 36850
+    },
+    {
+     "query": "edinburgh military tattoo 2026",
+     "value": 4450
+    },
+    {
+     "query": "gta 6 military base",
+     "value": 1350
+    },
+    {
+     "query": "military calisthenics workout for beginners",
+     "value": 1300
+    },
+    {
+     "query": "military calisthenics workout",
+     "value": 850
+    },
+    {
+     "query": "chinese military dance",
+     "value": 800
+    },
+    {
+     "query": "military calisthenics",
+     "value": 700
+    },
+    {
+     "query": "military dance trend",
+     "value": 600
+    },
+    {
+     "query": "chinese military dance trend",
+     "value": 600
+    },
+    {
+     "query": "military trend",
+     "value": 550
+    }
+   ],
+   "file": "raw/trends_5.json"
+  },
+  "megaprojects": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 1.0,
+   "peak": 1,
+   "mean": 0.2,
+   "slope_per_week": 0.015,
+   "rising_queries": [
+    {
+     "query": "places",
+     "value": 60
+    }
+   ],
+   "file": "raw/trends_5.json"
+  },
+  "economics explained": {
+   "signal": "flat",
+   "first4_mean": 1.0,
+   "last4_mean": 1.0,
+   "peak": 11,
+   "mean": 1.2,
+   "slope_per_week": -0.019,
+   "rising_queries": [
+    {
+     "query": "finance",
+     "value": 70
+    }
+   ],
+   "file": "raw/trends_5.json"
+  },
+  "heist": {
+   "signal": "flat",
+   "first4_mean": 32.5,
+   "last4_mean": 32.2,
+   "peak": 60,
+   "mean": 29.4,
+   "slope_per_week": 0.02,
+   "rising_queries": [
+    {
+     "query": "kortz center heist",
+     "value": 242200
+    },
+    {
+     "query": "gta kortz center heist",
+     "value": 106050
+    },
+    {
+     "query": "gta 5 kortz center heist",
+     "value": 52700
+    },
+    {
+     "query": "gta online kortz center heist",
+     "value": 49450
+    },
+    {
+     "query": "aniimo egg heist",
+     "value": 32200
+    },
+    {
+     "query": "the kortz center heist",
+     "value": 26200
+    },
+    {
+     "query": "kortz center heist guide",
+     "value": 16850
+    },
+    {
+     "query": "pink paws heist guide",
+     "value": 15600
+    },
+    {
+     "query": "gta 5 online kortz center heist",
+     "value": 8600
+    },
+    {
+     "query": "mumbai heist",
+     "value": 1650
+    }
+   ],
+   "file": "raw/trends_5.json"
+  },
+  "medieval": {
+   "signal": "flat",
+   "first4_mean": 35.8,
+   "last4_mean": 31.8,
+   "peak": 37,
+   "mean": 31.9,
+   "slope_per_week": -0.055,
+   "rising_queries": [
+    {
+     "query": "medieval 3 total war",
+     "value": 800
+    },
+    {
+     "query": "medieval mindset",
+     "value": 550
+    },
+    {
+     "query": "chronicles medieval gameplay",
+     "value": 200
+    },
+    {
+     "query": "medieval chronicles",
+     "value": 190
+    },
+    {
+     "query": "golden brown",
+     "value": 160
+    },
+    {
+     "query": "bellwright",
+     "value": 90
+    },
+    {
+     "query": "going medieval",
+     "value": 60
+    },
+    {
+     "query": "going medieval gameplay",
+     "value": 60
+    },
+    {
+     "query": "medieval total war",
+     "value": 40
+    }
+   ],
+   "file": "raw/trends_5.json"
+  },
+  "geography": {
+   "signal": "flat",
+   "first4_mean": 80.8,
+   "last4_mean": 69.5,
+   "peak": 100,
+   "mean": 74.1,
+   "slope_per_week": -0.23,
+   "rising_queries": [
+    {
+     "query": "world geography some glimpses",
+     "value": 8750
+    },
+    {
+     "query": "world geography some glimpses class 8",
+     "value": 7100
+    },
+    {
+     "query": "extra geography trailer",
+     "value": 500
+    },
+    {
+     "query": "geography grade 8 term 4",
+     "value": 100
+    },
+    {
+     "query": "geography grade 11 term 4 paper 2",
+     "value": 80
+    },
+    {
+     "query": "geography grade 10 term 4 paper 1",
+     "value": 70
+    },
+    {
+     "query": "geography documentary",
+     "value": 70
+    },
+    {
+     "query": "geography grade 12 paper 2",
+     "value": 70
+    },
+    {
+     "query": "geography by geoff",
+     "value": 60
+    },
+    {
+     "query": "odisha geography",
+     "value": 60
+    }
+   ],
+   "file": "raw/trends_6.json"
+  },
+  "bible stories": {
+   "signal": "flat",
+   "first4_mean": 10.5,
+   "last4_mean": 13.0,
+   "peak": 15,
+   "mean": 11.9,
+   "slope_per_week": 0.025,
+   "rising_queries": [
+    {
+     "query": "trap bible stories",
+     "value": 1250
+    },
+    {
+     "query": "veggie tales bible stories",
+     "value": 180
+    },
+    {
+     "query": "bible stories for adults",
+     "value": 120
+    },
+    {
+     "query": "ai bible stories",
+     "value": 70
+    },
+    {
+     "query": "bi",
+     "value": 40
+    }
+   ],
+   "file": "raw/trends_6.json"
+  },
+  "animal facts": {
+   "signal": "flat",
+   "first4_mean": 1.0,
+   "last4_mean": 1.0,
+   "peak": 1,
+   "mean": 0.9,
+   "slope_per_week": 0.006,
+   "rising_queries": [
+    {
+     "query": "weirdest animal facts",
+     "value": 120
+    },
+    {
+     "query": "animal documentary",
+     "value": 50
+    }
+   ],
+   "file": "raw/trends_6.json"
+  },
+  "moral story": {
+   "signal": "flat",
+   "first4_mean": 10.2,
+   "last4_mean": 10.8,
+   "peak": 22,
+   "mean": 10.6,
+   "slope_per_week": 0.03,
+   "rising_queries": [
+    {
+     "query": "moral of the story x stop the wedding",
+     "value": 15900
+    },
+    {
+     "query": "kids moral story",
+     "value": 80
+    },
+    {
+     "query": "moral story for kids",
+     "value": 70
+    },
+    {
+     "query": "moral story in urdu",
+     "value": 50
+    }
+   ],
+   "file": "raw/trends_6.json"
+  },
+  "history for sleep": {
+   "signal": "rising",
+   "first4_mean": 1.0,
+   "last4_mean": 1.8,
+   "peak": 2,
+   "mean": 1.1,
+   "slope_per_week": 0.006,
+   "rising_queries": [
+    {
+     "query": "documentaries",
+     "value": 200
+    },
+    {
+     "query": "documentaries history",
+     "value": 110
+    },
+    {
+     "query": "documentary history",
+     "value": 110
+    },
+    {
+     "query": "history documentary",
+     "value": 100
+    },
+    {
+     "query": "documentary",
+     "value": 100
+    }
+   ],
+   "file": "raw/trends_6.json"
+  },
+  "ai explained": {
+   "signal": "flat",
+   "first4_mean": 1.2,
+   "last4_mean": 1.5,
+   "peak": 2,
+   "mean": 0.8,
+   "slope_per_week": 0.019,
+   "rising_queries": [
+    {
+     "query": "ai bubble",
+     "value": 200
+    },
+    {
+     "query": "ai bubble explained",
+     "value": 200
+    },
+    {
+     "query": "generative ai explained",
+     "value": 140
+    },
+    {
+     "query": "ai explained simply",
+     "value": 130
+    },
+    {
+     "query": "ai tools explained",
+     "value": 70
+    }
+   ],
+   "file": "raw/trends_7.json"
+  },
+  "food history": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 0.8,
+   "peak": 1,
+   "mean": 0.2,
+   "slope_per_week": 0.015,
+   "rising_queries": [
+    {
+     "query": "history of italian food",
+     "value": 160
+    },
+    {
+     "query": "food preservation history",
+     "value": 60
+    },
+    {
+     "query": "max miller",
+     "value": 50
+    },
+    {
+     "query": "documentary",
+     "value": 50
+    },
+    {
+     "query": "history documentary",
+     "value": 50
+    },
+    {
+     "query": "food documentary",
+     "value": 50
+    }
+   ],
+   "file": "raw/trends_7.json"
+  },
+  "pov": {
+   "signal": "flat",
+   "first4_mean": 36.8,
+   "last4_mean": 45.2,
+   "peak": 100,
+   "mean": 41.2,
+   "slope_per_week": 0.133,
+   "rising_queries": [
+    {
+     "query": "horse riding pov",
+     "value": 300
+    },
+    {
+     "query": "falcons flight pov",
+     "value": 190
+    }
+   ],
+   "file": "raw/trends_7.json"
+  },
+  "iceberg explained": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 0.2,
+   "peak": 1,
+   "mean": 0.0,
+   "slope_per_week": 0.003,
+   "rising_queries": [],
+   "file": "raw/trends_7.json"
+  },
+  "etymology": {
+   "signal": "rising",
+   "first4_mean": 0.0,
+   "last4_mean": 0.0,
+   "peak": 1,
+   "mean": 0.1,
+   "slope_per_week": 0.001,
+   "rising_queries": [
+    {
+     "query": "etymology pronunciation",
+     "value": 450
+    },
+    {
+     "query": "greek etymology",
+     "value": 350
+    },
+    {
+     "query": "etymology dictionary",
+     "value": 250
+    },
+    {
+     "query": "etymology definition",
+     "value": 170
+    },
+    {
+     "query": "etymology online",
+     "value": 170
+    },
+    {
+     "query": "etymology of god",
+     "value": 60
+    },
+    {
+     "query": "etymology meaning",
+     "value": 60
+    }
+   ],
+   "file": "raw/trends_7.json"
+  }
+ }
+}

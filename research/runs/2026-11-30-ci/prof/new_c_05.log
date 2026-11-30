@@ -1,0 +1,41 @@
+  yt-dlp failed on https://www.youtube.com/watch?v=RgC023QQNSQ: ERROR: [youtube] RgC023QQNSQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  The Finance Note   @TheFinanceNote_official  (yt-dlp public channel page (videos tab))
+    subs       1760  median        842  reach 18.88  cv 2.19  momentum None
+    age None mo  first None  newest 20261124  long videos 6  >=8min share 1.0
+    outliers 2x: 1  3x: 1  small & growing: False  [ONE HIT CARRIES IT]
+      261.86x     196,000  How Private Equity Actually Makes Money (The Full Breakdown)
+
+  Zenn  @Zenn0009  (yt-dlp public channel page (videos tab))
+    subs     201000  median      30000  reach 2.17  cv 3.19  momentum 0.25
+    age 8.0 mo  first 20260401  newest 20261129  long videos 47  >=8min share 0.83
+    outliers 2x: 8  3x: 6  small & growing: False  [FADING]
+      42.40x   5,300,000  The Calhoun Effect
+      14.98x     382,000  The Slotow Effect
+      11.55x   8,100,000  What Did Ancient Humans Do at Night?
+
+  ChronoShift  @user-jn9cm4qp9p  (yt-dlp public channel page (videos tab))
+    subs        148  median       1100  reach 28.22  cv 1.8  momentum None
+    age 2.7 mo  first 20260908  newest 20261101  long videos 8  >=8min share 0.38
+    outliers 2x: 2  3x: 1  small & growing: False  [ONE HIT CARRIES IT]
+      18.55x      24,000  The Evolution of Money | 5000 Years
+       2.47x       3,200  The Evolution of Washing Machines | 8000 Years
+  yt-dlp failed on https://www.youtube.com/watch?v=YgHSqEwgctQ: ERROR: [youtube] YgHSqEwgctQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  The History Room   @THEHISTORYROOM-1K  (yt-dlp public channel page (videos tab))
+    subs        286  median        219  reach 4.07  cv 3.39  momentum 0.16
+    age None mo  first None  newest 20261130  long videos 24  >=8min share 0.88
+    outliers 2x: 5  3x: 2  small & growing: False  [FADING]
+      25.84x      20,000  The Strange 5,000-Year History of Money Explained in 15 Minu
+       3.53x         527  The Ridiculous History of India's Dinosaurs in 10 Minutes
+       2.98x         835  The Tiny Country That Got Richer Than the USA Then Lost It A
+
+  Economics Explained  @EconomicsExplained  (yt-dlp public channel page (videos tab))
+    subs    2900000  median     582500  reach 0.23  cv 0.78  momentum 0.76
+    age 89.3 mo  first 20190626  newest 20261129  long videos 386  >=8min share 1.0
+    outliers 2x: 6  3x: 2  small & growing: False
+       7.91x   3,600,000  Why Everyone is Leaving New Zealand
+       3.16x   1,100,000  The Economy Gave Up On Young People ... It's Starting To Sho
+       2.60x   1,000,000  What Happens When No One Wants to Trade With You?
+
+  5 profiles -> prof/new_c_05.json

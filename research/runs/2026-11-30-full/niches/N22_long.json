@@ -1,0 +1,16 @@
+{
+ "niche": "animated economics and business",
+ "format": "animated economics and business",
+ "language": "en",
+ "profiles": "N22_long_profiles.json",
+ "money": "N22_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "economics explained",
+ "channels_from_relevance_search": 6,
+ "judgment": {
+  "advertiser_tier": "high",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: personal finance/business. difficulty 2: simple 2D/icons. risk low."
+ }
+}

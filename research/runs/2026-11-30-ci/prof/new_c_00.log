@@ -1,0 +1,44 @@
+
+  stick figurist  @stickfigurist  (yt-dlp public channel page (videos tab))
+    subs      31800  median      22500  reach 1.98  cv 1.85  momentum 0.48
+    age 21.0 mo  first 20250302  newest 20261129  long videos 104  >=8min share 1.0
+    outliers 2x: 19  3x: 12  small & growing: False  [FADING]
+      48.62x     474,000  Why It Sucks to Be Gay In Every Culture
+      24.45x     709,000  Why It Sucks to Be Gay in Prison
+      14.24x     292,000  Why It Sucks to Be a Gay Ancient Human
+
+  Baldy POV  @BaldyPOVs  (yt-dlp public channel page (videos tab))
+    subs     105000  median      74500  reach 1.31  cv 1.08  momentum 0.25
+    age 9.1 mo  first 20260226  newest 20261108  long videos 61  >=8min share 0.97
+    outliers 2x: 13  3x: 6  small & growing: False  [FADING]
+       6.00x     126,000  What It's Like to Be Every Level of Content Creator
+       5.90x     407,000  POV: You Marry Into a Billionaire Family
+       5.47x     648,000  Your Life at Every Level of the Music Industry
+
+  Hypothetically  @HypotheticallyHQ  (yt-dlp public channel page (videos tab))
+    subs     344000  median     363000  reach 2.25  cv 1.48  momentum 0.24
+    age 18.7 mo  first 20250512  newest 20261125  long videos 42  >=8min share 0.98
+    outliers 2x: 8  3x: 6  small & growing: False  [FADING]
+      16.88x   6,500,000  What It's Like to Be a Black Market Surgeon
+       7.63x   3,200,000  POV: You're a Trillionaire
+       5.53x   1,700,000  What Every Level of Wealth ACTUALLY Feels Like
+  yt-dlp failed on https://www.youtube.com/watch?v=uCChGJ8osWY: ERROR: [youtube] uCChGJ8osWY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Odd Dude Explained  @OddDudeExplained  (yt-dlp public channel page (videos tab))
+    subs      41500  median      59500  reach 2.49  cv 1.31  momentum 1.77
+    age 10.7 mo  first 20260110  newest None  long videos 30  >=8min share 0.97
+    outliers 2x: 8  3x: 5  small & growing: True
+      14.76x     679,000  POV: You Are The Cartel's Deadliest Hitman
+       5.55x     430,000  POV: You Become a Drug Cartel Boss
+       3.41x     121,000  POV: You Are a Boxer BOUGHT by a Cartel boss
+  yt-dlp failed on https://www.youtube.com/watch?v=FSHfeSCdo0M: ERROR: [youtube] FSHfeSCdo0M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  TimeWarp Cities  @timewarpcities  (yt-dlp public channel page (videos tab))
+    subs      65300  median       6050  reach 0.88  cv 3.06  momentum None
+    age None mo  first None  newest 20261130  long videos 150  >=8min share 1.0
+    outliers 2x: 5  3x: 4  small & growing: False
+      77.37x     735,000  Why Rome's Enemies Feared the Roman Legions More Than Anythi
+      21.74x      50,000  Why Mesoamerica Feared the Aztec Army More Than Anything Els
+       6.34x      26,000  How Did They Survive? | Life as a Neanderthal, 42,000 BC
+
+  5 profiles -> prof/new_c_00.json

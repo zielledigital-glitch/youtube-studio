@@ -1,0 +1,16 @@
+{
+ "niche": "história e mapas animados (PT)",
+ "format": "história e mapas animados (PT)",
+ "language": "pt",
+ "profiles": "P08_long_profiles.json",
+ "money": "P08_long_money.json",
+ "trends": "../raw/trends_pt.json",
+ "trend_term": "história",
+ "channels_from_relevance_search": 9,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: adult history. difficulty 2. risk low."
+ }
+}

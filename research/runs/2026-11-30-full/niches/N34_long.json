@@ -1,0 +1,16 @@
+{
+ "niche": "animated word origins",
+ "format": "animated word origins",
+ "language": "en",
+ "profiles": "N34_long_profiles.json",
+ "money": "N34_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "etymology",
+ "channels_from_relevance_search": 2,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "low",
+  "notes": "tier: adult language/education. difficulty 2. risk low."
+ }
+}

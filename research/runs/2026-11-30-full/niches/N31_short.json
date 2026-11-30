@@ -1,0 +1,16 @@
+{
+ "niche": "how everyday things are made (history/3D) [SHORTS]",
+ "format": "how everyday things are made (history/3D)",
+ "language": "en",
+ "profiles": "N31_short_profiles.json",
+ "money": "N31_short_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "food history",
+ "channels_from_relevance_search": 4,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult general interest. difficulty 3. risk low."
+ }
+}

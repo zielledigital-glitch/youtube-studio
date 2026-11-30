@@ -1,0 +1,16 @@
+{
+ "niche": "animated true crime and heists",
+ "format": "animated true crime and heists",
+ "language": "en",
+ "profiles": "N23_long_profiles.json",
+ "money": "N23_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "heist",
+ "channels_from_relevance_search": 0,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier: adult true crime. difficulty 3. risk medium: real victims."
+ }
+}

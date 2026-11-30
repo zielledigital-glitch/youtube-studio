@@ -1,0 +1,16 @@
+{
+ "niche": "animated Bible stories (adult)",
+ "format": "animated Bible stories (adult)",
+ "language": "en",
+ "profiles": "N26_long_profiles.json",
+ "money": "N26_long_money.json",
+ "trends": "../raw/trends_en.json",
+ "trend_term": "bible stories",
+ "channels_from_relevance_search": 6,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: adult faith audience (books, apps). difficulty 4: cinematic AI/3D scenes. risk medium: heavy AI visuals; some content made for kids."
+ }
+}
