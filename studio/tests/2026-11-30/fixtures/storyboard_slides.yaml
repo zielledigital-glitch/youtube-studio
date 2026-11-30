@@ -1,0 +1,6 @@
+# Fixture: a slideshow board that must FAIL (no motion, no hook first).
+format: short-9x16
+shots:
+  - {id: a, dur: 3, beat: loop, visual: "still 1", camera: {size: WS, move: static}, engine: still_move, prompt: "x"}
+  - {id: b, dur: 3, beat: loop, visual: "still 2", camera: {size: WS, move: static}, engine: still_move, prompt: "x"}
+  - {id: c, dur: 3, beat: payoff, visual: "still 3", camera: {size: WS, move: none}, engine: still_move, prompt: "x"}

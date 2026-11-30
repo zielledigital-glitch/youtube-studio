@@ -1,0 +1,11 @@
+# Environment: {{title}}  (id: {{id}}, created {{date}})
+- Place / era / genre use:
+- Layout (top view sketch or description) with camera positions A, B, C:
+- Palette (hex) and value range:
+- Light sources (practicals, sun/moon, colour temperature):
+- Props and their states:
+- Sound bed (ambience kinds / files):
+- Rule of the place (horror/mystery):
+- Forbidden anachronisms (history):
+- Source files: layers/ | set.blend
+- Redress ideas for reuse (time of day, weather, damage):

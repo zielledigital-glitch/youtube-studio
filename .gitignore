@@ -6,3 +6,12 @@ __pycache__/
 *.cookies
 cookies*.txt
 .claude/settings.local.json
+
+# Studio: heavy or regenerable media/deps (see studio/docs/RECOVERY.md)
+node_modules/
+studio/tests/*/blender_3d/frames/
+studio/tests/*/remotion_test/out.mp4
+studio/episodes/*/assets/**/*.png
+studio/episodes/*/assets/**/*.exr
+studio/episodes/*/assets/**/frames/
+.hyperframes/cache/

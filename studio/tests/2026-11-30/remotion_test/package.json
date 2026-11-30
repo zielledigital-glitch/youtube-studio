@@ -1,0 +1,6 @@
+{
+  "name": "remotion-test",
+  "private": true,
+  "scripts": {"render": "remotion render src/index.ts Title out.mp4"},
+  "dependencies": {"remotion": "4.0.548", "@remotion/cli": "4.0.548", "react": "19.0.0", "react-dom": "19.0.0"}
+}

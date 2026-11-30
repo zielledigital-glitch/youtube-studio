@@ -1,0 +1,2 @@
+origin: heygen-com/hyperframes@0ccc108ce30717ff36e1ec2ec925a71de3112bc2 .claude/skills/captions-overlay
+installed_by: scripts/install_skills.sh

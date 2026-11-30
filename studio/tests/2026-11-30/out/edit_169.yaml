@@ -1,0 +1,15 @@
+# Test T10-T12: integration edit, 16:9 EN. Neutral original content.
+aspect: "16:9"
+fps: 30
+out: t12_integration_169_1080p.mp4
+clips:
+  - {file: t05_blender_cycles_1080p.mp4, in: 0, out: 2.0}
+  - {file: t06_still_pushin_1080p.mp4, in: 0.5, out: 4.0, transition: fade}
+  - {file: t04_hf_2d_1080p.mp4, in: 1.0, out: 5.5, transition: fade}
+narration: {file: t07_narr_en_kokoro.wav, at: 0.3}
+sfx:
+  - {file: ../../../library/sfx/ocean.flac, at: 0, gain_db: -16}
+  - {file: ../../../library/sfx/whoosh.flac, at: 1.3, gain_db: -10}
+  - {file: ../../../library/sfx/chime.flac, at: 6.6, gain_db: -14}
+music: {file: ../../../library/sfx/drone.flac, gain_db: -12, duck: true}
+captions: t08_en_169_shift.ass

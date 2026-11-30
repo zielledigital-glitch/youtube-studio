@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6C9,&H0059A2FF,&H00101418,&H64000000,1,0,0,0,100,100,0,0,1,4,2,2,80,80,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.18,Cap,,0,0,0,,{\k22}Every {\k34}night, {\k4}the {\k32}lighthouse
+Dialogue: 0,0:00:01.18,0:00:02.52,Cap,,0,0,0,,{\k50}keeper {\k44}climbs {\k20}one {\k20}hundred
+Dialogue: 0,0:00:02.52,0:00:03.80,Cap,,0,0,0,,{\k20}and {\k20}twelve {\k76}steps.
+Dialogue: 0,0:00:04.30,0:00:05.64,Cap,,0,0,0,,{\k28}Tonight, {\k10}the {\k26}light {\k26}is
+Dialogue: 0,0:00:05.64,0:00:06.52,Cap,,0,0,0,,{\k36}already {\k40}on.
+Dialogue: 0,0:00:06.90,0:00:08.30,Cap,,0,0,0,,{\k32}Nobody {\k44}climbed {\k22}the {\k30}stairs.

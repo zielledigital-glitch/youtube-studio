@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "historyId": "22cd25c9-4acc-4a5c-a5b9-c6e7c799da33",
+  "currentRevision": "d2b8236b-3bbf-4466-8df5-abcb7e8ac184",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "938b1ad455afe9b2ce10a07e7b963238a69a5056c775b031cfefa22a6b27af64",
+      "content": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/93/938b1ad455afe9b2ce10a07e7b963238a69a5056c775b031cfefa22a6b27af64"
+    },
+    "meta.json": {
+      "hash": "343c95b65b1e00befd1f8c91ac0fb54e3e466fa4be5bcdb38654a629a4742db8",
+      "content": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/34/343c95b65b1e00befd1f8c91ac0fb54e3e466fa4be5bcdb38654a629a4742db8"
+    },
+    "package.json": {
+      "hash": "424c85212b14cd80537f5e94333e41dec8eeca2fef2047936c34dc4f703910e3",
+      "content": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/42/424c85212b14cd80537f5e94333e41dec8eeca2fef2047936c34dc4f703910e3"
+    }
+  },
+  "revisions": {
+    "d2b8236b-3bbf-4466-8df5-abcb7e8ac184": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796079231737,
+      "endedAt": 1796079231738,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/94/940c06b87ab6d5b258cb23de28721f3bc4a1f9f037d30e1ab59608e423f47d56",
+          "after": "/root/.cache/hyperframes/history/22cd25c9-4acc-4a5c-a5b9-c6e7c799da33/blobs/93/938b1ad455afe9b2ce10a07e7b963238a69a5056c775b031cfefa22a6b27af64"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "2343ab72-54d2-4d84-9676-1d73e0c14667",
+      "completedAt": 1796079247679,
+      "output": "/home/user/youtube-studio/studio/tests/2026-11-30/out/t04b_hf_2d_vertical_1080x1920.mp4",
+      "status": "completed",
+      "revision": "d2b8236b-3bbf-4466-8df5-abcb7e8ac184"
+    },
+    "retainedRevisions": [
+      "d2b8236b-3bbf-4466-8df5-abcb7e8ac184",
+      "981051cb-b6c4-4730-8c24-abeccec109ec"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
