@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__TubeLab__search_channels",
+      "mcp__TubeLab__search_outliers",
+      "mcp__TubeLab__search_related_channels",
+      "mcp__TubeLab__search_related_outliers",
+      "mcp__TubeLab__search_trending_formats"
+    ]
+  }
+}

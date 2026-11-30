@@ -12,8 +12,18 @@ stories, curiosities, science, mysteries, visual explainers, or whatever the dat
 
 ## Start of every session
 1. `bash scripts/setup.sh` - installs or upgrades yt-dlp, pytrends and Pillow, then runs the gate
-   tests. Cloud sessions start from a fresh container, so this is needed each time there.
+   tests. Cloud sessions start from a fresh container and nothing runs it automatically (there is
+   no SessionStart hook, by the user's choice), so run it by hand each time there.
 2. Read `research/STATUS.md` for where the work stands.
+3. In a local (non-cloud) session, check the TubeLab connector's tool prefix with `/mcp`. The deny
+   rules in `.claude/settings.json` use `mcp__TubeLab__...`, verified in the cloud session on
+   2026-11-30. If the prefix differs locally, the rules do not apply there: tell the user and propose
+   the corrected names. Do not edit the file without their approval.
+
+## Settings policy
+`.claude/settings.json` holds ONLY the deny list for TubeLab's five paid search tools. The user
+approved exactly that. Do not add allow rules, pre-approvals or hooks, and do not change other
+permissions, unless the user explicitly asks.
 
 ## Hard rules (permanent)
 - **Free sources only:** public YouTube through yt-dlp (metadata only, never media downloads), web
@@ -21,7 +31,8 @@ stories, curiosities, science, mysteries, visual explainers, or whatever the dat
   `get_channel_videos`, `get_channel_shorts`, `get_video`, `get_video_transcript`,
   `get_video_comments`.
 - **Never call** TubeLab `search_channels`, `search_outliers`, `search_related_channels`,
-  `search_related_outliers` or `search_trending_formats`. No credits, paid APIs, API keys,
+  `search_related_outliers` or `search_trending_formats` (also blocked in `.claude/settings.json`).
+  No credits, paid APIs, API keys,
   subscriptions, cookies or logged-in sessions. The skills in `reference/tubelab-research-skills/`
   call those paid searches: they are reference material, never run them.
 - **No invented numbers.** Every figure comes from a saved tool output. Revenue, RPM and AdSense
