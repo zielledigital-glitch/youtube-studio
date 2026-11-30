@@ -1,0 +1,2772 @@
+[
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Animated History ",
+  "channel_id": "UCLuIudjbquBATgqkIJxQi6A",
+  "handle": "@AnimatedHistoryy",
+  "url": "https://www.youtube.com/channel/UCLuIudjbquBATgqkIJxQi6A",
+  "videos_sampled": 25,
+  "median_views": 502000,
+  "average_views": 519808,
+  "cv": 0.8,
+  "max_views": 1400000,
+  "subscribers": 109000,
+  "reach_avg_views_per_sub": 4.77,
+  "median_duration_s": 1485,
+  "share_over_8min": 0.96,
+  "momentum_new10_vs_prev10": 0.14,
+  "newest_upload": "20261127",
+  "total_long_videos": 25,
+  "first_upload": "20251031",
+  "outliers": [
+   {
+    "id": "csonTUj_cv0",
+    "title": "The ENTIRE History of Germany in 32 Minutes [NO AI]",
+    "views": 842000,
+    "duration": 1933,
+    "url": "https://www.youtube.com/watch?v=csonTUj_cv0",
+    "neighbour_ratio": 5.81
+   },
+   {
+    "id": "wuhnBi8jNl0",
+    "title": "4000 Years of Chinese History in 25 Minutes [NO AI]",
+    "views": 1200000,
+    "duration": 1556,
+    "url": "https://www.youtube.com/watch?v=wuhnBi8jNl0",
+    "neighbour_ratio": 4.32
+   },
+   {
+    "id": "XljxcQumyqE",
+    "title": "The ENTIRE History of Medieval Europe [NO AI]",
+    "views": 502000,
+    "duration": 1396,
+    "url": "https://www.youtube.com/watch?v=XljxcQumyqE",
+    "neighbour_ratio": 4.02
+   },
+   {
+    "id": "J8GcGn7QDTQ",
+    "title": "2000 Years of Israel History in 35 Minutes [NO AI]",
+    "views": 1400000,
+    "duration": 2159,
+    "url": "https://www.youtube.com/watch?v=J8GcGn7QDTQ",
+    "neighbour_ratio": 2.38
+   },
+   {
+    "id": "pBJpDpMqigw",
+    "title": "1500 Years of Russian History in 27 Minutes [NO AI]",
+    "views": 1200000,
+    "duration": 1647,
+    "url": "https://www.youtube.com/watch?v=pBJpDpMqigw",
+    "neighbour_ratio": 2.01
+   }
+  ],
+  "videos": [
+   {
+    "id": "pxJ19aWdAS8",
+    "title": "2 Hours of the Greatest Empires in History [NO AI]",
+    "views": 8200,
+    "duration": 8108,
+    "url": "https://www.youtube.com/watch?v=pxJ19aWdAS8"
+   },
+   {
+    "id": "XDR6htNX0yg",
+    "title": "How the British Empire (Almost) Took Over the World [NO AI]",
+    "views": 21000,
+    "duration": 1202,
+    "url": "https://www.youtube.com/watch?v=XDR6htNX0yg"
+   },
+   {
+    "id": "hYC9OJbsJ3I",
+    "title": "We are not AI",
+    "views": 345000,
+    "duration": 153,
+    "url": "https://www.youtube.com/watch?v=hYC9OJbsJ3I"
+   },
+   {
+    "id": "PWgzlbuw630",
+    "title": "900 Years of American History in 23 Minutes [NO AI]",
+    "views": 48000,
+    "duration": 1395,
+    "url": "https://www.youtube.com/watch?v=PWgzlbuw630"
+   },
+   {
+    "id": "Pae97VB4B8o",
+    "title": "The ENTIRE History of Rome [NO AI]",
+    "views": 53000,
+    "duration": 2005,
+    "url": "https://www.youtube.com/watch?v=Pae97VB4B8o"
+   },
+   {
+    "id": "2LURlFpZj0Q",
+    "title": "6000 Years of Iranian History in 25 Minutes [NO AI]",
+    "views": 85000,
+    "duration": 1500,
+    "url": "https://www.youtube.com/watch?v=2LURlFpZj0Q"
+   },
+   {
+    "id": "opztrF9y5n0",
+    "title": "The Entire History of the Dutch in 27 Minutes [NO AI]",
+    "views": 142000,
+    "duration": 1644,
+    "url": "https://www.youtube.com/watch?v=opztrF9y5n0"
+   },
+   {
+    "id": "mpXFO_9Zim0",
+    "title": "The ENTIRE History of Afghanistan [NO AI]",
+    "views": 108000,
+    "duration": 1105,
+    "url": "https://www.youtube.com/watch?v=mpXFO_9Zim0"
+   },
+   {
+    "id": "XljxcQumyqE",
+    "title": "The ENTIRE History of Medieval Europe [NO AI]",
+    "views": 502000,
+    "duration": 1396,
+    "url": "https://www.youtube.com/watch?v=XljxcQumyqE"
+   },
+   {
+    "id": "csonTUj_cv0",
+    "title": "The ENTIRE History of Germany in 32 Minutes [NO AI]",
+    "views": 842000,
+    "duration": 1933,
+    "url": "https://www.youtube.com/watch?v=csonTUj_cv0"
+   },
+   {
+    "id": "wuhnBi8jNl0",
+    "title": "4000 Years of Chinese History in 25 Minutes [NO AI]",
+    "views": 1200000,
+    "duration": 1556,
+    "url": "https://www.youtube.com/watch?v=wuhnBi8jNl0"
+   },
+   {
+    "id": "Lb4Qq0ZZL8A",
+    "title": "Most Brutal Wars in Human History [NO AI]",
+    "views": 675000,
+    "duration": 1485,
+    "url": "https://www.youtube.com/watch?v=Lb4Qq0ZZL8A"
+   },
+   {
+    "id": "J8GcGn7QDTQ",
+    "title": "2000 Years of Israel History in 35 Minutes [NO AI]",
+    "views": 1400000,
+    "duration": 2159,
+    "url": "https://www.youtube.com/watch?v=J8GcGn7QDTQ"
+   },
+   {
+    "id": "amaJFF8M220",
+    "title": "527 Years of Venezuelan History in 35 Minutes [NO AI]",
+    "views": 79000,
+    "duration": 2114,
+    "url": "https://www.youtube.com/watch?v=amaJFF8M220"
+   },
+   {
+    "id": "iV6KAmHb04o",
+    "title": "Your American History Class Skipped the Worst Parts",
+    "views": 148000,
+    "duration": 1886,
+    "url": "https://www.youtube.com/watch?v=iV6KAmHb04o"
+   },
+   {
+    "id": "A0yp7xjbWRI",
+    "title": "2000 Years of Mysterious Japan History in 35 Minutes [NO AI]",
+    "views": 407000,
+    "duration": 2164,
+    "url": "https://www.youtube.com/watch?v=A0yp7xjbWRI"
+   },
+   {
+    "id": "pBJpDpMqigw",
+    "title": "1500 Years of Russian History in 27 Minutes [NO AI]",
+    "views": 1200000,
+    "duration": 1647,
+    "url": "https://www.youtube.com/watch?v=pBJpDpMqigw"
+   },
+   {
+    "id": "X6ur0uH_CYc",
+    "title": "The ENTIRE History of the Mongol Empire [NO AI]",
+    "views": 743000,
+    "duration": 1940,
+    "url": "https://www.youtube.com/watch?v=X6ur0uH_CYc"
+   },
+   {
+    "id": "a87VGnzNNQk",
+    "title": "Why Latin America Never Became One Country [NO AI]",
+    "views": 337000,
+    "duration": 1314,
+    "url": "https://www.youtube.com/watch?v=a87VGnzNNQk"
+   },
+   {
+    "id": "bu_FBw9NmUc",
+    "title": "The ENTIRE American Civil War Explained in 23 Minutes [NO AI]",
+    "views": 1000000,
+    "duration": 1386,
+    "url": "https://www.youtube.com/watch?v=bu_FBw9NmUc"
+   },
+   {
+    "id": "0n3cqhBgQwA",
+    "title": "300 Years of Viking History in 15 Minutes [NO AI]",
+    "views": 545000,
+    "duration": 916,
+    "url": "https://www.youtube.com/watch?v=0n3cqhBgQwA"
+   },
+   {
+    "id": "3vGvW0PMGqY",
+    "title": "100 Years of Wild West History in 11 minutes [NO AI]",
+    "views": 647000,
+    "duration": 700,
+    "url": "https://www.youtube.com/watch?v=3vGvW0PMGqY"
+   },
+   {
+    "id": "z8LJMcvbV88",
+    "title": "Why America Once Feared the Netherlands [NO AI]",
+    "views": 557000,
+    "duration": 807,
+    "url": "https://www.youtube.com/watch?v=z8LJMcvbV88"
+   },
+   {
+    "id": "sAkHm4rjRyM",
+    "title": "2000 Years of North Korea History in 14 Minutes [NO AI]",
+    "views": 962000,
+    "duration": 868,
+    "url": "https://www.youtube.com/watch?v=sAkHm4rjRyM"
+   },
+   {
+    "id": "1YwJLkC4tm4",
+    "title": "1600 Years of Chaotic British History in 17 Minutes [NO AI]",
+    "views": 941000,
+    "duration": 1052,
+    "url": "https://www.youtube.com/watch?v=1YwJLkC4tm4"
+   }
+  ],
+  "age_months": 13.0,
+  "outliers_2x": 5,
+  "outliers_3x": 3,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "History Matters",
+  "channel_id": "UC22BdTgxefuvUivrjesETjg",
+  "handle": "@HistoryMatters",
+  "url": "https://www.youtube.com/channel/UC22BdTgxefuvUivrjesETjg",
+  "videos_sampled": 60,
+  "median_views": 869000,
+  "average_views": 928633,
+  "cv": 0.36,
+  "max_views": 2500000,
+  "subscribers": 1920000,
+  "reach_avg_views_per_sub": 0.48,
+  "median_duration_s": 257,
+  "share_over_8min": 0.4,
+  "momentum_new10_vs_prev10": 0.79,
+  "newest_upload": null,
+  "total_long_videos": 398,
+  "first_upload": "20160912",
+  "outliers": [
+   {
+    "id": "QdmJsqDceV4",
+    "title": "Why didn't Castro try to retake Guantanamo Bay from America?",
+    "views": 2500000,
+    "duration": 488,
+    "url": "https://www.youtube.com/watch?v=QdmJsqDceV4",
+    "neighbour_ratio": 2.27
+   },
+   {
+    "id": "u-bH7hwfEt8",
+    "title": "Did Rome know about Scandinavia and the Vikings? (Short Animated Documentary)",
+    "views": 1500000,
+    "duration": 178,
+    "url": "https://www.youtube.com/watch?v=u-bH7hwfEt8",
+    "neighbour_ratio": 2.12
+   },
+   {
+    "id": "YuYDi5dh_70",
+    "title": "Why didn't Germany stop expanding in 1939? (Short Animated Documentary)",
+    "views": 1400000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=YuYDi5dh_70",
+    "neighbour_ratio": 2.07
+   },
+   {
+    "id": "H63wgtmW8fQ",
+    "title": "Why did Britain join WW1? (Short Animated Documentary)",
+    "views": 1300000,
+    "duration": 540,
+    "url": "https://www.youtube.com/watch?v=H63wgtmW8fQ",
+    "neighbour_ratio": 2.06
+   },
+   {
+    "id": "AgaY0Zvkd8I",
+    "title": "Why did Charles V split up his empire? (Short Animated Documentary)",
+    "views": 1200000,
+    "duration": 560,
+    "url": "https://www.youtube.com/watch?v=AgaY0Zvkd8I",
+    "neighbour_ratio": 2.04
+   }
+  ],
+  "videos": [
+   {
+    "id": "I3b_Fwofa_w",
+    "title": "Why did Kaiser Wilhelm II abdicate in 1918? (Short Animated Documentary)",
+    "views": 787000,
+    "duration": 488,
+    "url": "https://www.youtube.com/watch?v=I3b_Fwofa_w"
+   },
+   {
+    "id": "rxV9Jx7fx3c",
+    "title": "Why didn't Napoleon just stop? (Short Animated Documentary)",
+    "views": 1600000,
+    "duration": 491,
+    "url": "https://www.youtube.com/watch?v=rxV9Jx7fx3c"
+   },
+   {
+    "id": "b_H7jLFKJuU",
+    "title": "Why did Germany and the USSR sign the Molotov Ribbentrop Pact? (Short Animated Documentary)",
+    "views": 887000,
+    "duration": 547,
+    "url": "https://www.youtube.com/watch?v=b_H7jLFKJuU"
+   },
+   {
+    "id": "AgaY0Zvkd8I",
+    "title": "Why did Charles V split up his empire? (Short Animated Documentary)",
+    "views": 1200000,
+    "duration": 560,
+    "url": "https://www.youtube.com/watch?v=AgaY0Zvkd8I"
+   },
+   {
+    "id": "H63wgtmW8fQ",
+    "title": "Why did Britain join WW1? (Short Animated Documentary)",
+    "views": 1300000,
+    "duration": 540,
+    "url": "https://www.youtube.com/watch?v=H63wgtmW8fQ"
+   },
+   {
+    "id": "CoxRduAbxRs",
+    "title": "Why didn't the Dutch also scramble Africa? (Short Animated Documentary)",
+    "views": 699000,
+    "duration": 490,
+    "url": "https://www.youtube.com/watch?v=CoxRduAbxRs"
+   },
+   {
+    "id": "QFrzGhlRAkw",
+    "title": "Why did the Treaty of Versailles Fail? (Short Animated Documentary)",
+    "views": 498000,
+    "duration": 514,
+    "url": "https://www.youtube.com/watch?v=QFrzGhlRAkw"
+   },
+   {
+    "id": "49s1EHBzmFQ",
+    "title": "When did the Cold War actually start? (Short Animated Documentary)",
+    "views": 535000,
+    "duration": 573,
+    "url": "https://www.youtube.com/watch?v=49s1EHBzmFQ"
+   },
+   {
+    "id": "0cxMrCykadY",
+    "title": "Why wasn't Japan allowed to keep Taiwan after WW2? (Short Animated Documentary)",
+    "views": 587000,
+    "duration": 530,
+    "url": "https://www.youtube.com/watch?v=0cxMrCykadY"
+   },
+   {
+    "id": "zIknCgPbRyc",
+    "title": "Why did the Spanish choose to fight the USA in 1898? (Short Animated Documentary)",
+    "views": 676000,
+    "duration": 501,
+    "url": "https://www.youtube.com/watch?v=zIknCgPbRyc"
+   },
+   {
+    "id": "YuYDi5dh_70",
+    "title": "Why didn't Germany stop expanding in 1939? (Short Animated Documentary)",
+    "views": 1400000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=YuYDi5dh_70"
+   },
+   {
+    "id": "_W91vYZETPM",
+    "title": "Why didn't the other Central Powers have to pay reparations too? (Short Animated Documentary)",
+    "views": 652000,
+    "duration": 521,
+    "url": "https://www.youtube.com/watch?v=_W91vYZETPM"
+   },
+   {
+    "id": "ynhI5fZ_Uhk",
+    "title": "Why didn't the Boers ever unite against the British? (Short Animated Documentary)",
+    "views": 732000,
+    "duration": 514,
+    "url": "https://www.youtube.com/watch?v=ynhI5fZ_Uhk"
+   },
+   {
+    "id": "HZpyTTsx0xw",
+    "title": "Why wasn't Teddy Roosevelt allowed to fight in World War One? (Short Animated Documentary)",
+    "views": 674000,
+    "duration": 494,
+    "url": "https://www.youtube.com/watch?v=HZpyTTsx0xw"
+   },
+   {
+    "id": "uw8sjn7z0Ls",
+    "title": "Why couldn't the Mongols conquer Japan? (Short Animated Documentary)",
+    "views": 730000,
+    "duration": 532,
+    "url": "https://www.youtube.com/watch?v=uw8sjn7z0Ls"
+   },
+   {
+    "id": "T_OqU3ONq3w",
+    "title": "Why did Mao win the Chinese Civil War?",
+    "views": 1000000,
+    "duration": 503,
+    "url": "https://www.youtube.com/watch?v=T_OqU3ONq3w"
+   },
+   {
+    "id": "nVFqq1a1r_s",
+    "title": "Why did Austria-Hungary do so poorly in World War One? (Short Animated Documentary)",
+    "views": 1100000,
+    "duration": 526,
+    "url": "https://www.youtube.com/watch?v=nVFqq1a1r_s"
+   },
+   {
+    "id": "DvVqcgBiddc",
+    "title": "Why didn't the US focus on Japan first in WW2? (Short Animated Documentary)",
+    "views": 1200000,
+    "duration": 491,
+    "url": "https://www.youtube.com/watch?v=DvVqcgBiddc"
+   },
+   {
+    "id": "0n7N5HjH12Q",
+    "title": "Why didn't the border states join the confederacy? (Short Animated Documentary)",
+    "views": 1200000,
+    "duration": 533,
+    "url": "https://www.youtube.com/watch?v=0n7N5HjH12Q"
+   },
+   {
+    "id": "RgI-hR82Jss",
+    "title": "Why did the 1945 Japanese Army coup against the Emperor fail? (Short Animated Documentary)",
+    "views": 872000,
+    "duration": 514,
+    "url": "https://www.youtube.com/watch?v=RgI-hR82Jss"
+   },
+   {
+    "id": "KKgpIukWJdM",
+    "title": "Why did France get so much of Africa? (Short Animated Documentary)",
+    "views": 1400000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=KKgpIukWJdM"
+   },
+   {
+    "id": "QdmJsqDceV4",
+    "title": "Why didn't Castro try to retake Guantanamo Bay from America?",
+    "views": 2500000,
+    "duration": 488,
+    "url": "https://www.youtube.com/watch?v=QdmJsqDceV4"
+   },
+   {
+    "id": "_qD2qcZrFAE",
+    "title": "Why was Egypt forced to give up so much of its land in 1840? (Short Animated Documentary)",
+    "views": 1100000,
+    "duration": 515,
+    "url": "https://www.youtube.com/watch?v=_qD2qcZrFAE"
+   },
+   {
+    "id": "LjA1MzUuHk8",
+    "title": "How close was the US to another Civil War in 1876? (Short Animated Documentary)",
+    "views": 1300000,
+    "duration": 517,
+    "url": "https://www.youtube.com/watch?v=LjA1MzUuHk8"
+   },
+   {
+    "id": "ruXo2Qu8EtI",
+    "title": "Why did France halt its invasion of Germany in 1939? (Short Animated Documentary)",
+    "views": 863000,
+    "duration": 260,
+    "url": "https://www.youtube.com/watch?v=ruXo2Qu8EtI"
+   },
+   {
+    "id": "6EdTyjqgu24",
+    "title": "Was King John really such a bad king? (Short Animated Documentary)",
+    "views": 713000,
+    "duration": 328,
+    "url": "https://www.youtube.com/watch?v=6EdTyjqgu24"
+   },
+   {
+    "id": "zM5Vr4znrKg",
+    "title": "Why did Mexico lose so much territory so quickly? (Short Animated Documentary)",
+    "views": 1100000,
+    "duration": 288,
+    "url": "https://www.youtube.com/watch?v=zM5Vr4znrKg"
+   },
+   {
+    "id": "UNT90coKeZI",
+    "title": "Why did China give up so much of Siberia to Russia?",
+    "views": 1100000,
+    "duration": 262,
+    "url": "https://www.youtube.com/watch?v=UNT90coKeZI"
+   },
+   {
+    "id": "xlc1Mu9bGho",
+    "title": "Why wasn't Stalin ousted? (Short Animated Documentary)",
+    "views": 892000,
+    "duration": 313,
+    "url": "https://www.youtube.com/watch?v=xlc1Mu9bGho"
+   },
+   {
+    "id": "3PHFGeJFa7A",
+    "title": "Why didn't Saddam Hussein back down before the Gulf War? (Animated History Documentary)",
+    "views": 1200000,
+    "duration": 284,
+    "url": "https://www.youtube.com/watch?v=3PHFGeJFa7A"
+   },
+   {
+    "id": "4uA4xP5Gd7w",
+    "title": "Why did Russia give up so much land to Germany in 1918? (Short Animated Documentary)",
+    "views": 735000,
+    "duration": 225,
+    "url": "https://www.youtube.com/watch?v=4uA4xP5Gd7w"
+   },
+   {
+    "id": "-YBZMS1PThk",
+    "title": "Why did Communist Vietnam invade Communist Cambodia? (Animated History Documentary)",
+    "views": 1100000,
+    "duration": 254,
+    "url": "https://www.youtube.com/watch?v=-YBZMS1PThk"
+   },
+   {
+    "id": "FIle8g5gJKI",
+    "title": "Why didn't the US nuke Tokyo? (Short Animated Documentary)",
+    "views": 804000,
+    "duration": 196,
+    "url": "https://www.youtube.com/watch?v=FIle8g5gJKI"
+   },
+   {
+    "id": "HXCerrRL5tI",
+    "title": "Why didn't Buchanan do more to stop the Civil War? (Short Animated Documentary)",
+    "views": 593000,
+    "duration": 227,
+    "url": "https://www.youtube.com/watch?v=HXCerrRL5tI"
+   },
+   {
+    "id": "5bJQhAImlfA",
+    "title": "Why did Emperor Napoleon depose his brother? (Short Animated History)",
+    "views": 575000,
+    "duration": 204,
+    "url": "https://www.youtube.com/watch?v=5bJQhAImlfA"
+   },
+   {
+    "id": "aTaI97GUfgM",
+    "title": "Why did Mexico choose an Austrian to be its Emperor? (Short Animated Documentary)",
+    "views": 637000,
+    "duration": 248,
+    "url": "https://www.youtube.com/watch?v=aTaI97GUfgM"
+   },
+   {
+    "id": "qZYrj2YOmsw",
+    "title": "Why did Europe obey the Monroe Doctrine? (Short Animated Documentary)",
+    "views": 1100000,
+    "duration": 214,
+    "url": "https://www.youtube.com/watch?v=qZYrj2YOmsw"
+   },
+   {
+    "id": "zQ4fm3uVJPQ",
+    "title": "Why was the Netherlands banned from selling Luxembourg? (Short Animated Documentary)",
+    "views": 624000,
+    "duration": 231,
+    "url": "https://www.youtube.com/watch?v=zQ4fm3uVJPQ"
+   },
+   {
+    "id": "BZ-VmgCFHUQ",
+    "title": "Why didn't the Great Powers join the Franco-Prussian War? (Short Animated Documentary)",
+    "views": 765000,
+    "duration": 200,
+    "url": "https://www.youtube.com/watch?v=BZ-VmgCFHUQ"
+   },
+   {
+    "id": "MkAHU3QCKWQ",
+    "title": "Why wasn't France a part of the Holy Roman Empire? (Short Animated Documentary)",
+    "views": 1300000,
+    "duration": 239,
+    "url": "https://www.youtube.com/watch?v=MkAHU3QCKWQ"
+   },
+   {
+    "id": "54WazJmllcc",
+    "title": "Why didn't Weimar Germany just default? (Short Animated Documentary)",
+    "views": 814000,
+    "duration": 242,
+    "url": "https://www.youtube.com/watch?v=54WazJmllcc"
+   },
+   {
+    "id": "y17y8hhDKfw",
+    "title": "Why did Spain give Florida away for free? (Short Animated Documentary)",
+    "views": 963000,
+    "duration": 217,
+    "url": "https://www.youtube.com/watch?v=y17y8hhDKfw"
+   },
+   {
+    "id": "UiZywuAxizk",
+    "title": "Why didn't the Ottomans capitalise during the Napoleonic Wars? (Short Animated Documentary)",
+    "views": 1000000,
+    "duration": 230,
+    "url": "https://www.youtube.com/watch?v=UiZywuAxizk"
+   },
+   {
+    "id": "_6P4vqNPCMA",
+    "title": "Why was Rome split in two? (Short animated documentary)",
+    "views": 730000,
+    "duration": 194,
+    "url": "https://www.youtube.com/watch?v=_6P4vqNPCMA"
+   },
+   {
+    "id": "e8-F2qnwbPE",
+    "title": "Why did Napoleon betray Spain? (Short Animated Documentary)",
+    "views": 654000,
+    "duration": 203,
+    "url": "https://www.youtube.com/watch?v=e8-F2qnwbPE"
+   },
+   {
+    "id": "-Td-s1wGTuk",
+    "title": "Why was Yugoslavia formed in the first place? (Short Animated Documentary)",
+    "views": 990000,
+    "duration": 242,
+    "url": "https://www.youtube.com/watch?v=-Td-s1wGTuk"
+   },
+   {
+    "id": "nmDc8JRzvCU",
+    "title": "Why isn't Inner Mongolia a part of Mongolia? (Short Animated Documentary)",
+    "views": 1000000,
+    "duration": 254,
+    "url": "https://www.youtube.com/watch?v=nmDc8JRzvCU"
+   },
+   {
+    "id": "8zV0-VZfawk",
+    "title": "Why didn't the US declare war on the Ottoman Empire during WW1? (Short Animated Documentary)",
+    "views": 893000,
+    "duration": 189,
+    "url": "https://www.youtube.com/watch?v=8zV0-VZfawk"
+   },
+   {
+    "id": "Sr6ZVM-369I",
+    "title": "Why didn't Poland hand over Danzig to Germany? (Short Animated Documentary)",
+    "views": 866000,
+    "duration": 209,
+    "url": "https://www.youtube.com/watch?v=Sr6ZVM-369I"
+   },
+   {
+    "id": "S7d9cU4vlME",
+    "title": "Why did the Renaissance start in Italy? (Short Animated Documentary)",
+    "views": 523000,
+    "duration": 180,
+    "url": "https://www.youtube.com/watch?v=S7d9cU4vlME"
+   },
+   {
+    "id": "4358hILcYgM",
+    "title": "Why did the US side against Britain and France during the Suez Crisis? (Short Animated Docu,emtary)",
+    "views": 742000,
+    "duration": 201,
+    "url": "https://www.youtube.com/watch?v=4358hILcYgM"
+   },
+   {
+    "id": "HQr0ZcDrYOM",
+    "title": "Why didn't Germany annex more of France in 1871? (Animated History Documentary)",
+    "views": 909000,
+    "duration": 218,
+    "url": "https://www.youtube.com/watch?v=HQr0ZcDrYOM"
+   },
+   {
+    "id": "5BYT4tqctUo",
+    "title": "Why didn't the US rename its States after independence? (Short Animated Documentary)",
+    "views": 842000,
+    "duration": 190,
+    "url": "https://www.youtube.com/watch?v=5BYT4tqctUo"
+   },
+   {
+    "id": "vDM3LhnEbTQ",
+    "title": "Why did Germany declare war on America during WW2? (Short Animated Documentary)",
+    "views": 750000,
+    "duration": 173,
+    "url": "https://www.youtube.com/watch?v=vDM3LhnEbTQ"
+   },
+   {
+    "id": "C_8tFLmiMuU",
+    "title": "Why weren't Confederate leaders punished after the Civil War? (Short Animated Documentary)",
+    "views": 665000,
+    "duration": 177,
+    "url": "https://www.youtube.com/watch?v=C_8tFLmiMuU"
+   },
+   {
+    "id": "ld1GJ0zvsas",
+    "title": "Why did Scotland and England unite? (Animated History Documentary)",
+    "views": 885000,
+    "duration": 212,
+    "url": "https://www.youtube.com/watch?v=ld1GJ0zvsas"
+   },
+   {
+    "id": "yn7Od6IszRU",
+    "title": "Why didn't anyone revive the Holy Roman Empire? (Short Animated Documentary)",
+    "views": 707000,
+    "duration": 180,
+    "url": "https://www.youtube.com/watch?v=yn7Od6IszRU"
+   },
+   {
+    "id": "Zc_I_pSXzEM",
+    "title": "Why didn't India rebel during WW1 or WW2? (Short Animated Documentary)",
+    "views": 901000,
+    "duration": 200,
+    "url": "https://www.youtube.com/watch?v=Zc_I_pSXzEM"
+   },
+   {
+    "id": "-HE1fDlWBp0",
+    "title": "Why didn't Austria Hungary try to make peace earlier in World War One? (Short Animated Documentary)",
+    "views": 654000,
+    "duration": 229,
+    "url": "https://www.youtube.com/watch?v=-HE1fDlWBp0"
+   },
+   {
+    "id": "u-bH7hwfEt8",
+    "title": "Did Rome know about Scandinavia and the Vikings? (Short Animated Documentary)",
+    "views": 1500000,
+    "duration": 178,
+    "url": "https://www.youtube.com/watch?v=u-bH7hwfEt8"
+   }
+  ],
+  "age_months": 122.7,
+  "outliers_2x": 5,
+  "outliers_3x": 0,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "History on Maps",
+  "channel_id": "UC7JrMLRDJLUh5BPBYykMcrQ",
+  "handle": "@historyonmaps",
+  "url": "https://www.youtube.com/channel/UC7JrMLRDJLUh5BPBYykMcrQ",
+  "videos_sampled": 60,
+  "median_views": 58000,
+  "average_views": 130433,
+  "cv": 1.28,
+  "max_views": 820000,
+  "subscribers": 426000,
+  "reach_avg_views_per_sub": 0.31,
+  "median_duration_s": 152,
+  "share_over_8min": 0.13,
+  "momentum_new10_vs_prev10": 0.65,
+  "newest_upload": "20261127",
+  "total_long_videos": 123,
+  "first_upload": "20190227",
+  "outliers": [
+   {
+    "id": "MTcyWiryyQU",
+    "title": "The Mexican–American War Every Day (1846-1848)",
+    "views": 670000,
+    "duration": 82,
+    "url": "https://www.youtube.com/watch?v=MTcyWiryyQU",
+    "neighbour_ratio": 16.75
+   },
+   {
+    "id": "ouEgUifmsRU",
+    "title": "Russian Invasion of Ukraine Every Day (2022-Present)",
+    "views": 332000,
+    "duration": 66,
+    "url": "https://www.youtube.com/watch?v=ouEgUifmsRU",
+    "neighbour_ratio": 16.6
+   },
+   {
+    "id": "IhN2Ug64thk",
+    "title": "How the Hamas Leader Was Killed in Tehran - 3D Animation",
+    "views": 378000,
+    "duration": 86,
+    "url": "https://www.youtube.com/watch?v=IhN2Ug64thk",
+    "neighbour_ratio": 7.0
+   },
+   {
+    "id": "jy9j_1HjrAY",
+    "title": "World War I Every Day (1914-1918)",
+    "views": 820000,
+    "duration": 261,
+    "url": "https://www.youtube.com/watch?v=jy9j_1HjrAY",
+    "neighbour_ratio": 6.8
+   },
+   {
+    "id": "z0oKvKVtsZc",
+    "title": "How the Korean War Almost Triggered World War 3",
+    "views": 267000,
+    "duration": 482,
+    "url": "https://www.youtube.com/watch?v=z0oKvKVtsZc",
+    "neighbour_ratio": 5.24
+   },
+   {
+    "id": "5NLf7O6BF6s",
+    "title": "History of India-Parkistan Conflict Explained on Maps",
+    "views": 299000,
+    "duration": 522,
+    "url": "https://www.youtube.com/watch?v=5NLf7O6BF6s",
+    "neighbour_ratio": 4.15
+   },
+   {
+    "id": "N88Y6X6EHjg",
+    "title": "World War II - Eastern Front (1941–1945) Every Day",
+    "views": 131000,
+    "duration": 130,
+    "url": "https://www.youtube.com/watch?v=N88Y6X6EHjg",
+    "neighbour_ratio": 3.85
+   },
+   {
+    "id": "Qi1NhXuiGsY",
+    "title": "China-Soviet War: The Forgotten Conflict",
+    "views": 172000,
+    "duration": 596,
+    "url": "https://www.youtube.com/watch?v=Qi1NhXuiGsY",
+    "neighbour_ratio": 3.19
+   },
+   {
+    "id": "feLtyK1FWkE",
+    "title": "The Afghanistan War Every Day (2001-2021)",
+    "views": 45000,
+    "duration": 61,
+    "url": "https://www.youtube.com/watch?v=feLtyK1FWkE",
+    "neighbour_ratio": 3.1
+   },
+   {
+    "id": "KM1ZArLRcd0",
+    "title": "Spanish Civil War Every Day (1936-1939)",
+    "views": 475000,
+    "duration": 221,
+    "url": "https://www.youtube.com/watch?v=KM1ZArLRcd0",
+    "neighbour_ratio": 3.08
+   },
+   {
+    "id": "5ya1EJFiV5w",
+    "title": "Chinese Civil War Every Day (1945 - 1961)",
+    "views": 436000,
+    "duration": 261,
+    "url": "https://www.youtube.com/watch?v=5ya1EJFiV5w",
+    "neighbour_ratio": 2.83
+   },
+   {
+    "id": "0JbkThHV0tI",
+    "title": "Korean War Every Day (1950–1953)",
+    "views": 470000,
+    "duration": 186,
+    "url": "https://www.youtube.com/watch?v=0JbkThHV0tI",
+    "neighbour_ratio": 2.72
+   },
+   {
+    "id": "2Le3ExagKJk",
+    "title": "Battle of Britain Every Day [1940] From Kanalkampf to The Blitz",
+    "views": 61000,
+    "duration": 240,
+    "url": "https://www.youtube.com/watch?v=2Le3ExagKJk",
+    "neighbour_ratio": 2.26
+   },
+   {
+    "id": "uAO04VKUjbQ",
+    "title": "Operation Overlord Every Day (1944) | D-Day to the Liberation of Paris",
+    "views": 267000,
+    "duration": 203,
+    "url": "https://www.youtube.com/watch?v=uAO04VKUjbQ",
+    "neighbour_ratio": 2.21
+   },
+   {
+    "id": "K24lkjyJvE4",
+    "title": "The Vietnam War using Map | Resistance War against America",
+    "views": 58000,
+    "duration": 93,
+    "url": "https://www.youtube.com/watch?v=K24lkjyJvE4",
+    "neighbour_ratio": 2.19
+   },
+   {
+    "id": "Sy3JtM7XJTE",
+    "title": "Why France Fell in 6 Weeks | Battle of France Every Day (1940)",
+    "views": 182000,
+    "duration": 135,
+    "url": "https://www.youtube.com/watch?v=Sy3JtM7XJTE",
+    "neighbour_ratio": 2.14
+   }
+  ],
+  "videos": [
+   {
+    "id": "21nDKoIyiwY",
+    "title": "Attack on Pearl Harbor Every Day: The 1941 Strike on a Tactical Map",
+    "views": 7600,
+    "duration": 159,
+    "url": "https://www.youtube.com/watch?v=21nDKoIyiwY"
+   },
+   {
+    "id": "T00550jJvHI",
+    "title": "The 1911 Xinhai Revolution Everyday | The Birth of Modern China",
+    "views": 53000,
+    "duration": 99,
+    "url": "https://www.youtube.com/watch?v=T00550jJvHI"
+   },
+   {
+    "id": "u6k2NdFxXDs",
+    "title": "The Vietnam War Every Day (1965–1975) | Animated Control Map",
+    "views": 32000,
+    "duration": 229,
+    "url": "https://www.youtube.com/watch?v=u6k2NdFxXDs"
+   },
+   {
+    "id": "_t1dtetGwPk",
+    "title": "The Battle of Verdun (1916) Every Day",
+    "views": 21000,
+    "duration": 192,
+    "url": "https://www.youtube.com/watch?v=_t1dtetGwPk"
+   },
+   {
+    "id": "6HlQ6KIq-3o",
+    "title": "The Battle of the Bulge (1944-1945) Every Day with Casualties",
+    "views": 33000,
+    "duration": 124,
+    "url": "https://www.youtube.com/watch?v=6HlQ6KIq-3o"
+   },
+   {
+    "id": "A-JvQQ5hNaY",
+    "title": "Middle East Escalation 2026: The Iran War Every Day [Phase 1]",
+    "views": 18000,
+    "duration": 240,
+    "url": "https://www.youtube.com/watch?v=A-JvQQ5hNaY"
+   },
+   {
+    "id": "2Le3ExagKJk",
+    "title": "Battle of Britain Every Day [1940] From Kanalkampf to The Blitz",
+    "views": 61000,
+    "duration": 240,
+    "url": "https://www.youtube.com/watch?v=2Le3ExagKJk"
+   },
+   {
+    "id": "FnTBQP-xa0Q",
+    "title": "The Battle of Iwo Jima (Feb 19 – Mar 26, 1945) - Every Day Frontline Animation",
+    "views": 15000,
+    "duration": 120,
+    "url": "https://www.youtube.com/watch?v=FnTBQP-xa0Q"
+   },
+   {
+    "id": "6zc3X5QehWA",
+    "title": "The Six-Day War (1967) & Yom Kippur War (1973): Every Day",
+    "views": 58000,
+    "duration": 120,
+    "url": "https://www.youtube.com/watch?v=6zc3X5QehWA"
+   },
+   {
+    "id": "N88Y6X6EHjg",
+    "title": "World War II - Eastern Front (1941–1945) Every Day",
+    "views": 131000,
+    "duration": 130,
+    "url": "https://www.youtube.com/watch?v=N88Y6X6EHjg"
+   },
+   {
+    "id": "Halso6ABzdk",
+    "title": "Middle East Borders Change Every Day Over 100 Years (Fast Version)",
+    "views": 12000,
+    "duration": 139,
+    "url": "https://www.youtube.com/watch?v=Halso6ABzdk"
+   },
+   {
+    "id": "vhSyGeowYbk",
+    "title": "German Invasion of Norway and Denmark Every Day (1940)",
+    "views": 39000,
+    "duration": 81,
+    "url": "https://www.youtube.com/watch?v=vhSyGeowYbk"
+   },
+   {
+    "id": "3ozbzk3piJY",
+    "title": "[Napoleonic Wars] Peninsular War Every Day (1807-1814)",
+    "views": 63000,
+    "duration": 224,
+    "url": "https://www.youtube.com/watch?v=3ozbzk3piJY"
+   },
+   {
+    "id": "gN3WW2_tkhE",
+    "title": "Continuation War Every Day (1941-1944) [Jatkosota]",
+    "views": 35000,
+    "duration": 88,
+    "url": "https://www.youtube.com/watch?v=gN3WW2_tkhE"
+   },
+   {
+    "id": "eDTXJsceHSU",
+    "title": "American Civil War Every Day (1861-1865) [Condensed Timeline]",
+    "views": 31000,
+    "duration": 128,
+    "url": "https://www.youtube.com/watch?v=eDTXJsceHSU"
+   },
+   {
+    "id": "MTcyWiryyQU",
+    "title": "The Mexican–American War Every Day (1846-1848)",
+    "views": 670000,
+    "duration": 82,
+    "url": "https://www.youtube.com/watch?v=MTcyWiryyQU"
+   },
+   {
+    "id": "fFWIcBPUHz8",
+    "title": "How Asia Went from World War II to the Korean War (1937–1953)",
+    "views": 61000,
+    "duration": 358,
+    "url": "https://www.youtube.com/watch?v=fFWIcBPUHz8"
+   },
+   {
+    "id": "fM7A9xkWf_g",
+    "title": "Gulf War Every Day (1990-1991) from the Invasion of Kuwait to Desert Storm",
+    "views": 39000,
+    "duration": 60,
+    "url": "https://www.youtube.com/watch?v=fM7A9xkWf_g"
+   },
+   {
+    "id": "7z96mYlQXM4",
+    "title": "Russia-Ukraine War Every Day (2022 - Present)",
+    "views": 81000,
+    "duration": 120,
+    "url": "https://www.youtube.com/watch?v=7z96mYlQXM4"
+   },
+   {
+    "id": "uxXkiKhcqDw",
+    "title": "Battle of Okinawa (1945) Every Day: Japan's Final Stand",
+    "views": 77000,
+    "duration": 153,
+    "url": "https://www.youtube.com/watch?v=uxXkiKhcqDw"
+   },
+   {
+    "id": "hJNIqook6Qc",
+    "title": "Sino-Vietnamese War & Third Indochina War Every Day (1978–1991)",
+    "views": 41000,
+    "duration": 159,
+    "url": "https://www.youtube.com/watch?v=hJNIqook6Qc"
+   },
+   {
+    "id": "CIbIVD7jHDg",
+    "title": "The American Revolutionary War (1775-1783) Every Day",
+    "views": 58000,
+    "duration": 151,
+    "url": "https://www.youtube.com/watch?v=CIbIVD7jHDg"
+   },
+   {
+    "id": "Sy3JtM7XJTE",
+    "title": "Why France Fell in 6 Weeks | Battle of France Every Day (1940)",
+    "views": 182000,
+    "duration": 135,
+    "url": "https://www.youtube.com/watch?v=Sy3JtM7XJTE"
+   },
+   {
+    "id": "YMWUSbBLu4I",
+    "title": "The Turkish War of Independence (1919-1922) Every Day",
+    "views": 89000,
+    "duration": 129,
+    "url": "https://www.youtube.com/watch?v=YMWUSbBLu4I"
+   },
+   {
+    "id": "rw4hnoXiDEk",
+    "title": "Russian Civil War Every Day (1917-1922)",
+    "views": 168000,
+    "duration": 275,
+    "url": "https://www.youtube.com/watch?v=rw4hnoXiDEk"
+   },
+   {
+    "id": "uAO04VKUjbQ",
+    "title": "Operation Overlord Every Day (1944) | D-Day to the Liberation of Paris",
+    "views": 267000,
+    "duration": 203,
+    "url": "https://www.youtube.com/watch?v=uAO04VKUjbQ"
+   },
+   {
+    "id": "0dtnX0Z9GW4",
+    "title": "Russo-Japanese War Every Day (1904–1905) | NEW VERSION",
+    "views": 111000,
+    "duration": 198,
+    "url": "https://www.youtube.com/watch?v=0dtnX0Z9GW4"
+   },
+   {
+    "id": "0JbkThHV0tI",
+    "title": "Korean War Every Day (1950–1953)",
+    "views": 470000,
+    "duration": 186,
+    "url": "https://www.youtube.com/watch?v=0JbkThHV0tI"
+   },
+   {
+    "id": "T3WFMcJnlXY",
+    "title": "Russian Invasion of Ukraine Every Day (2022 - 4 MAY 2026)",
+    "views": 238000,
+    "duration": 203,
+    "url": "https://www.youtube.com/watch?v=T3WFMcJnlXY"
+   },
+   {
+    "id": "CUVCUv4kfgE",
+    "title": "100 Years in the Middle East | Every Day Mapped",
+    "views": 110000,
+    "duration": 495,
+    "url": "https://www.youtube.com/watch?v=CUVCUv4kfgE"
+   },
+   {
+    "id": "YSx9835LfC0",
+    "title": "The Six-Day War: Every Day on Map (1967) | Israel vs Arab Coalition REMAKE",
+    "views": 131000,
+    "duration": 220,
+    "url": "https://www.youtube.com/watch?v=YSx9835LfC0"
+   },
+   {
+    "id": "O3Wdtb0QPq8",
+    "title": "Syrian Civil War Every Day on Map (2011–2024) | Rise & Fall of Assad",
+    "views": 177000,
+    "duration": 314,
+    "url": "https://www.youtube.com/watch?v=O3Wdtb0QPq8"
+   },
+   {
+    "id": "jmFH303onZI",
+    "title": "World War II - Pacific War Every Day (1937-1945)",
+    "views": 334000,
+    "duration": 314,
+    "url": "https://www.youtube.com/watch?v=jmFH303onZI"
+   },
+   {
+    "id": "KM1ZArLRcd0",
+    "title": "Spanish Civil War Every Day (1936-1939)",
+    "views": 475000,
+    "duration": 221,
+    "url": "https://www.youtube.com/watch?v=KM1ZArLRcd0"
+   },
+   {
+    "id": "jy9j_1HjrAY",
+    "title": "World War I Every Day (1914-1918)",
+    "views": 820000,
+    "duration": 261,
+    "url": "https://www.youtube.com/watch?v=jy9j_1HjrAY"
+   },
+   {
+    "id": "5ya1EJFiV5w",
+    "title": "Chinese Civil War Every Day (1945 - 1961)",
+    "views": 436000,
+    "duration": 261,
+    "url": "https://www.youtube.com/watch?v=5ya1EJFiV5w"
+   },
+   {
+    "id": "2Qt5NGLb690",
+    "title": "The Battle of Dien Bien Phu Every Day (1954) | End of French Indochina",
+    "views": 37000,
+    "duration": 66,
+    "url": "https://www.youtube.com/watch?v=2Qt5NGLb690"
+   },
+   {
+    "id": "8radE0EJijk",
+    "title": "The Second Balkan War Every Day on Map (1913) | Bulgaria vs Serbia, Greece & Romania",
+    "views": 14000,
+    "duration": 61,
+    "url": "https://www.youtube.com/watch?v=8radE0EJijk"
+   },
+   {
+    "id": "wCtVb4RbEP0",
+    "title": "Capture of Maduro Every Hour (3 Jan 2026)",
+    "views": 15000,
+    "duration": 41,
+    "url": "https://www.youtube.com/watch?v=wCtVb4RbEP0"
+   },
+   {
+    "id": "byRMgrC5XQc",
+    "title": "The Downfall of Nazi Germany Every Day (1945)",
+    "views": 55000,
+    "duration": 66,
+    "url": "https://www.youtube.com/watch?v=byRMgrC5XQc"
+   },
+   {
+    "id": "ouEgUifmsRU",
+    "title": "Russian Invasion of Ukraine Every Day (2022-Present)",
+    "views": 332000,
+    "duration": 66,
+    "url": "https://www.youtube.com/watch?v=ouEgUifmsRU"
+   },
+   {
+    "id": "feLtyK1FWkE",
+    "title": "The Afghanistan War Every Day (2001-2021)",
+    "views": 45000,
+    "duration": 61,
+    "url": "https://www.youtube.com/watch?v=feLtyK1FWkE"
+   },
+   {
+    "id": "lDsQTwuyvcA",
+    "title": "Gaza War Every Day (2023-2025) | Visual Timeline",
+    "views": 25000,
+    "duration": 59,
+    "url": "https://www.youtube.com/watch?v=lDsQTwuyvcA"
+   },
+   {
+    "id": "Q9jP1Nw5XLo",
+    "title": "Norman Conquest in 1066 using map | Watch England Fall",
+    "views": 7700,
+    "duration": 60,
+    "url": "https://www.youtube.com/watch?v=Q9jP1Nw5XLo"
+   },
+   {
+    "id": "Pwe05kmrGhc",
+    "title": "Japan's Invasion of Korea | A Daily Look on the Map",
+    "views": 8100,
+    "duration": 61,
+    "url": "https://www.youtube.com/watch?v=Pwe05kmrGhc"
+   },
+   {
+    "id": "uXnKoRl3ruQ",
+    "title": "Battle of Iwo Jima (1945) | Explained in 60 Seconds",
+    "views": 9300,
+    "duration": 61,
+    "url": "https://www.youtube.com/watch?v=uXnKoRl3ruQ"
+   },
+   {
+    "id": "j_sJMYMNJIQ",
+    "title": "Mongol Invasions of Japan using Map | Kamikaze",
+    "views": 5300,
+    "duration": 64,
+    "url": "https://www.youtube.com/watch?v=j_sJMYMNJIQ"
+   },
+   {
+    "id": "K24lkjyJvE4",
+    "title": "The Vietnam War using Map | Resistance War against America",
+    "views": 58000,
+    "duration": 93,
+    "url": "https://www.youtube.com/watch?v=K24lkjyJvE4"
+   },
+   {
+    "id": "XcQSvq78XNo",
+    "title": "Third Indochina War in 1 minute using Map | Vietnam Protects Its Homeland",
+    "views": 52000,
+    "duration": 61,
+    "url": "https://www.youtube.com/watch?v=XcQSvq78XNo"
+   },
+   {
+    "id": "WVVRxjUxcL0",
+    "title": "Iran-Iraq War (1980-1988) with 3D Animation",
+    "views": 28000,
+    "duration": 227,
+    "url": "https://www.youtube.com/watch?v=WVVRxjUxcL0"
+   },
+   {
+    "id": "3NKYlPoHZAg",
+    "title": "Pager Explosions in Lebanon - 3D Animation",
+    "views": 56000,
+    "duration": 130,
+    "url": "https://www.youtube.com/watch?v=3NKYlPoHZAg"
+   },
+   {
+    "id": "z0rRVhtyYN8",
+    "title": "The Assassination of John F Kennedy in 3D Animation",
+    "views": 87000,
+    "duration": 155,
+    "url": "https://www.youtube.com/watch?v=z0rRVhtyYN8"
+   },
+   {
+    "id": "IhN2Ug64thk",
+    "title": "How the Hamas Leader Was Killed in Tehran - 3D Animation",
+    "views": 378000,
+    "duration": 86,
+    "url": "https://www.youtube.com/watch?v=IhN2Ug64thk"
+   },
+   {
+    "id": "Qi1NhXuiGsY",
+    "title": "China-Soviet War: The Forgotten Conflict",
+    "views": 172000,
+    "duration": 596,
+    "url": "https://www.youtube.com/watch?v=Qi1NhXuiGsY"
+   },
+   {
+    "id": "4OoB_sp-B_Y",
+    "title": "OPEC Oil Crisis 1973 and Israel-Arab War Explained",
+    "views": 93000,
+    "duration": 544,
+    "url": "https://www.youtube.com/watch?v=4OoB_sp-B_Y"
+   },
+   {
+    "id": "8wRwTersiU0",
+    "title": "Crimean War 1853: Russia vs Ottoman and Britain",
+    "views": 51000,
+    "duration": 502,
+    "url": "https://www.youtube.com/watch?v=8wRwTersiU0"
+   },
+   {
+    "id": "cCRbIwHONrg",
+    "title": "Alaska Purchase Explained on Maps: US Bought Alaska From Russia",
+    "views": 46000,
+    "duration": 493,
+    "url": "https://www.youtube.com/watch?v=cCRbIwHONrg"
+   },
+   {
+    "id": "gxUk6jjVV90",
+    "title": "Spanish-American War Explained on Maps",
+    "views": 41000,
+    "duration": 543,
+    "url": "https://www.youtube.com/watch?v=gxUk6jjVV90"
+   },
+   {
+    "id": "5NLf7O6BF6s",
+    "title": "History of India-Parkistan Conflict Explained on Maps",
+    "views": 299000,
+    "duration": 522,
+    "url": "https://www.youtube.com/watch?v=5NLf7O6BF6s"
+   },
+   {
+    "id": "z0oKvKVtsZc",
+    "title": "How the Korean War Almost Triggered World War 3",
+    "views": 267000,
+    "duration": 482,
+    "url": "https://www.youtube.com/watch?v=z0oKvKVtsZc"
+   }
+  ],
+  "age_months": 93.2,
+  "outliers_2x": 16,
+  "outliers_3x": 10,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Barely Accurate",
+  "channel_id": "UCvEg28e2oKoJTHlse0c1hwg",
+  "handle": "@BarelyAccurate-Official",
+  "url": "https://www.youtube.com/channel/UCvEg28e2oKoJTHlse0c1hwg",
+  "videos_sampled": 3,
+  "median_views": 601000,
+  "average_views": 433333,
+  "cv": 0.66,
+  "max_views": 668000,
+  "subscribers": 25500,
+  "reach_avg_views_per_sub": 16.99,
+  "median_duration_s": 989,
+  "share_over_8min": 1.0,
+  "newest_upload": "20261024",
+  "total_long_videos": 3,
+  "first_upload": "20260212",
+  "outliers": [],
+  "videos": [
+   {
+    "id": "py1erkzknPU",
+    "title": "The War That Changed Electricity Forever | Barely Accurate",
+    "views": 31000,
+    "duration": 989,
+    "url": "https://www.youtube.com/watch?v=py1erkzknPU"
+   },
+   {
+    "id": "X-1j-0XPLLc",
+    "title": "How did India get Independence? - Simplified | Barely Accurate",
+    "views": 668000,
+    "duration": 1106,
+    "url": "https://www.youtube.com/watch?v=X-1j-0XPLLc"
+   },
+   {
+    "id": "3zHMKPpSHWA",
+    "title": "How did the British Colonize India?⚔️- Barely Accurate",
+    "views": 601000,
+    "duration": 601,
+    "url": "https://www.youtube.com/watch?v=3zHMKPpSHWA"
+   }
+  ],
+  "age_months": 9.6,
+  "outliers_2x": 0,
+  "outliers_3x": 0,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "History in Minutes",
+  "channel_id": "UCYjRQ6T2BxBnJtPytI9OnNg",
+  "handle": "@HistoryInMinsYT",
+  "url": "https://www.youtube.com/channel/UCYjRQ6T2BxBnJtPytI9OnNg",
+  "videos_sampled": 11,
+  "median_views": 44000,
+  "average_views": 156718,
+  "cv": 1.53,
+  "max_views": 662000,
+  "subscribers": 24700,
+  "reach_avg_views_per_sub": 6.34,
+  "median_duration_s": 1050,
+  "share_over_8min": 1.0,
+  "newest_upload": "20261127",
+  "total_long_videos": 16,
+  "first_upload": "20260911",
+  "outliers": [
+   {
+    "id": "p9IIGdg91fE",
+    "title": "The ENTIRE History of India, From Harappa to Today, in 16 Minutes",
+    "views": 662000,
+    "duration": 1002,
+    "url": "https://www.youtube.com/watch?v=p9IIGdg91fE",
+    "neighbour_ratio": 15.05
+   },
+   {
+    "id": "VQPzrVMHWlg",
+    "title": "The ENTIRE History of Egypt in 17 Minutes",
+    "views": 643000,
+    "duration": 1039,
+    "url": "https://www.youtube.com/watch?v=VQPzrVMHWlg",
+    "neighbour_ratio": 10.9
+   },
+   {
+    "id": "UEdPIsvxlGg",
+    "title": "Why Every Empire Wanted Ukraine (Full History)",
+    "views": 180000,
+    "duration": 1032,
+    "url": "https://www.youtube.com/watch?v=UEdPIsvxlGg",
+    "neighbour_ratio": 3.5
+   }
+  ],
+  "videos": [
+   {
+    "id": "hGqJmVWxo-E",
+    "title": "The ENTIRE History of Judaism in 18 Minutes",
+    "views": 6500,
+    "duration": 1097,
+    "url": "https://www.youtube.com/watch?v=hGqJmVWxo-E"
+   },
+   {
+    "id": "BgA9dGtGniY",
+    "title": "The ENTIRE History of Hinduism, From the Indus to Today, in 18 Minutes",
+    "views": null,
+    "duration": 1101,
+    "url": "https://www.youtube.com/watch?v=BgA9dGtGniY"
+   },
+   {
+    "id": "LUKKZDxpkFU",
+    "title": "The ENTIRE Evidence for Moses, Jesus and Muhammad in 17 Minutes",
+    "views": 9600,
+    "duration": 1062,
+    "url": "https://www.youtube.com/watch?v=LUKKZDxpkFU"
+   },
+   {
+    "id": "22yV_4uMjLI",
+    "title": "The ENTIRE History of Islam in 15 Minutes",
+    "views": null,
+    "duration": 938,
+    "url": "https://www.youtube.com/watch?v=22yV_4uMjLI"
+   },
+   {
+    "id": "KzDbPXFuWj0",
+    "title": "The ENTIRE History of Canada in 15 Minutes",
+    "views": null,
+    "duration": 932,
+    "url": "https://www.youtube.com/watch?v=KzDbPXFuWj0"
+   },
+   {
+    "id": "HybQuj9fwnM",
+    "title": "The ENTIRE History of Christianity in 15 Minutes",
+    "views": null,
+    "duration": 908,
+    "url": "https://www.youtube.com/watch?v=HybQuj9fwnM"
+   },
+   {
+    "id": "A5zacD4RwMk",
+    "title": "Korea Survived Every Empire. Then It Was Split in One Night.",
+    "views": 2600,
+    "duration": 1127,
+    "url": "https://www.youtube.com/watch?v=A5zacD4RwMk"
+   },
+   {
+    "id": "IS6CSYCye1k",
+    "title": "The ENTIRE History of Japan: The Country Earthquakes Built",
+    "views": 3200,
+    "duration": 1096,
+    "url": "https://www.youtube.com/watch?v=IS6CSYCye1k"
+   },
+   {
+    "id": "JX-e5db8HzI",
+    "title": "Israel vs Palestine: Every Line Ever Drawn (1886–2026)",
+    "views": null,
+    "duration": 1200,
+    "url": "https://www.youtube.com/watch?v=JX-e5db8HzI"
+   },
+   {
+    "id": "p9IIGdg91fE",
+    "title": "The ENTIRE History of India, From Harappa to Today, in 16 Minutes",
+    "views": 662000,
+    "duration": 1002,
+    "url": "https://www.youtube.com/watch?v=p9IIGdg91fE"
+   },
+   {
+    "id": "UEdPIsvxlGg",
+    "title": "Why Every Empire Wanted Ukraine (Full History)",
+    "views": 180000,
+    "duration": 1032,
+    "url": "https://www.youtube.com/watch?v=UEdPIsvxlGg"
+   },
+   {
+    "id": "ZnHi5lq_pNY",
+    "title": "Russia: The Biggest Country That Never Had Enough People",
+    "views": 44000,
+    "duration": 980,
+    "url": "https://www.youtube.com/watch?v=ZnHi5lq_pNY"
+   },
+   {
+    "id": "DEZa_8_KicU",
+    "title": "Rome Never Really Fell: The Full Story of Rome",
+    "views": 22000,
+    "duration": 1080,
+    "url": "https://www.youtube.com/watch?v=DEZa_8_KicU"
+   },
+   {
+    "id": "EOA5-VFVI-g",
+    "title": "How Water Decided Who Ruled China for 4,000 Years",
+    "views": 59000,
+    "duration": 1018,
+    "url": "https://www.youtube.com/watch?v=EOA5-VFVI-g"
+   },
+   {
+    "id": "XVwr1Rm_9jc",
+    "title": "Persia Never Died. It Just Changed Its Name. (History of Iran)",
+    "views": 92000,
+    "duration": 1084,
+    "url": "https://www.youtube.com/watch?v=XVwr1Rm_9jc"
+   },
+   {
+    "id": "VQPzrVMHWlg",
+    "title": "The ENTIRE History of Egypt in 17 Minutes",
+    "views": 643000,
+    "duration": 1039,
+    "url": "https://www.youtube.com/watch?v=VQPzrVMHWlg"
+   }
+  ],
+  "age_months": 2.6,
+  "outliers_2x": 3,
+  "outliers_3x": 3,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "The Entire War",
+  "channel_id": "UC_gzVSoLuneYS6tg-mLvO4A",
+  "handle": "@TheEntireWar",
+  "url": "https://www.youtube.com/channel/UC_gzVSoLuneYS6tg-mLvO4A",
+  "videos_sampled": 22,
+  "median_views": 24000,
+  "average_views": 84595,
+  "cv": 2.29,
+  "max_views": 925000,
+  "subscribers": 9170,
+  "reach_avg_views_per_sub": 9.23,
+  "median_duration_s": 1022,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.77,
+  "newest_upload": "20261129",
+  "total_long_videos": 22,
+  "first_upload": "20261024",
+  "outliers": [
+   {
+    "id": "OqKTrSlQXSA",
+    "title": "The ENTIRE History of the Vietnam War in 17 Minutes",
+    "views": 925000,
+    "duration": 1022,
+    "url": "https://www.youtube.com/watch?v=OqKTrSlQXSA",
+    "neighbour_ratio": 38.54
+   },
+   {
+    "id": "Kl6j9ECLSEQ",
+    "title": "The Korean War Explained in 17 Minutes",
+    "views": 289000,
+    "duration": 1030,
+    "url": "https://www.youtube.com/watch?v=Kl6j9ECLSEQ",
+    "neighbour_ratio": 11.56
+   },
+   {
+    "id": "WZSGmI1m-GI",
+    "title": "The War in Afghanistan Explained in 17 Minutes",
+    "views": 109000,
+    "duration": 1068,
+    "url": "https://www.youtube.com/watch?v=WZSGmI1m-GI",
+    "neighbour_ratio": 4.45
+   },
+   {
+    "id": "p0x5yfbwo-I",
+    "title": "The ENTIRE History of the Afrika Korps in 13 Minutes",
+    "views": 105000,
+    "duration": 818,
+    "url": "https://www.youtube.com/watch?v=p0x5yfbwo-I",
+    "neighbour_ratio": 4.38
+   },
+   {
+    "id": "6bW0yKgcljI",
+    "title": "The ENTIRE History of the Luftwaffe in 14 Minutes",
+    "views": 100000,
+    "duration": 840,
+    "url": "https://www.youtube.com/watch?v=6bW0yKgcljI",
+    "neighbour_ratio": 4.17
+   }
+  ],
+  "videos": [
+   {
+    "id": "x4JpljQfLYk",
+    "title": "The ENTIRE History of the Battle of Stalingrad in 17 Minutes",
+    "views": 991,
+    "duration": 1053,
+    "url": "https://www.youtube.com/watch?v=x4JpljQfLYk"
+   },
+   {
+    "id": "TB8Or2V9rxY",
+    "title": "You're 19 and Drafted: The Entire Soviet-Afghan War",
+    "views": 5100,
+    "duration": 1305,
+    "url": "https://www.youtube.com/watch?v=TB8Or2V9rxY"
+   },
+   {
+    "id": "oy3Ib2CMfsk",
+    "title": "You're 19, It's September, and Germany Just Invaded Poland",
+    "views": 1400,
+    "duration": 1206,
+    "url": "https://www.youtube.com/watch?v=oy3Ib2CMfsk"
+   },
+   {
+    "id": "VKguzbO6q_g",
+    "title": "The ENTIRE History of the Iraq War in 18 Minutes",
+    "views": 8600,
+    "duration": 1133,
+    "url": "https://www.youtube.com/watch?v=VKguzbO6q_g"
+   },
+   {
+    "id": "kgIRrIEjwGo",
+    "title": "The Gulf War Explained in 22 Minutes",
+    "views": 26000,
+    "duration": 1323,
+    "url": "https://www.youtube.com/watch?v=kgIRrIEjwGo"
+   },
+   {
+    "id": "QOvboIG_vco",
+    "title": "The ENTIRE History of the Pacific War in 24 Minutes",
+    "views": 15000,
+    "duration": 1419,
+    "url": "https://www.youtube.com/watch?v=QOvboIG_vco"
+   },
+   {
+    "id": "WZSGmI1m-GI",
+    "title": "The War in Afghanistan Explained in 17 Minutes",
+    "views": 109000,
+    "duration": 1068,
+    "url": "https://www.youtube.com/watch?v=WZSGmI1m-GI"
+   },
+   {
+    "id": "C5MMjWYnC98",
+    "title": "The ENTIRE History of the Huey Helicopter in 15 Minutes",
+    "views": 40000,
+    "duration": 922,
+    "url": "https://www.youtube.com/watch?v=C5MMjWYnC98"
+   },
+   {
+    "id": "Kl6j9ECLSEQ",
+    "title": "The Korean War Explained in 17 Minutes",
+    "views": 289000,
+    "duration": 1030,
+    "url": "https://www.youtube.com/watch?v=Kl6j9ECLSEQ"
+   },
+   {
+    "id": "BVdzTkSsjtE",
+    "title": "Why the M16 Failed in Vietnam: The Rifle's Entire Story in 15 Minutes",
+    "views": 22000,
+    "duration": 935,
+    "url": "https://www.youtube.com/watch?v=BVdzTkSsjtE"
+   },
+   {
+    "id": "OqKTrSlQXSA",
+    "title": "The ENTIRE History of the Vietnam War in 17 Minutes",
+    "views": 925000,
+    "duration": 1022,
+    "url": "https://www.youtube.com/watch?v=OqKTrSlQXSA"
+   },
+   {
+    "id": "-lrBIE0UYhY",
+    "title": "After Tobruk Fell, Churchill Asked Roosevelt for One Tank: The Sherman | Explained in 17 Minutes",
+    "views": 23000,
+    "duration": 1022,
+    "url": "https://www.youtube.com/watch?v=-lrBIE0UYhY"
+   },
+   {
+    "id": "rhPXXjsLiBg",
+    "title": "Yamamoto Promised Six Months of Victories. Then Came Midway | Explained in 17 Minutes",
+    "views": 24000,
+    "duration": 1070,
+    "url": "https://www.youtube.com/watch?v=rhPXXjsLiBg"
+   },
+   {
+    "id": "6fd3rWPHFVM",
+    "title": "Raeder Wrote His Ships Could Only Die Gallantly: The Kriegsmarine at War | Explained in 17 Minutes",
+    "views": 37000,
+    "duration": 1038,
+    "url": "https://www.youtube.com/watch?v=6fd3rWPHFVM"
+   },
+   {
+    "id": "mhwSFeAePFE",
+    "title": "The Mighty Eighth Air Force: Why the Ball Turret Was the Safest Seat in the B-17",
+    "views": 19000,
+    "duration": 979,
+    "url": "https://www.youtube.com/watch?v=mhwSFeAePFE"
+   },
+   {
+    "id": "XHumJTHarjU",
+    "title": "Nearly 480,000 Lost at Stalingrad: The Red Army's Road to the Reichstag | Explained in 16 Minutes",
+    "views": 24000,
+    "duration": 977,
+    "url": "https://www.youtube.com/watch?v=XHumJTHarjU"
+   },
+   {
+    "id": "DJYBK-DNx1k",
+    "title": "Iwo Jima's Famous Flag Was the Second One That Day: The Marines' War | Explained in 16 Minutes",
+    "views": 17000,
+    "duration": 963,
+    "url": "https://www.youtube.com/watch?v=DJYBK-DNx1k"
+   },
+   {
+    "id": "6bW0yKgcljI",
+    "title": "The ENTIRE History of the Luftwaffe in 14 Minutes",
+    "views": 100000,
+    "duration": 840,
+    "url": "https://www.youtube.com/watch?v=6bW0yKgcljI"
+   },
+   {
+    "id": "p0x5yfbwo-I",
+    "title": "The ENTIRE History of the Afrika Korps in 13 Minutes",
+    "views": 105000,
+    "duration": 818,
+    "url": "https://www.youtube.com/watch?v=p0x5yfbwo-I"
+   },
+   {
+    "id": "6IazPOrgVIU",
+    "title": "Kamikaze Pilots: From the First Strike at Leyte to the Last Flight After Surrender",
+    "views": 10000,
+    "duration": 725,
+    "url": "https://www.youtube.com/watch?v=6IazPOrgVIU"
+   },
+   {
+    "id": "6DgBC1YxO4k",
+    "title": "From the Shock of the T-34 to Villers-Bocage: Germany's Tiger Tank | Explained in 12 Minutes",
+    "views": 24000,
+    "duration": 767,
+    "url": "https://www.youtube.com/watch?v=6DgBC1YxO4k"
+   },
+   {
+    "id": "H2U-hnqA2bs",
+    "title": "The U-Boat War Explained in 15 Minutes",
+    "views": 36000,
+    "duration": 921,
+    "url": "https://www.youtube.com/watch?v=H2U-hnqA2bs"
+   }
+  ],
+  "age_months": 1.2,
+  "outliers_2x": 5,
+  "outliers_3x": 5,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Ethos",
+  "channel_id": "UC2YHYn047fkAob8Od3leQjw",
+  "handle": "@Ethos-j7t",
+  "url": "https://www.youtube.com/channel/UC2YHYn047fkAob8Od3leQjw",
+  "videos_sampled": 40,
+  "median_views": 35000,
+  "average_views": 88887,
+  "cv": 1.31,
+  "max_views": 496000,
+  "subscribers": 30600,
+  "reach_avg_views_per_sub": 2.9,
+  "median_duration_s": 3024,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.73,
+  "newest_upload": "20261129",
+  "total_long_videos": 40,
+  "first_upload": "20261021",
+  "outliers": [
+   {
+    "id": "jIak19R3hOU",
+    "title": "The ENTIRE 2,000 Years of Christianity in 50 minutes",
+    "views": 136000,
+    "duration": 3026,
+    "url": "https://www.youtube.com/watch?v=jIak19R3hOU",
+    "neighbour_ratio": 7.56
+   },
+   {
+    "id": "II3GGCL4VMU",
+    "title": "The Entire History of DUTCH in 39 minutes ",
+    "views": 496000,
+    "duration": 2386,
+    "url": "https://www.youtube.com/watch?v=II3GGCL4VMU",
+    "neighbour_ratio": 7.29
+   },
+   {
+    "id": "gwWvgvo9_DQ",
+    "title": "The ENTIRE History of PRUSSIA in 50 minutes",
+    "views": 251000,
+    "duration": 3024,
+    "url": "https://www.youtube.com/watch?v=gwWvgvo9_DQ",
+    "neighbour_ratio": 7.17
+   },
+   {
+    "id": "oxkl8knOUgw",
+    "title": "The ENTIRE History of the Crusades in 54 minutes ",
+    "views": 416000,
+    "duration": 3269,
+    "url": "https://www.youtube.com/watch?v=oxkl8knOUgw",
+    "neighbour_ratio": 6.88
+   },
+   {
+    "id": "zW6uJMCq9Nw",
+    "title": "The Entire History of the SPANISH Empire in 45 minutes ",
+    "views": 118000,
+    "duration": 2722,
+    "url": "https://www.youtube.com/watch?v=zW6uJMCq9Nw",
+    "neighbour_ratio": 3.52
+   },
+   {
+    "id": "6uefVelF9sI",
+    "title": "The ENTIRE History of the VIKINGS in 50 minutes ",
+    "views": 277000,
+    "duration": 3015,
+    "url": "https://www.youtube.com/watch?v=6uefVelF9sI",
+    "neighbour_ratio": 2.45
+   },
+   {
+    "id": "wza0eDARvNM",
+    "title": "The Entire History of JERUSALEM in 53 minutes ",
+    "views": 356000,
+    "duration": 3210,
+    "url": "https://www.youtube.com/watch?v=wza0eDARvNM",
+    "neighbour_ratio": 2.43
+   },
+   {
+    "id": "ZUbUUIKtZio",
+    "title": "781 Years of MUSLIM SPAIN in 45 minutes",
+    "views": 42000,
+    "duration": 2721,
+    "url": "https://www.youtube.com/watch?v=ZUbUUIKtZio",
+    "neighbour_ratio": 2.21
+   },
+   {
+    "id": "YUBqnFXCg98",
+    "title": "The Entire Mexican-American War in 43 minutes ",
+    "views": 63000,
+    "duration": 2626,
+    "url": "https://www.youtube.com/watch?v=YUBqnFXCg98",
+    "neighbour_ratio": 2.03
+   }
+  ],
+  "videos": [
+   {
+    "id": "qfjoLxg05ZM",
+    "title": "The Entire History of the Sumerians (The First Civilization) in 51 Minutes",
+    "views": 8500,
+    "duration": 3069,
+    "url": "https://www.youtube.com/watch?v=qfjoLxg05ZM"
+   },
+   {
+    "id": "v_UzCAW9AGg",
+    "title": "The history of the Assyrian Empire (World's Most Evil Empire) in 55 Minutes",
+    "views": 23000,
+    "duration": 3319,
+    "url": "https://www.youtube.com/watch?v=v_UzCAW9AGg"
+   },
+   {
+    "id": "ZfLPVgfpgWY",
+    "title": "3025 Years of Russian Evolution in 46 minutes",
+    "views": 11000,
+    "duration": 2757,
+    "url": "https://www.youtube.com/watch?v=ZfLPVgfpgWY"
+   },
+   {
+    "id": "nylHaRDnIBY",
+    "title": "The ENTIRE History of the Pirates (Golden Age of Piracy) in 45 minutes",
+    "views": 30000,
+    "duration": 2703,
+    "url": "https://www.youtube.com/watch?v=nylHaRDnIBY"
+   },
+   {
+    "id": "ZUbUUIKtZio",
+    "title": "781 Years of MUSLIM SPAIN in 45 minutes",
+    "views": 42000,
+    "duration": 2721,
+    "url": "https://www.youtube.com/watch?v=ZUbUUIKtZio"
+   },
+   {
+    "id": "6WJX3b5dyBE",
+    "title": "The ENTIRE history of Attila and the Huns in 50 minutes",
+    "views": 18000,
+    "duration": 3008,
+    "url": "https://www.youtube.com/watch?v=6WJX3b5dyBE"
+   },
+   {
+    "id": "IvXPxdFjjzA",
+    "title": "650 Years of the Habsburgs in 45 minutes",
+    "views": 19000,
+    "duration": 2711,
+    "url": "https://www.youtube.com/watch?v=IvXPxdFjjzA"
+   },
+   {
+    "id": "rYNZ8-TMqYE",
+    "title": "116 Years of War : The Entire Hundred Year's of War in 45 minutes",
+    "views": 4700,
+    "duration": 2705,
+    "url": "https://www.youtube.com/watch?v=rYNZ8-TMqYE"
+   },
+   {
+    "id": "jIak19R3hOU",
+    "title": "The ENTIRE 2,000 Years of Christianity in 50 minutes",
+    "views": 136000,
+    "duration": 3026,
+    "url": "https://www.youtube.com/watch?v=jIak19R3hOU"
+   },
+   {
+    "id": "EmtOL8PMBB0",
+    "title": "The ENTIRE Story of Byzantine Empire in 50 Minutes",
+    "views": 19000,
+    "duration": 3026,
+    "url": "https://www.youtube.com/watch?v=EmtOL8PMBB0"
+   },
+   {
+    "id": "CSWvP5EtFuo",
+    "title": "The 200 Years of the Knights Templar in 50 Minutes",
+    "views": 14000,
+    "duration": 3013,
+    "url": "https://www.youtube.com/watch?v=CSWvP5EtFuo"
+   },
+   {
+    "id": "46vO_3kaynA",
+    "title": "The History of ROMANOVS Explained in 53 minutes",
+    "views": 7100,
+    "duration": 3195,
+    "url": "https://www.youtube.com/watch?v=46vO_3kaynA"
+   },
+   {
+    "id": "2F1BUpVMGc0",
+    "title": "The Entire history of the Inca Empire in 60 minutes",
+    "views": 14000,
+    "duration": 3603,
+    "url": "https://www.youtube.com/watch?v=2F1BUpVMGc0"
+   },
+   {
+    "id": "593v0hlnjEk",
+    "title": "The Entire History of the Maya Civilization in 50 minutes",
+    "views": 18000,
+    "duration": 3016,
+    "url": "https://www.youtube.com/watch?v=593v0hlnjEk"
+   },
+   {
+    "id": "mvIqGIixAvo",
+    "title": "The Entire History of ETHIOPIA in 55 minutes",
+    "views": 36000,
+    "duration": 3352,
+    "url": "https://www.youtube.com/watch?v=mvIqGIixAvo"
+   },
+   {
+    "id": "9P2xHwsk7hM",
+    "title": "The Entire History of London in 54 minutes",
+    "views": 11000,
+    "duration": 3292,
+    "url": "https://www.youtube.com/watch?v=9P2xHwsk7hM"
+   },
+   {
+    "id": "Hh_6rXUhngg",
+    "title": "The End of the Ottoman Empire in 52 minutes",
+    "views": 34000,
+    "duration": 3149,
+    "url": "https://www.youtube.com/watch?v=Hh_6rXUhngg"
+   },
+   {
+    "id": "gwWvgvo9_DQ",
+    "title": "The ENTIRE History of PRUSSIA in 50 minutes",
+    "views": 251000,
+    "duration": 3024,
+    "url": "https://www.youtube.com/watch?v=gwWvgvo9_DQ"
+   },
+   {
+    "id": "ubx-i1vsu38",
+    "title": "The ENTIRE History of the GERMAN Empire in 52 minutes",
+    "views": 56000,
+    "duration": 3145,
+    "url": "https://www.youtube.com/watch?v=ubx-i1vsu38"
+   },
+   {
+    "id": "oxkl8knOUgw",
+    "title": "The ENTIRE History of the Crusades in 54 minutes ",
+    "views": 416000,
+    "duration": 3269,
+    "url": "https://www.youtube.com/watch?v=oxkl8knOUgw"
+   },
+   {
+    "id": "lzMN2BVgKww",
+    "title": "The ENTIRE History of NORWAY in 50 minutes",
+    "views": 72000,
+    "duration": 3013,
+    "url": "https://www.youtube.com/watch?v=lzMN2BVgKww"
+   },
+   {
+    "id": "tIqDXqr_hNA",
+    "title": "The ENTIRE History of the Russian Empire in 49 minutes ",
+    "views": 16000,
+    "duration": 2964,
+    "url": "https://www.youtube.com/watch?v=tIqDXqr_hNA"
+   },
+   {
+    "id": "DGDJAIVlAJA",
+    "title": "The ENTIRE History of the PORTUGUESE Empire in 53 minutes",
+    "views": 73000,
+    "duration": 3210,
+    "url": "https://www.youtube.com/watch?v=DGDJAIVlAJA"
+   },
+   {
+    "id": "6uefVelF9sI",
+    "title": "The ENTIRE History of the VIKINGS in 50 minutes ",
+    "views": 277000,
+    "duration": 3015,
+    "url": "https://www.youtube.com/watch?v=6uefVelF9sI"
+   },
+   {
+    "id": "S-74wZUZdMg",
+    "title": "The ENTIRE History of  PERSIAN Empire in 58 minutes",
+    "views": 65000,
+    "duration": 3514,
+    "url": "https://www.youtube.com/watch?v=S-74wZUZdMg"
+   },
+   {
+    "id": "OsqxMaXeWDw",
+    "title": "The ENTIRE History of the Vatican in 50 minutes",
+    "views": 163000,
+    "duration": 3024,
+    "url": "https://www.youtube.com/watch?v=OsqxMaXeWDw"
+   },
+   {
+    "id": "jKqLJ8s4bCc",
+    "title": "The ENTIRE History of the British Empire in 53 minutes ",
+    "views": 180000,
+    "duration": 3232,
+    "url": "https://www.youtube.com/watch?v=jKqLJ8s4bCc"
+   },
+   {
+    "id": "wza0eDARvNM",
+    "title": "The Entire History of JERUSALEM in 53 minutes ",
+    "views": 356000,
+    "duration": 3210,
+    "url": "https://www.youtube.com/watch?v=wza0eDARvNM"
+   },
+   {
+    "id": "6_ta01Wj92I",
+    "title": "The Entire History of the ROMAN Empire in 57 minutes",
+    "views": 153000,
+    "duration": 3428,
+    "url": "https://www.youtube.com/watch?v=6_ta01Wj92I"
+   },
+   {
+    "id": "ymX5RmFMCWY",
+    "title": "The Entire History of the MONGOL Empire in 56 minutes ",
+    "views": 140000,
+    "duration": 3409,
+    "url": "https://www.youtube.com/watch?v=ymX5RmFMCWY"
+   },
+   {
+    "id": "fl9xVsRXEfk",
+    "title": "Why Korea Split Into Two Parts in 50 minutes ",
+    "views": 22000,
+    "duration": 3010,
+    "url": "https://www.youtube.com/watch?v=fl9xVsRXEfk"
+   },
+   {
+    "id": "Gt1tDaMpqhI",
+    "title": "What Happened If WW2 Have Today's World Leaders in 49 minutes ",
+    "views": 6200,
+    "duration": 2989,
+    "url": "https://www.youtube.com/watch?v=Gt1tDaMpqhI"
+   },
+   {
+    "id": "II3GGCL4VMU",
+    "title": "The Entire History of DUTCH in 39 minutes ",
+    "views": 496000,
+    "duration": 2386,
+    "url": "https://www.youtube.com/watch?v=II3GGCL4VMU"
+   },
+   {
+    "id": "7E1wOxHCBiE",
+    "title": "Could the Soviet Union REALLY Have Beaten Hitler Alone?",
+    "views": 73000,
+    "duration": 2288,
+    "url": "https://www.youtube.com/watch?v=7E1wOxHCBiE"
+   },
+   {
+    "id": "zW6uJMCq9Nw",
+    "title": "The Entire History of the SPANISH Empire in 45 minutes ",
+    "views": 118000,
+    "duration": 2722,
+    "url": "https://www.youtube.com/watch?v=zW6uJMCq9Nw"
+   },
+   {
+    "id": "YUBqnFXCg98",
+    "title": "The Entire Mexican-American War in 43 minutes ",
+    "views": 63000,
+    "duration": 2626,
+    "url": "https://www.youtube.com/watch?v=YUBqnFXCg98"
+   },
+   {
+    "id": "3WoNGoQFQeQ",
+    "title": "The ENTIRE History of Russian Revolution in 50 minutes ",
+    "views": 26000,
+    "duration": 3034,
+    "url": "https://www.youtube.com/watch?v=3WoNGoQFQeQ"
+   },
+   {
+    "id": "QhTFD_wtwW0",
+    "title": "The Worst Deal Ever Made: The Entire History of Alaska",
+    "views": 36000,
+    "duration": 2594,
+    "url": "https://www.youtube.com/watch?v=QhTFD_wtwW0"
+   },
+   {
+    "id": "TPid5f0a0G0",
+    "title": "The Entire History of North Korea in 44 minutes ",
+    "views": 31000,
+    "duration": 2673,
+    "url": "https://www.youtube.com/watch?v=TPid5f0a0G0"
+   },
+   {
+    "id": "Qnw4woGqTD0",
+    "title": "The ENTIRE Punic Wars In 56 Minutes",
+    "views": 21000,
+    "duration": 3387,
+    "url": "https://www.youtube.com/watch?v=Qnw4woGqTD0"
+   }
+  ],
+  "age_months": 1.3,
+  "outliers_2x": 9,
+  "outliers_3x": 5,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Map Empire",
+  "channel_id": "UCj-Js38v1vmAMC5Ez54DH9Q",
+  "handle": "@MapEmpirex",
+  "url": "https://www.youtube.com/channel/UCj-Js38v1vmAMC5Ez54DH9Q",
+  "videos_sampled": 20,
+  "median_views": 128000,
+  "average_views": 179600,
+  "cv": 0.98,
+  "max_views": 741000,
+  "subscribers": 6250,
+  "reach_avg_views_per_sub": 28.74,
+  "median_duration_s": 423,
+  "share_over_8min": 0.45,
+  "momentum_new10_vs_prev10": 0.28,
+  "newest_upload": "20261130",
+  "total_long_videos": 20,
+  "first_upload": null,
+  "outliers": [
+   {
+    "id": "6QJf7dAxLkQ",
+    "title": "Evolution of Indonesia 🇮🇩 2000 BC – 10000 (Map Animation)",
+    "views": 741000,
+    "duration": 316,
+    "url": "https://www.youtube.com/watch?v=6QJf7dAxLkQ",
+    "neighbour_ratio": 3.31
+   },
+   {
+    "id": "gDDACyCp2Tk",
+    "title": "Evolution of Vietnam 🇻🇳 2879 BC – 10000 (Map Animation)",
+    "views": 545000,
+    "duration": 314,
+    "url": "https://www.youtube.com/watch?v=gDDACyCp2Tk",
+    "neighbour_ratio": 2.58
+   },
+   {
+    "id": "3GZ7651foZI",
+    "title": "Evolution of Australia 🇦🇺 63,000 BC – 10000 (Map Animation)",
+    "views": 235000,
+    "duration": 704,
+    "url": "https://www.youtube.com/watch?v=3GZ7651foZI",
+    "neighbour_ratio": 2.26
+   }
+  ],
+  "videos": [
+   {
+    "id": "uDHs0rTV-DE",
+    "title": "Evolution of Russia 🇷🇺 50,000 BC – 10000 (Map Animation)",
+    "views": 13000,
+    "duration": 577,
+    "url": "https://www.youtube.com/watch?v=uDHs0rTV-DE"
+   },
+   {
+    "id": "I1sRfU4kQTw",
+    "title": "Evolution of Canada 🇨🇦 22,000 BC – 10000 (Map Animation)",
+    "views": 13000,
+    "duration": 731,
+    "url": "https://www.youtube.com/watch?v=I1sRfU4kQTw"
+   },
+   {
+    "id": "BUd3nWqf2fM",
+    "title": "Evolution of Germany 🇩🇪 600,000 BC – 10000 (Map Animation)",
+    "views": 55000,
+    "duration": 753,
+    "url": "https://www.youtube.com/watch?v=BUd3nWqf2fM"
+   },
+   {
+    "id": "3jFOxgNonkw",
+    "title": "Evolution of Turkey 🇹🇷 9600 BC – 10000 (Map Animation)",
+    "views": 58000,
+    "duration": 518,
+    "url": "https://www.youtube.com/watch?v=3jFOxgNonkw"
+   },
+   {
+    "id": "aalrXszb7I0",
+    "title": "Evolution of Lebanon 🇱🇧 40,000 BC – 10000 (Map Animation)",
+    "views": 26000,
+    "duration": 675,
+    "url": "https://www.youtube.com/watch?v=aalrXszb7I0"
+   },
+   {
+    "id": "PrCEcALlBfE",
+    "title": "Evolution of Algeria 🇩🇿 2,400,000 BC – 10000 (Map Animation)",
+    "views": 119000,
+    "duration": 621,
+    "url": "https://www.youtube.com/watch?v=PrCEcALlBfE"
+   },
+   {
+    "id": "3GZ7651foZI",
+    "title": "Evolution of Australia 🇦🇺 63,000 BC – 10000 (Map Animation)",
+    "views": 235000,
+    "duration": 704,
+    "url": "https://www.youtube.com/watch?v=3GZ7651foZI"
+   },
+   {
+    "id": "8Bg3ZvEq_-I",
+    "title": "Evolution of the USA 🇺🇸 21,000 BC – 10000 (Map Animation)",
+    "views": 176000,
+    "duration": 592,
+    "url": "https://www.youtube.com/watch?v=8Bg3ZvEq_-I"
+   },
+   {
+    "id": "ALGgFVkACGQ",
+    "title": "Evolution of Brazil 🇧🇷 12,000 BC – 10000 (Map Animation)",
+    "views": 151000,
+    "duration": 491,
+    "url": "https://www.youtube.com/watch?v=ALGgFVkACGQ"
+   },
+   {
+    "id": "fOtAxG_hdtw",
+    "title": "Evolution of Japan 🇯🇵 14,000 BC – 10000 (Map Animation)",
+    "views": 62000,
+    "duration": 360,
+    "url": "https://www.youtube.com/watch?v=fOtAxG_hdtw"
+   },
+   {
+    "id": "_S32u-60Dbw",
+    "title": "Evolution of China 🇨🇳 7000 BC – 10000 (Map Animation)",
+    "views": 89000,
+    "duration": 380,
+    "url": "https://www.youtube.com/watch?v=_S32u-60Dbw"
+   },
+   {
+    "id": "HHULFYKlqqU",
+    "title": "Evolution of Morocco 🇲🇦 300,000 BC – 10000 (Map Animation)",
+    "views": 198000,
+    "duration": 327,
+    "url": "https://www.youtube.com/watch?v=HHULFYKlqqU"
+   },
+   {
+    "id": "ZqwwhRWSONw",
+    "title": "Evolution of the Philippines 🇵🇭 2000 BC – 10000 (Map Animation)",
+    "views": 224000,
+    "duration": 341,
+    "url": "https://www.youtube.com/watch?v=ZqwwhRWSONw"
+   },
+   {
+    "id": "WUBR9sWhmSo",
+    "title": "Evolution of South Korea 8000 BC – 10000 (Map Animation)",
+    "views": 232000,
+    "duration": 370,
+    "url": "https://www.youtube.com/watch?v=WUBR9sWhmSo"
+   },
+   {
+    "id": "fCasO_vn2wY",
+    "title": "Evolution of Thailand 9000 BC – 10000 (Map Animation)",
+    "views": 137000,
+    "duration": 333,
+    "url": "https://www.youtube.com/watch?v=fCasO_vn2wY"
+   },
+   {
+    "id": "sST_wZrZgDc",
+    "title": "Evolution of Malaysia 🇲🇾 40,000 BC – 10000 (Map Animation)",
+    "views": 119000,
+    "duration": 331,
+    "url": "https://www.youtube.com/watch?v=sST_wZrZgDc"
+   },
+   {
+    "id": "gDDACyCp2Tk",
+    "title": "Evolution of Vietnam 🇻🇳 2879 BC – 10000 (Map Animation)",
+    "views": 545000,
+    "duration": 314,
+    "url": "https://www.youtube.com/watch?v=gDDACyCp2Tk"
+   },
+   {
+    "id": "6QJf7dAxLkQ",
+    "title": "Evolution of Indonesia 🇮🇩 2000 BC – 10000 (Map Animation)",
+    "views": 741000,
+    "duration": 316,
+    "url": "https://www.youtube.com/watch?v=6QJf7dAxLkQ"
+   },
+   {
+    "id": "9uG0fOU0mmU",
+    "title": "Evolution of India 🇮🇳 3000 BC – 2025  (Map Animation)",
+    "views": 308000,
+    "duration": 234,
+    "url": "https://www.youtube.com/watch?v=9uG0fOU0mmU"
+   },
+   {
+    "id": "_yI7mrKwZBE",
+    "title": "Evolution of Mongolia 1300 BC – 10,000 AD 🇲🇳 (Map Animation)",
+    "views": 91000,
+    "duration": 466,
+    "url": "https://www.youtube.com/watch?v=_yI7mrKwZBE"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 3,
+  "outliers_3x": 1,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Genius History",
+  "channel_id": "UC-q0RDBWjYlYA2KkPzq0WSQ",
+  "handle": "@genius_history01",
+  "url": "https://www.youtube.com/channel/UC-q0RDBWjYlYA2KkPzq0WSQ",
+  "videos_sampled": 18,
+  "median_views": 57000,
+  "average_views": 159966,
+  "cv": 1.49,
+  "max_views": 1000000,
+  "subscribers": 49400,
+  "reach_avg_views_per_sub": 3.24,
+  "median_duration_s": 909,
+  "share_over_8min": 0.95,
+  "newest_upload": "20261125",
+  "total_long_videos": 22,
+  "first_upload": "20260615",
+  "outliers": [
+   {
+    "id": "XO1-4FH1X1I",
+    "title": "The ENTIRE History of Iran in 11 Minutes",
+    "views": 1000000,
+    "duration": 658,
+    "url": "https://www.youtube.com/watch?v=XO1-4FH1X1I",
+    "neighbour_ratio": 12.2
+   },
+   {
+    "id": "wrPmVXTr91s",
+    "title": "The ENTIRE History of Germany in 21 Minutes",
+    "views": 363000,
+    "duration": 1243,
+    "url": "https://www.youtube.com/watch?v=wrPmVXTr91s",
+    "neighbour_ratio": 6.37
+   },
+   {
+    "id": "vfUeKc8MSiA",
+    "title": "How a Desert Railroad Stop Became Las Vegas",
+    "views": 245000,
+    "duration": 751,
+    "url": "https://www.youtube.com/watch?v=vfUeKc8MSiA",
+    "neighbour_ratio": 2.69
+   },
+   {
+    "id": "kHCamT4zfH4",
+    "title": "How One City Became an Empire — and Why It Fell (History of Rome)",
+    "views": 422000,
+    "duration": 733,
+    "url": "https://www.youtube.com/watch?v=kHCamT4zfH4",
+    "neighbour_ratio": 2.67
+   },
+   {
+    "id": "vZE_ipeSozs",
+    "title": "65,000 Years, One Prison Colony, One Nation: The Story of Australia",
+    "views": 158000,
+    "duration": 1215,
+    "url": "https://www.youtube.com/watch?v=vZE_ipeSozs",
+    "neighbour_ratio": 2.51
+   },
+   {
+    "id": "cqGJ5ZRLAvs",
+    "title": "How a Small Island Ended Up Ruling a Quarter of the World",
+    "views": 246000,
+    "duration": 613,
+    "url": "https://www.youtube.com/watch?v=cqGJ5ZRLAvs",
+    "neighbour_ratio": 2.46
+   }
+  ],
+  "videos": [
+   {
+    "id": "WlVWhkYNA9w",
+    "title": "How Spain Conquered Half the World — and Lost It All (History of Spain)",
+    "views": null,
+    "duration": 1196,
+    "url": "https://www.youtube.com/watch?v=WlVWhkYNA9w"
+   },
+   {
+    "id": "L8hoKDQU6z4",
+    "title": "How One Family Turned North Korea Into a Kingdom (History of North Korea)",
+    "views": 7900,
+    "duration": 1068,
+    "url": "https://www.youtube.com/watch?v=L8hoKDQU6z4"
+   },
+   {
+    "id": "xxTIKfAQLFo",
+    "title": "The ENTIRE History of France in 21 Minutes",
+    "views": 39000,
+    "duration": 1271,
+    "url": "https://www.youtube.com/watch?v=xxTIKfAQLFo"
+   },
+   {
+    "id": "q1v1xmBYUOA",
+    "title": "From Rurik to Putin: How Russia Became the World's Largest Country",
+    "views": 16000,
+    "duration": 1382,
+    "url": "https://www.youtube.com/watch?v=q1v1xmBYUOA"
+   },
+   {
+    "id": "T8sleVt6CTA",
+    "title": "From Viking Raiders to One of the Happiest Countries on Earth (History of Denmark)",
+    "views": 51000,
+    "duration": 1210,
+    "url": "https://www.youtube.com/watch?v=T8sleVt6CTA"
+   },
+   {
+    "id": "eiayaNJk9lc",
+    "title": "How Mountain Farmers Built the World's Most Neutral Country",
+    "views": 63000,
+    "duration": 1253,
+    "url": "https://www.youtube.com/watch?v=eiayaNJk9lc"
+   },
+   {
+    "id": "HoFNlSOsTrA",
+    "title": "After Rome, Italy Stayed Divided for 1,400 Years. Here's How It United",
+    "views": 51000,
+    "duration": 1346,
+    "url": "https://www.youtube.com/watch?v=HoFNlSOsTrA"
+   },
+   {
+    "id": "wrPmVXTr91s",
+    "title": "The ENTIRE History of Germany in 21 Minutes",
+    "views": 363000,
+    "duration": 1243,
+    "url": "https://www.youtube.com/watch?v=wrPmVXTr91s"
+   },
+   {
+    "id": "vZE_ipeSozs",
+    "title": "65,000 Years, One Prison Colony, One Nation: The Story of Australia",
+    "views": 158000,
+    "duration": 1215,
+    "url": "https://www.youtube.com/watch?v=vZE_ipeSozs"
+   },
+   {
+    "id": "ecnCTOzIivE",
+    "title": "The ENTIRE History of Japan in 20 Minutes",
+    "views": null,
+    "duration": 1217,
+    "url": "https://www.youtube.com/watch?v=ecnCTOzIivE"
+   },
+   {
+    "id": "tn2ehtuk1Gk",
+    "title": "How 13 Colonies Became the Most Powerful Nation on Earth",
+    "views": null,
+    "duration": 731,
+    "url": "https://www.youtube.com/watch?v=tn2ehtuk1Gk"
+   },
+   {
+    "id": "Fbz4QYZ5XrI",
+    "title": "The ENTIRE History of China in 20 Minutes",
+    "views": null,
+    "duration": 1212,
+    "url": "https://www.youtube.com/watch?v=Fbz4QYZ5XrI"
+   },
+   {
+    "id": "BkOtJwis7vg",
+    "title": "From Ancient Kingdoms to a Modern State: The History of Israel",
+    "views": 82000,
+    "duration": 742,
+    "url": "https://www.youtube.com/watch?v=BkOtJwis7vg"
+   },
+   {
+    "id": "kHCamT4zfH4",
+    "title": "How One City Became an Empire — and Why It Fell (History of Rome)",
+    "views": 422000,
+    "duration": 733,
+    "url": "https://www.youtube.com/watch?v=kHCamT4zfH4"
+   },
+   {
+    "id": "cqGJ5ZRLAvs",
+    "title": "How a Small Island Ended Up Ruling a Quarter of the World",
+    "views": 246000,
+    "duration": 613,
+    "url": "https://www.youtube.com/watch?v=cqGJ5ZRLAvs"
+   },
+   {
+    "id": "vfUeKc8MSiA",
+    "title": "How a Desert Railroad Stop Became Las Vegas",
+    "views": 245000,
+    "duration": 751,
+    "url": "https://www.youtube.com/watch?v=vfUeKc8MSiA"
+   },
+   {
+    "id": "6-tlQ0ym7UE",
+    "title": "Cape Verde: The Empty Atlantic Islands That Became a Nation",
+    "views": 100000,
+    "duration": 449,
+    "url": "https://www.youtube.com/watch?v=6-tlQ0ym7UE"
+   },
+   {
+    "id": "XO1-4FH1X1I",
+    "title": "The ENTIRE History of Iran in 11 Minutes",
+    "views": 1000000,
+    "duration": 658,
+    "url": "https://www.youtube.com/watch?v=XO1-4FH1X1I"
+   },
+   {
+    "id": "p000f2w5xSA",
+    "title": "How 5,000 Spartans BRUTALLY Avenged the 300",
+    "views": 13000,
+    "duration": 666,
+    "url": "https://www.youtube.com/watch?v=p000f2w5xSA"
+   },
+   {
+    "id": "279aqcCGBpI",
+    "title": "How Did Ancient Humans Manage Relationships?",
+    "views": 6200,
+    "duration": 521,
+    "url": "https://www.youtube.com/watch?v=279aqcCGBpI"
+   },
+   {
+    "id": "gT_b6RkSPUI",
+    "title": "How Drugs Shaped Human History",
+    "views": 7600,
+    "duration": 543,
+    "url": "https://www.youtube.com/watch?v=gT_b6RkSPUI"
+   },
+   {
+    "id": "guBzFxCYFVg",
+    "title": "The Genius Trap That Changed Warfare Forever",
+    "views": 8700,
+    "duration": 616,
+    "url": "https://www.youtube.com/watch?v=guBzFxCYFVg"
+   }
+  ],
+  "age_months": 5.5,
+  "outliers_2x": 6,
+  "outliers_3x": 2,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Artificial History",
+  "channel_id": "UCxxQCWT4ARmN8IWZYR_LZRg",
+  "handle": "@ArtificialHistory-f5r",
+  "url": "https://www.youtube.com/channel/UCxxQCWT4ARmN8IWZYR_LZRg",
+  "videos_sampled": 13,
+  "median_views": 7100,
+  "average_views": 17014,
+  "cv": 1.52,
+  "max_views": 88000,
+  "subscribers": 3160,
+  "reach_avg_views_per_sub": 5.38,
+  "median_duration_s": 679,
+  "share_over_8min": 0.85,
+  "newest_upload": "20261103",
+  "total_long_videos": 13,
+  "first_upload": "20260103",
+  "outliers": [
+   {
+    "id": "jdG47zSHn94",
+    "title": "भारत में राष्ट्रवाद |  Class 10th | Part 01 | Ai Animated |Artificial History ",
+    "views": 88000,
+    "duration": 352,
+    "url": "https://www.youtube.com/watch?v=jdG47zSHn94",
+    "neighbour_ratio": 12.39
+   },
+   {
+    "id": "3M0MHxww4AU",
+    "title": "Rise of Nationalism in Europe | AI Movie | Part 01 Class 10th | Artificial History",
+    "views": 61000,
+    "duration": 540,
+    "url": "https://www.youtube.com/watch?v=3M0MHxww4AU",
+    "neighbour_ratio": 6.22
+   },
+   {
+    "id": "0KaIY6SKBcI",
+    "title": "Nationalism in India | Part 01 | Class 10 History | AI Animated History | ARTIFICIAL HISTORY",
+    "views": 16000,
+    "duration": 708,
+    "url": "https://www.youtube.com/watch?v=0KaIY6SKBcI",
+    "neighbour_ratio": 2.78
+   },
+   {
+    "id": "VhC8p7QuSfg",
+    "title": "Nationalism in Europe | AI Animated | Chapter 01 Full Video | Artificial History |",
+    "views": 4400,
+    "duration": 1672,
+    "url": "https://www.youtube.com/watch?v=VhC8p7QuSfg",
+    "neighbour_ratio": 2.44
+   }
+  ],
+  "videos": [
+   {
+    "id": "A09TPRH2e3o",
+    "title": "Nationalism in India | Class 10th | Part 03 | AI Animated | Artificial History",
+    "views": 1600,
+    "duration": 1055,
+    "url": "https://www.youtube.com/watch?v=A09TPRH2e3o"
+   },
+   {
+    "id": "upWnGE2x6v8",
+    "title": "Nationalism in India | Class 10th | Part 02 | Ai Animated | Artificial History",
+    "views": 8900,
+    "duration": 669,
+    "url": "https://www.youtube.com/watch?v=upWnGE2x6v8"
+   },
+   {
+    "id": "ppFXdLTislY",
+    "title": "बिहार का इतिहास 🤯 || History of Bihar || Ai Cenemetic Documentry | Artificial History ",
+    "views": 506,
+    "duration": 1076,
+    "url": "https://www.youtube.com/watch?v=ppFXdLTislY"
+   },
+   {
+    "id": "VhC8p7QuSfg",
+    "title": "Nationalism in Europe | AI Animated | Chapter 01 Full Video | Artificial History |",
+    "views": 4400,
+    "duration": 1672,
+    "url": "https://www.youtube.com/watch?v=VhC8p7QuSfg"
+   },
+   {
+    "id": "ZW-J_TVKkPA",
+    "title": "APJ Abdul Kalam Biography in Hindi | Missile Man of India | The Story of a Dreamer",
+    "views": 1800,
+    "duration": 679,
+    "url": "https://www.youtube.com/watch?v=ZW-J_TVKkPA"
+   },
+   {
+    "id": "NjuQewzjgWY",
+    "title": "ताजमहल कैसे बना | क्या शाहजहाँ ने कारीगरों के हाथ कटवा दिए थे? | Black Taj Mahal का सच | Ai Animated",
+    "views": 422,
+    "duration": 786,
+    "url": "https://www.youtube.com/watch?v=NjuQewzjgWY"
+   },
+   {
+    "id": "0KaIY6SKBcI",
+    "title": "Nationalism in India | Part 01 | Class 10 History | AI Animated History | ARTIFICIAL HISTORY",
+    "views": 16000,
+    "duration": 708,
+    "url": "https://www.youtube.com/watch?v=0KaIY6SKBcI"
+   },
+   {
+    "id": "vW8Di4P7l5g",
+    "title": "Next Pandemic? 😱 | Hantavirus Cruise ShipMystery |Al Animated Documentry Video",
+    "views": 657,
+    "duration": 365,
+    "url": "https://www.youtube.com/watch?v=vW8Di4P7l5g"
+   },
+   {
+    "id": "jdG47zSHn94",
+    "title": "भारत में राष्ट्रवाद |  Class 10th | Part 01 | Ai Animated |Artificial History ",
+    "views": 88000,
+    "duration": 352,
+    "url": "https://www.youtube.com/watch?v=jdG47zSHn94"
+   },
+   {
+    "id": "0Lhf0zwDCxM",
+    "title": "The Revolt of 1857 | India's First War of Independence | AI Animated | Artificial History",
+    "views": 7100,
+    "duration": 483,
+    "url": "https://www.youtube.com/watch?v=0Lhf0zwDCxM"
+   },
+   {
+    "id": "qrnGqTeZvXo",
+    "title": "EUROPE MEIN RASHTRAWAD | Part 03 | CLASS  10th | Full Cenemetic Story in hindi | Artificial History",
+    "views": 9800,
+    "duration": 789,
+    "url": "https://www.youtube.com/watch?v=qrnGqTeZvXo"
+   },
+   {
+    "id": "-PApKN_1D_I",
+    "title": "EUROPE MEIN RASHTRAWAD | Ai Movie | Part 02 CLASS 10th | Artificial History ",
+    "views": 21000,
+    "duration": 505,
+    "url": "https://www.youtube.com/watch?v=-PApKN_1D_I"
+   },
+   {
+    "id": "3M0MHxww4AU",
+    "title": "Rise of Nationalism in Europe | AI Movie | Part 01 Class 10th | Artificial History",
+    "views": 61000,
+    "duration": 540,
+    "url": "https://www.youtube.com/watch?v=3M0MHxww4AU"
+   }
+  ],
+  "age_months": 10.9,
+  "outliers_2x": 4,
+  "outliers_3x": 2,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ }
+]

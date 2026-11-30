@@ -1,0 +1,1999 @@
+[
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Nobody Gets In",
+  "channel_id": "UCZDmrAO-bnBxU4_LiH40CjA",
+  "handle": "@NobodyGetsIn",
+  "url": "https://www.youtube.com/channel/UCZDmrAO-bnBxU4_LiH40CjA",
+  "videos_sampled": 31,
+  "median_views": 161000,
+  "average_views": 425096,
+  "cv": 2.25,
+  "max_views": 4900000,
+  "subscribers": 74400,
+  "reach_avg_views_per_sub": 5.71,
+  "median_duration_s": 569,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.18,
+  "newest_upload": "20261128",
+  "total_long_videos": 31,
+  "first_upload": "20261013",
+  "outliers": [
+   {
+    "id": "oXj7bWgRX_I",
+    "title": "Zombie Outbreak: 30 Days Locked Inside a Supermarket",
+    "views": 4900000,
+    "duration": 641,
+    "url": "https://www.youtube.com/watch?v=oXj7bWgRX_I",
+    "neighbour_ratio": 18.15
+   },
+   {
+    "id": "2XYr2AEHDGI",
+    "title": "Stay in Your Room, Room 214 (School, Part 1)",
+    "views": 2800000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=2XYr2AEHDGI",
+    "neighbour_ratio": 5.61
+   },
+   {
+    "id": "gy7rFxu1UdQ",
+    "title": "There's a Secret Bunker Behind This Hotel Wall (Zombie Outbreak)",
+    "views": 225000,
+    "duration": 2725,
+    "url": "https://www.youtube.com/watch?v=gy7rFxu1UdQ",
+    "neighbour_ratio": 3.0
+   },
+   {
+    "id": "7V9Is3ng5do",
+    "title": "I'm the Principal Now, and the Bell Must Stay On (School, Part 2)",
+    "views": 789000,
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=7V9Is3ng5do",
+    "neighbour_ratio": 2.58
+   },
+   {
+    "id": "3N7ScfT7hn0",
+    "title": "My Dead Boss Still Clocks In Every Night (Supermarket, Part 2)",
+    "views": 728000,
+    "duration": 491,
+    "url": "https://www.youtube.com/watch?v=3N7ScfT7hn0",
+    "neighbour_ratio": 2.38
+   },
+   {
+    "id": "EZYKdWh6u7Q",
+    "title": "I Left Her on the Roof (School, Part 4)",
+    "views": 292000,
+    "duration": 569,
+    "url": "https://www.youtube.com/watch?v=EZYKdWh6u7Q",
+    "neighbour_ratio": 2.19
+   },
+   {
+    "id": "oy8RuvHQ-00",
+    "title": "Back to Detention, With My Mom (School, Part 3)",
+    "views": 461000,
+    "duration": 527,
+    "url": "https://www.youtube.com/watch?v=oy8RuvHQ-00",
+    "neighbour_ratio": 2.1
+   }
+  ],
+  "videos": [
+   {
+    "id": "spYLE4xZ7xg",
+    "title": "I Spent 30 Days in a Zombie School Library With My Crush",
+    "views": 10000,
+    "duration": 505,
+    "url": "https://www.youtube.com/watch?v=spYLE4xZ7xg"
+   },
+   {
+    "id": "NzZ3SJeKHHs",
+    "title": "Zombie Outbreak: What If Zombies Stopped Your Ferris Wheel 63 Feet Up?",
+    "views": 13000,
+    "duration": 637,
+    "url": "https://www.youtube.com/watch?v=NzZ3SJeKHHs"
+   },
+   {
+    "id": "eUX2NMngCaw",
+    "title": "The Night Shift That Lasted 365 Days (Supermarket, Part 7)",
+    "views": 28000,
+    "duration": 2810,
+    "url": "https://www.youtube.com/watch?v=eUX2NMngCaw"
+   },
+   {
+    "id": "uYCjIi29NDU",
+    "title": "Why I Really Had Detention That Day (School, Part 6)",
+    "views": 45000,
+    "duration": 680,
+    "url": "https://www.youtube.com/watch?v=uYCjIi29NDU"
+   },
+   {
+    "id": "oLrfbQw-_5Q",
+    "title": "438 Zombies Are Watching Me Play Video Games",
+    "views": 25000,
+    "duration": 796,
+    "url": "https://www.youtube.com/watch?v=oLrfbQw-_5Q"
+   },
+   {
+    "id": "Uz_h5a7zBkU",
+    "title": "I Lived Inside a Tank for 100 Days",
+    "views": 25000,
+    "duration": 903,
+    "url": "https://www.youtube.com/watch?v=Uz_h5a7zBkU"
+   },
+   {
+    "id": "1F5fPejcd50",
+    "title": "The Dead Don't Need Air. Down Here, We Do.",
+    "views": 33000,
+    "duration": 780,
+    "url": "https://www.youtube.com/watch?v=1F5fPejcd50"
+   },
+   {
+    "id": "n82BR71YAi0",
+    "title": "He Lived on the Other Side of Our Wall for 98 Nights (Supermarket, Part 6)",
+    "views": 57000,
+    "duration": 587,
+    "url": "https://www.youtube.com/watch?v=n82BR71YAi0"
+   },
+   {
+    "id": "8hAIBHg00Ic",
+    "title": "How a 17-Year-Old Survived 11 Days Alone in the Amazon",
+    "views": 33000,
+    "duration": 499,
+    "url": "https://www.youtube.com/watch?v=8hAIBHg00Ic"
+   },
+   {
+    "id": "E9mHs9GX_lg",
+    "title": "The Ice Cream Truck Still Comes Every Night. Don't Go Outside.",
+    "views": 61000,
+    "duration": 705,
+    "url": "https://www.youtube.com/watch?v=E9mHs9GX_lg"
+   },
+   {
+    "id": "gy7rFxu1UdQ",
+    "title": "There's a Secret Bunker Behind This Hotel Wall (Zombie Outbreak)",
+    "views": 225000,
+    "duration": 2725,
+    "url": "https://www.youtube.com/watch?v=gy7rFxu1UdQ"
+   },
+   {
+    "id": "Ti88SdDOeNU",
+    "title": "Somebody Is Ringing the School Bell (School, Part 5)",
+    "views": 161000,
+    "duration": 747,
+    "url": "https://www.youtube.com/watch?v=Ti88SdDOeNU"
+   },
+   {
+    "id": "FvrvkE2JxPo",
+    "title": "Nobody Alive Is Driving My Train (Zombie Outbreak)",
+    "views": 100000,
+    "duration": 753,
+    "url": "https://www.youtube.com/watch?v=FvrvkE2JxPo"
+   },
+   {
+    "id": "Rn_6N92pl1Q",
+    "title": "Every Passenger on Flight 212 Is Dead. My Seat Is Empty.",
+    "views": 106000,
+    "duration": 1854,
+    "url": "https://www.youtube.com/watch?v=Rn_6N92pl1Q"
+   },
+   {
+    "id": "m8EQmVv7mwA",
+    "title": "My Dead Boss Just Knocked Back (Supermarket, Part 5)",
+    "views": 172000,
+    "duration": 759,
+    "url": "https://www.youtube.com/watch?v=m8EQmVv7mwA"
+   },
+   {
+    "id": "ZdsOhI0QSws",
+    "title": "Quarantined at Sea: Why Nobody Jumps Off This Ship",
+    "views": 89000,
+    "duration": 536,
+    "url": "https://www.youtube.com/watch?v=ZdsOhI0QSws"
+   },
+   {
+    "id": "EZYKdWh6u7Q",
+    "title": "I Left Her on the Roof (School, Part 4)",
+    "views": 292000,
+    "duration": 569,
+    "url": "https://www.youtube.com/watch?v=EZYKdWh6u7Q"
+   },
+   {
+    "id": "8YAIXmz46Q0",
+    "title": "He Thinks I Killed His Mom (Supermarket, Part 4)",
+    "views": 217000,
+    "duration": 553,
+    "url": "https://www.youtube.com/watch?v=8YAIXmz46Q0"
+   },
+   {
+    "id": "AVAtwkj14_o",
+    "title": "Never Let the Tiger See Your Back: Trapped in a Zoo",
+    "views": 101000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=AVAtwkj14_o"
+   },
+   {
+    "id": "oy8RuvHQ-00",
+    "title": "Back to Detention, With My Mom (School, Part 3)",
+    "views": 461000,
+    "duration": 527,
+    "url": "https://www.youtube.com/watch?v=oy8RuvHQ-00"
+   },
+   {
+    "id": "qSKZhRC4NZw",
+    "title": "Someone in That Crowd Is Still Breathing (Supermarket, Part 3)",
+    "views": 341000,
+    "duration": 530,
+    "url": "https://www.youtube.com/watch?v=qSKZhRC4NZw"
+   },
+   {
+    "id": "bV1k8TYArck",
+    "title": "They’re Waiting for the Lake to Freeze",
+    "views": 98000,
+    "duration": 529,
+    "url": "https://www.youtube.com/watch?v=bV1k8TYArck"
+   },
+   {
+    "id": "xzFiBfBKkdw",
+    "title": "Three Blinks Means Goodnight. Someone on the Ridge Blinked Back.",
+    "views": 357000,
+    "duration": 683,
+    "url": "https://www.youtube.com/watch?v=xzFiBfBKkdw"
+   },
+   {
+    "id": "swYdwEd5q_o",
+    "title": "Home Alone on Halloween: That Isn't Face Paint",
+    "views": 222000,
+    "duration": 499,
+    "url": "https://www.youtube.com/watch?v=swYdwEd5q_o"
+   },
+   {
+    "id": "7V9Is3ng5do",
+    "title": "I'm the Principal Now, and the Bell Must Stay On (School, Part 2)",
+    "views": 789000,
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=7V9Is3ng5do"
+   },
+   {
+    "id": "3N7ScfT7hn0",
+    "title": "My Dead Boss Still Clocks In Every Night (Supermarket, Part 2)",
+    "views": 728000,
+    "duration": 491,
+    "url": "https://www.youtube.com/watch?v=3N7ScfT7hn0"
+   },
+   {
+    "id": "1W8JVvIQH90",
+    "title": "I Woke Up With DON'T RUN Written on My Cast",
+    "views": 177000,
+    "duration": 511,
+    "url": "https://www.youtube.com/watch?v=1W8JVvIQH90"
+   },
+   {
+    "id": "rVbGyDN0ee4",
+    "title": "I Slept Through a Zombie Movie and Woke Up Inside One",
+    "views": 270000,
+    "duration": 494,
+    "url": "https://www.youtube.com/watch?v=rVbGyDN0ee4"
+   },
+   {
+    "id": "foY1VjVnz88",
+    "title": "Forty Keys, One Lever, and Thirty Men Who Want Out",
+    "views": 242000,
+    "duration": 487,
+    "url": "https://www.youtube.com/watch?v=foY1VjVnz88"
+   },
+   {
+    "id": "2XYr2AEHDGI",
+    "title": "Stay in Your Room, Room 214 (School, Part 1)",
+    "views": 2800000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=2XYr2AEHDGI"
+   },
+   {
+    "id": "oXj7bWgRX_I",
+    "title": "Zombie Outbreak: 30 Days Locked Inside a Supermarket",
+    "views": 4900000,
+    "duration": 641,
+    "url": "https://www.youtube.com/watch?v=oXj7bWgRX_I"
+   }
+  ],
+  "age_months": 1.6,
+  "outliers_2x": 7,
+  "outliers_3x": 3,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Beanie Survives",
+  "channel_id": "UCGj5HppBXUUFZ7CoyNUNu2Q",
+  "handle": "@BeanieSurvives",
+  "url": "https://www.youtube.com/channel/UCGj5HppBXUUFZ7CoyNUNu2Q",
+  "videos_sampled": 25,
+  "median_views": 143000,
+  "average_views": 348040,
+  "cv": 1.74,
+  "max_views": 3000000,
+  "subscribers": 114000,
+  "reach_avg_views_per_sub": 3.05,
+  "median_duration_s": 603,
+  "share_over_8min": 0.92,
+  "momentum_new10_vs_prev10": 0.42,
+  "newest_upload": "20261127",
+  "total_long_videos": 25,
+  "first_upload": null,
+  "outliers": [
+   {
+    "id": "1AF04-V4Yao",
+    "title": "Zombie Outbreak: 30 Days Trapped On The 30th Floor | S1E1",
+    "views": 3000000,
+    "duration": 492,
+    "url": "https://www.youtube.com/watch?v=1AF04-V4Yao",
+    "neighbour_ratio": 4.52
+   },
+   {
+    "id": "Wxe-AE8RfyY",
+    "title": "Zombie Outbreak: The Basement Is Filling With The Dead | S1E4",
+    "views": 664000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=Wxe-AE8RfyY",
+    "neighbour_ratio": 2.5
+   },
+   {
+    "id": "pLskOS1GddU",
+    "title": "Zombie Outbreak: You Got Them Out (Day 121) | S1E5",
+    "views": 551000,
+    "duration": 624,
+    "url": "https://www.youtube.com/watch?v=pLskOS1GddU",
+    "neighbour_ratio": 2.25
+   },
+   {
+    "id": "LmM7TLWBWok",
+    "title": "Zombie Outbreak: Leaving The Tower On Day 90 | S1E3",
+    "views": 915000,
+    "duration": 603,
+    "url": "https://www.youtube.com/watch?v=LmM7TLWBWok",
+    "neighbour_ratio": 2.24
+   }
+  ],
+  "videos": [
+   {
+    "id": "_di9fZc5gWM",
+    "title": "Everyone in Our Box Was Dead in 5 Days. Except Me | S2E5",
+    "views": 35000,
+    "duration": 1174,
+    "url": "https://www.youtube.com/watch?v=_di9fZc5gWM"
+   },
+   {
+    "id": "xa1pd8IbH-0",
+    "title": "We Crossed the Gully and the Mountain Came Down | S2E4",
+    "views": 41000,
+    "duration": 787,
+    "url": "https://www.youtube.com/watch?v=xa1pd8IbH-0"
+   },
+   {
+    "id": "yqROXAyCguw",
+    "title": "Every Face in the Tunnel Turned Toward Us | S2E3",
+    "views": 51000,
+    "duration": 1024,
+    "url": "https://www.youtube.com/watch?v=yqROXAyCguw"
+   },
+   {
+    "id": "bdLDmvODI4o",
+    "title": "The Dead Man's Box Said \"Did Not Turn\" | S2E2",
+    "views": 61000,
+    "duration": 766,
+    "url": "https://www.youtube.com/watch?v=bdLDmvODI4o"
+   },
+   {
+    "id": "TLFsoZqpJGE",
+    "title": "41 Went Up the Mountain. One Came Down. (Day 233)",
+    "views": 71000,
+    "duration": 868,
+    "url": "https://www.youtube.com/watch?v=TLFsoZqpJGE"
+   },
+   {
+    "id": "QXLZFhJamEQ",
+    "title": "The Mountain | Zombie Outbreak Season 2 Trailer",
+    "views": 51000,
+    "duration": 58,
+    "url": "https://www.youtube.com/watch?v=QXLZFhJamEQ"
+   },
+   {
+    "id": "fnBQn3oieq8",
+    "title": "Nobody Answered His Radio for 222 Days | Zombie Outbreak Season Finale | S1E14",
+    "views": 142000,
+    "duration": 2753,
+    "url": "https://www.youtube.com/watch?v=fnBQn3oieq8"
+   },
+   {
+    "id": "bUFLy-Dj4eA",
+    "title": "Her Mother Was Still Walking. She Had 10 Minutes | Zombie Outbreak | S1E13",
+    "views": 94000,
+    "duration": 927,
+    "url": "https://www.youtube.com/watch?v=bUFLy-Dj4eA"
+   },
+   {
+    "id": "R8brMfjPRS4",
+    "title": "She Waited 152 Days | Zombie Outbreak | S1E12",
+    "views": 100000,
+    "duration": 986,
+    "url": "https://www.youtube.com/watch?v=R8brMfjPRS4"
+   },
+   {
+    "id": "6-BJ8mHaniY",
+    "title": "Zombie Outbreak: 30 Days On A Road Full Of The Dead (Day 192) | S1E11",
+    "views": 108000,
+    "duration": 714,
+    "url": "https://www.youtube.com/watch?v=6-BJ8mHaniY"
+   },
+   {
+    "id": "-QKYKD62QCE",
+    "title": "Zombie Outbreak: Paint on the Bank Roof (Day 162) | S1E10",
+    "views": 162000,
+    "duration": 570,
+    "url": "https://www.youtube.com/watch?v=-QKYKD62QCE"
+   },
+   {
+    "id": "WGLKXOAue3o",
+    "title": "Zombie Outbreak: The Hill (Day 158) | S1E9",
+    "views": 124000,
+    "duration": 576,
+    "url": "https://www.youtube.com/watch?v=WGLKXOAue3o"
+   },
+   {
+    "id": "RxSdKqOfexs",
+    "title": "Zombie Outbreak: 30 Days Holding A Radio Station | S1E8",
+    "views": 143000,
+    "duration": 578,
+    "url": "https://www.youtube.com/watch?v=RxSdKqOfexs"
+   },
+   {
+    "id": "By2HT_VQRAE",
+    "title": "Zombie Outbreak: Chained On A Stadium Roof Above The Dead | S1E7",
+    "views": 185000,
+    "duration": 574,
+    "url": "https://www.youtube.com/watch?v=By2HT_VQRAE"
+   },
+   {
+    "id": "wPFzZOO4qEw",
+    "title": "Zombie Outbreak: What Was Left Behind (Day 121) | S1E6",
+    "views": 189000,
+    "duration": 514,
+    "url": "https://www.youtube.com/watch?v=wPFzZOO4qEw"
+   },
+   {
+    "id": "rkJIX4-51OI",
+    "title": "Zombie Outbreak: The Stadium Ep. 4: After the Fall (Day 121)",
+    "views": 145000,
+    "duration": 811,
+    "url": "https://www.youtube.com/watch?v=rkJIX4-51OI"
+   },
+   {
+    "id": "UtqSCG4jdQ8",
+    "title": "Zombie Outbreak: Water Only For Those Who Pay",
+    "views": 123000,
+    "duration": 568,
+    "url": "https://www.youtube.com/watch?v=UtqSCG4jdQ8"
+   },
+   {
+    "id": "_JrvL7WcdkE",
+    "title": "Locked In The Stadium's Water Room (Day 1) | Zombie Outbreak: The Stadium Ep. 2",
+    "views": 156000,
+    "duration": 693,
+    "url": "https://www.youtube.com/watch?v=_JrvL7WcdkE"
+   },
+   {
+    "id": "UclBBvml-js",
+    "title": "Zombie Outbreak: The Stadium Ep. 1: No Further Admissions (Day 0)",
+    "views": 266000,
+    "duration": 546,
+    "url": "https://www.youtube.com/watch?v=UclBBvml-js"
+   },
+   {
+    "id": "pLskOS1GddU",
+    "title": "Zombie Outbreak: You Got Them Out (Day 121) | S1E5",
+    "views": 551000,
+    "duration": 624,
+    "url": "https://www.youtube.com/watch?v=pLskOS1GddU"
+   },
+   {
+    "id": "Wxe-AE8RfyY",
+    "title": "Zombie Outbreak: The Basement Is Filling With The Dead | S1E4",
+    "views": 664000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=Wxe-AE8RfyY"
+   },
+   {
+    "id": "LmM7TLWBWok",
+    "title": "Zombie Outbreak: Leaving The Tower On Day 90 | S1E3",
+    "views": 915000,
+    "duration": 603,
+    "url": "https://www.youtube.com/watch?v=LmM7TLWBWok"
+   },
+   {
+    "id": "JvcuYQA6qZE",
+    "title": "Nuclear Bomb: You're Stuck In Traffic When It Hits (14 Days)",
+    "views": 224000,
+    "duration": 600,
+    "url": "https://www.youtube.com/watch?v=JvcuYQA6qZE"
+   },
+   {
+    "id": "p9iPPGrn86o",
+    "title": "Zombie Outbreak: Eating Birds On A Rooftop | S1E2",
+    "views": 1100000,
+    "duration": 461,
+    "url": "https://www.youtube.com/watch?v=p9iPPGrn86o"
+   },
+   {
+    "id": "1AF04-V4Yao",
+    "title": "Zombie Outbreak: 30 Days Trapped On The 30th Floor | S1E1",
+    "views": 3000000,
+    "duration": 492,
+    "url": "https://www.youtube.com/watch?v=1AF04-V4Yao"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 4,
+  "outliers_3x": 1,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "single_hit": true
+  },
+  "single_hit": true
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "WhatWouldYouDo",
+  "channel_id": "UCKqEnBgqyHACPgp_7XA3eIA",
+  "handle": "@WhatWouldYouDooooo",
+  "url": "https://www.youtube.com/channel/UCKqEnBgqyHACPgp_7XA3eIA",
+  "videos_sampled": 7,
+  "median_views": 279000,
+  "average_views": 457714,
+  "cv": 1.09,
+  "max_views": 1600000,
+  "subscribers": 13600,
+  "reach_avg_views_per_sub": 33.66,
+  "median_duration_s": 489,
+  "share_over_8min": 0.71,
+  "newest_upload": "20261128",
+  "total_long_videos": 7,
+  "first_upload": "20261116",
+  "outliers": [
+   {
+    "id": "b2-jXQncA3E",
+    "title": "Lockdown: Even If You Know Their Voice… (THE FULL STORY) | What Would You Do?",
+    "views": 1600000,
+    "duration": 733,
+    "url": "https://www.youtube.com/watch?v=b2-jXQncA3E",
+    "neighbour_ratio": 4.05
+   }
+  ],
+  "videos": [
+   {
+    "id": "_gky8FtjSGU",
+    "title": "The Dancing Lady: Don't Stop Dancing (THE FULL STORY) | What Would You Do?",
+    "views": 33000,
+    "duration": 489,
+    "url": "https://www.youtube.com/watch?v=_gky8FtjSGU"
+   },
+   {
+    "id": "rtAQ4XjjuDM",
+    "title": "Where Is My Mom?: Even If You Know Their Voice… Season 3 (THE FULL STORY) | What Would You Do?",
+    "views": 150000,
+    "duration": 489,
+    "url": "https://www.youtube.com/watch?v=rtAQ4XjjuDM"
+   },
+   {
+    "id": "lmROEmd59v4",
+    "title": "Save Lily: I Have To (THE FULL STORY) | What Would You Do?",
+    "views": 137000,
+    "duration": 492,
+    "url": "https://www.youtube.com/watch?v=lmROEmd59v4"
+   },
+   {
+    "id": "FDu7bESwxFU",
+    "title": "Am I Pretty? Don't Say Yes (THE FULL STORY) | What Would You Do?",
+    "views": 610000,
+    "duration": 482,
+    "url": "https://www.youtube.com/watch?v=FDu7bESwxFU"
+   },
+   {
+    "id": "UzEo11PkKMA",
+    "title": "Dad, Look At Me: Wait For Six (THE FULL STORY) | What Would You Do?",
+    "views": 279000,
+    "duration": 470,
+    "url": "https://www.youtube.com/watch?v=UzEo11PkKMA"
+   },
+   {
+    "id": "4AZPlK7_1Bg",
+    "title": "It Followed Me Home: Even If You Know Their Voice… Season 2 (THE FULL STORY) | What Would You Do?",
+    "views": 395000,
+    "duration": 430,
+    "url": "https://www.youtube.com/watch?v=4AZPlK7_1Bg"
+   },
+   {
+    "id": "b2-jXQncA3E",
+    "title": "Lockdown: Even If You Know Their Voice… (THE FULL STORY) | What Would You Do?",
+    "views": 1600000,
+    "duration": 733,
+    "url": "https://www.youtube.com/watch?v=b2-jXQncA3E"
+   }
+  ],
+  "age_months": 0.5,
+  "outliers_2x": 1,
+  "outliers_3x": 1,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "One Year Inside",
+  "channel_id": "UCWif7N1C2ptpoUOLYCB353A",
+  "handle": "@OneYearInside",
+  "url": "https://www.youtube.com/channel/UCWif7N1C2ptpoUOLYCB353A",
+  "videos_sampled": 12,
+  "median_views": 52000,
+  "average_views": 468116,
+  "cv": 2.67,
+  "max_views": 4600000,
+  "subscribers": 42400,
+  "reach_avg_views_per_sub": 11.04,
+  "median_duration_s": 683,
+  "share_over_8min": 1.0,
+  "newest_upload": "20261130",
+  "total_long_videos": 12,
+  "first_upload": "20261014",
+  "outliers": [
+   {
+    "id": "3pkkFlH7-pU",
+    "title": "Trapped In Walmart After Closing 1 Year (Full Story)",
+    "views": 4600000,
+    "duration": 2928,
+    "url": "https://www.youtube.com/watch?v=3pkkFlH7-pU",
+    "neighbour_ratio": 77.31
+   },
+   {
+    "id": "1Qncl0ZsBLk",
+    "title": "We Escaped Walmart. The Hospital Had Different Rules. | After Walmart (Part 1)",
+    "views": 443000,
+    "duration": 911,
+    "url": "https://www.youtube.com/watch?v=1Qncl0ZsBLk",
+    "neighbour_ratio": 8.05
+   }
+  ],
+  "videos": [
+   {
+    "id": "Vn5as9zIQW0",
+    "title": "Trapped In Toys R Us After Closing 1 Year",
+    "views": 4400,
+    "duration": 754,
+    "url": "https://www.youtube.com/watch?v=Vn5as9zIQW0"
+   },
+   {
+    "id": "hlyD1GNjM-c",
+    "title": "After Walmart: Trapped In A Hospital 1 Year (Full Story)",
+    "views": 38000,
+    "duration": 3305,
+    "url": "https://www.youtube.com/watch?v=hlyD1GNjM-c"
+   },
+   {
+    "id": "BTUu4r8INVU",
+    "title": "My Mom Found Me After 730 Days | After Walmart (Finale)",
+    "views": 20000,
+    "duration": 1136,
+    "url": "https://www.youtube.com/watch?v=BTUu4r8INVU"
+   },
+   {
+    "id": "2CQkVkJDfLM",
+    "title": "I Heard My Missing Mom on the Radio | After Walmart (Part 3)",
+    "views": 120000,
+    "duration": 641,
+    "url": "https://www.youtube.com/watch?v=2CQkVkJDfLM"
+   },
+   {
+    "id": "1Mt-4AmNMC4",
+    "title": "She Came Back After 41 Days | After Walmart (Part 2)",
+    "views": 148000,
+    "duration": 705,
+    "url": "https://www.youtube.com/watch?v=1Mt-4AmNMC4"
+   },
+   {
+    "id": "1Qncl0ZsBLk",
+    "title": "We Escaped Walmart. The Hospital Had Different Rules. | After Walmart (Part 1)",
+    "views": 443000,
+    "duration": 911,
+    "url": "https://www.youtube.com/watch?v=1Qncl0ZsBLk"
+   },
+   {
+    "id": "3pkkFlH7-pU",
+    "title": "Trapped In Walmart After Closing 1 Year (Full Story)",
+    "views": 4600000,
+    "duration": 2928,
+    "url": "https://www.youtube.com/watch?v=3pkkFlH7-pU"
+   },
+   {
+    "id": "6dQrjzNm_X0",
+    "title": "Never Stop for a Familiar Voice | Walmart (Part 5 FINALE)",
+    "views": 49000,
+    "duration": 661,
+    "url": "https://www.youtube.com/watch?v=6dQrjzNm_X0"
+   },
+   {
+    "id": "5511Cnfvv2c",
+    "title": "365 Days Inside Walmart. We Finally Left. (Part 4)",
+    "views": 55000,
+    "duration": 598,
+    "url": "https://www.youtube.com/watch?v=5511Cnfvv2c"
+   },
+   {
+    "id": "oHHfOUNUZdM",
+    "title": "How Do I Know Which One Is You? | Walmart (Part 3)",
+    "views": 38000,
+    "duration": 611,
+    "url": "https://www.youtube.com/watch?v=oHHfOUNUZdM"
+   },
+   {
+    "id": "i1YS84G2m30",
+    "title": "Something Outside Had Our Voices | Walmart (Part 2)",
+    "views": 38000,
+    "duration": 511,
+    "url": "https://www.youtube.com/watch?v=i1YS84G2m30"
+   },
+   {
+    "id": "hT0Mzc9Kp3s",
+    "title": "Trapped In Walmart After Closing 1 Year",
+    "views": 64000,
+    "duration": 658,
+    "url": "https://www.youtube.com/watch?v=hT0Mzc9Kp3s"
+   }
+  ],
+  "age_months": 1.5,
+  "outliers_2x": 2,
+  "outliers_3x": 2,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "TRZ_FTB",
+  "channel_id": "UC8hvY6Lh7OqQ8T1KYzoEeJw",
+  "handle": "@Trz_ftb_yck",
+  "url": "https://www.youtube.com/channel/UC8hvY6Lh7OqQ8T1KYzoEeJw",
+  "videos_sampled": 13,
+  "median_views": 152000,
+  "average_views": 417846,
+  "cv": 1.38,
+  "max_views": 2300000,
+  "subscribers": 23400,
+  "reach_avg_views_per_sub": 17.86,
+  "median_duration_s": 946,
+  "share_over_8min": 0.85,
+  "newest_upload": "20261130",
+  "total_long_videos": 13,
+  "first_upload": "20261115",
+  "outliers": [
+   {
+    "id": "ct8A5SW-G7I",
+    "title": "Lockdown: The Full Story (All 6 Parts) | What Would You Do? POV Animation",
+    "views": 2300000,
+    "duration": 484,
+    "url": "https://www.youtube.com/watch?v=ct8A5SW-G7I",
+    "neighbour_ratio": 5.08
+   }
+  ],
+  "videos": [
+   {
+    "id": "vB48oIZ85gQ",
+    "title": "Lockdown Part 2: The Full Story (All 6 Parts) | What Would You Do? POV Animation",
+    "views": 54000,
+    "duration": 446,
+    "url": "https://www.youtube.com/watch?v=vB48oIZ85gQ"
+   },
+   {
+    "id": "5_rJ2rJw6bI",
+    "title": "Nobody at my school could lie today. Except me.",
+    "views": 28000,
+    "duration": 1198,
+    "url": "https://www.youtube.com/watch?v=5_rJ2rJw6bI"
+   },
+   {
+    "id": "scKOnW0NYxs",
+    "title": "I woke up as my bully.",
+    "views": 40000,
+    "duration": 1344,
+    "url": "https://www.youtube.com/watch?v=scKOnW0NYxs"
+   },
+   {
+    "id": "gIhK3byNQcs",
+    "title": "I stayed home sick. The cameras say I was at school.",
+    "views": 111000,
+    "duration": 1132,
+    "url": "https://www.youtube.com/watch?v=gIhK3byNQcs"
+   },
+   {
+    "id": "jz4k1rC0lxQ",
+    "title": "Every phone in class buzzed at the same time. Except mine. | Full Story",
+    "views": 134000,
+    "duration": 823,
+    "url": "https://www.youtube.com/watch?v=jz4k1rC0lxQ"
+   },
+   {
+    "id": "riuTeDn5DRI",
+    "title": "I've lived the same Thursday 31 times. | IT'S ALWAYS THURSDAY (Full Story)",
+    "views": 152000,
+    "duration": 1259,
+    "url": "https://www.youtube.com/watch?v=riuTeDn5DRI"
+   },
+   {
+    "id": "yiBcLnkLaw8",
+    "title": "My best friend vanished, and everyone swears she never existed",
+    "views": 143000,
+    "duration": 1198,
+    "url": "https://www.youtube.com/watch?v=yiBcLnkLaw8"
+   },
+   {
+    "id": "abU65VHQeL4",
+    "title": "16 names on the list. 17 kids on the bus. | Full Story",
+    "views": 432000,
+    "duration": 790,
+    "url": "https://www.youtube.com/watch?v=abU65VHQeL4"
+   },
+   {
+    "id": "ls7XePQzFZ4",
+    "title": "I lied during Truth or Dare. Then the lights went out.",
+    "views": 453000,
+    "duration": 946,
+    "url": "https://www.youtube.com/watch?v=ls7XePQzFZ4"
+   },
+   {
+    "id": "f3ydlMvKYKs",
+    "title": "Five students. One exam. Only four walked out. | THE RETAKE (Full Story)",
+    "views": 514000,
+    "duration": 975,
+    "url": "https://www.youtube.com/watch?v=f3ydlMvKYKs"
+   },
+   {
+    "id": "ZuI1OhKjf7s",
+    "title": "The Vote: The Full Story (All 5 Parts) | Who Would You Vote For? POV Animation",
+    "views": 627000,
+    "duration": 481,
+    "url": "https://www.youtube.com/watch?v=ZuI1OhKjf7s"
+   },
+   {
+    "id": "WP6LYc8Zl7o",
+    "title": "School Bus: The Full Story (All 6 Parts) | What Would You Do?",
+    "views": 444000,
+    "duration": 396,
+    "url": "https://www.youtube.com/watch?v=WP6LYc8Zl7o"
+   },
+   {
+    "id": "ct8A5SW-G7I",
+    "title": "Lockdown: The Full Story (All 6 Parts) | What Would You Do? POV Animation",
+    "views": 2300000,
+    "duration": 484,
+    "url": "https://www.youtube.com/watch?v=ct8A5SW-G7I"
+   }
+  ],
+  "age_months": 0.5,
+  "outliers_2x": 1,
+  "outliers_3x": 1,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Doobly",
+  "channel_id": "UCllMxlFpq79BMogTUclMSaQ",
+  "handle": "@DooblyOfficial",
+  "url": "https://www.youtube.com/channel/UCllMxlFpq79BMogTUclMSaQ",
+  "videos_sampled": 5,
+  "median_views": 1800000,
+  "average_views": 2340000,
+  "cv": 0.33,
+  "max_views": 3500000,
+  "subscribers": 62300,
+  "reach_avg_views_per_sub": 37.56,
+  "median_duration_s": 1430,
+  "share_over_8min": 1.0,
+  "newest_upload": "20261114",
+  "total_long_videos": 5,
+  "first_upload": "20260710",
+  "outliers": [],
+  "videos": [
+   {
+    "id": "Rbyh1zlSXfQ",
+    "title": "I Survived 100 DAYS As TITAN SPEAKERMAN in HARDCORE Minecraft!",
+    "views": 3000000,
+    "duration": 1823,
+    "url": "https://www.youtube.com/watch?v=Rbyh1zlSXfQ"
+   },
+   {
+    "id": "Zf12xGDuHoI",
+    "title": "I Survived 100 DAYS As TITAN CAMERAMAN in HARDCORE Minecraft!",
+    "views": 3500000,
+    "duration": 1430,
+    "url": "https://www.youtube.com/watch?v=Zf12xGDuHoI"
+   },
+   {
+    "id": "lgxPbP7UuEg",
+    "title": "I Survived 100 Days as TITAN TV MAN in Hardcore Minecraft!",
+    "views": 1700000,
+    "duration": 959,
+    "url": "https://www.youtube.com/watch?v=lgxPbP7UuEg"
+   },
+   {
+    "id": "EUzRG__5Eek",
+    "title": "I Survived 100 DAYS As a SKIBIDI CAMERAMAN in HARDCORE Minecraft!",
+    "views": 1800000,
+    "duration": 2419,
+    "url": "https://www.youtube.com/watch?v=EUzRG__5Eek"
+   },
+   {
+    "id": "IWfsmSQKHME",
+    "title": "I Survived 100 DAYS As a SKIBIDI TOILET in HARDCORE Minecraft!",
+    "views": 1700000,
+    "duration": 1156,
+    "url": "https://www.youtube.com/watch?v=IWfsmSQKHME"
+   }
+  ],
+  "age_months": 4.7,
+  "outliers_2x": 0,
+  "outliers_3x": 0,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Headlamp Guy",
+  "channel_id": "UCEwbkI91uCLJnbf9Wf67X9w",
+  "handle": "@guyheadlamp",
+  "url": "https://www.youtube.com/channel/UCEwbkI91uCLJnbf9Wf67X9w",
+  "videos_sampled": 16,
+  "median_views": 89500,
+  "average_views": 283812,
+  "cv": 1.91,
+  "max_views": 2200000,
+  "subscribers": 23700,
+  "reach_avg_views_per_sub": 11.98,
+  "median_duration_s": 907,
+  "share_over_8min": 0.94,
+  "newest_upload": "20261129",
+  "total_long_videos": 16,
+  "first_upload": null,
+  "outliers": [
+   {
+    "id": "oxj91T7Li34",
+    "title": "Absolute Zero: 100 Hours Survival in a Frozen City",
+    "views": 2200000,
+    "duration": 1011,
+    "url": "https://www.youtube.com/watch?v=oxj91T7Li34",
+    "neighbour_ratio": 24.72
+   },
+   {
+    "id": "5FUFaGwY_FM",
+    "title": "Boiling Point: 5 Days Survival",
+    "views": 954000,
+    "duration": 887,
+    "url": "https://www.youtube.com/watch?v=5FUFaGwY_FM",
+    "neighbour_ratio": 8.02
+   },
+   {
+    "id": "d8DRXtx5dzM",
+    "title": "Zombie Outbreak: 30 Days in a Lighthouse Cut Off by the Tide",
+    "views": 89000,
+    "duration": 929,
+    "url": "https://www.youtube.com/watch?v=d8DRXtx5dzM",
+    "neighbour_ratio": 3.56
+   },
+   {
+    "id": "brHRklcK-4E",
+    "title": "Absolute Zero: 24 Hours Survival in a Frozen City (Part 2)",
+    "views": 316000,
+    "duration": 898,
+    "url": "https://www.youtube.com/watch?v=brHRklcK-4E",
+    "neighbour_ratio": 2.14
+   }
+  ],
+  "videos": [
+   {
+    "id": "2KkVKZNgfS0",
+    "title": "The Heat Went Off in the Whole City, Except Your Apartment",
+    "views": 73000,
+    "duration": 1264,
+    "url": "https://www.youtube.com/watch?v=2KkVKZNgfS0"
+   },
+   {
+    "id": "bg1k9B8w7Dg",
+    "title": "Boiling Point: 52 Days Survival (Full Movie)",
+    "views": 112000,
+    "duration": 2611,
+    "url": "https://www.youtube.com/watch?v=bg1k9B8w7Dg"
+   },
+   {
+    "id": "rHvmNgQ-2wY",
+    "title": "Boiling Point: 40 Days Survival (Final Part)",
+    "views": 45000,
+    "duration": 915,
+    "url": "https://www.youtube.com/watch?v=rHvmNgQ-2wY"
+   },
+   {
+    "id": "pKJoeiTGDeE",
+    "title": "Absolute Zero: 30 Days Survival in a Frozen City (Full Story)",
+    "views": 148000,
+    "duration": 3573,
+    "url": "https://www.youtube.com/watch?v=pKJoeiTGDeE"
+   },
+   {
+    "id": "_rdjVftWRZk",
+    "title": "Boiling Point: 7 Days Survival (Part 2)",
+    "views": 55000,
+    "duration": 847,
+    "url": "https://www.youtube.com/watch?v=_rdjVftWRZk"
+   },
+   {
+    "id": "kr4A38SRLBg",
+    "title": "Absolute Zero: 11 Days Survival in a Frozen City (Final Part)",
+    "views": 161000,
+    "duration": 900,
+    "url": "https://www.youtube.com/watch?v=kr4A38SRLBg"
+   },
+   {
+    "id": "CR-XI4DYl_8",
+    "title": "Absolute Zero: 14 Days Survival in a Frozen City (Part 3)",
+    "views": 217000,
+    "duration": 846,
+    "url": "https://www.youtube.com/watch?v=CR-XI4DYl_8"
+   },
+   {
+    "id": "brHRklcK-4E",
+    "title": "Absolute Zero: 24 Hours Survival in a Frozen City (Part 2)",
+    "views": 316000,
+    "duration": 898,
+    "url": "https://www.youtube.com/watch?v=brHRklcK-4E"
+   },
+   {
+    "id": "5FUFaGwY_FM",
+    "title": "Boiling Point: 5 Days Survival",
+    "views": 954000,
+    "duration": 887,
+    "url": "https://www.youtube.com/watch?v=5FUFaGwY_FM"
+   },
+   {
+    "id": "vtyFUeEkd-s",
+    "title": "How to Survive a Zombie Outbreak as a YouTuber (1 Year)",
+    "views": 22000,
+    "duration": 619,
+    "url": "https://www.youtube.com/watch?v=vtyFUeEkd-s"
+   },
+   {
+    "id": "aLGTOR2-6Gc",
+    "title": "Zombie Outbreak: 100 Days in a Lighthouse (Full Movie)",
+    "views": 90000,
+    "duration": 2417,
+    "url": "https://www.youtube.com/watch?v=aLGTOR2-6Gc"
+   },
+   {
+    "id": "oxj91T7Li34",
+    "title": "Absolute Zero: 100 Hours Survival in a Frozen City",
+    "views": 2200000,
+    "duration": 1011,
+    "url": "https://www.youtube.com/watch?v=oxj91T7Li34"
+   },
+   {
+    "id": "CD2CyQdVkGs",
+    "title": "Zombie Outbreak: 100 Days in a Lighthouse (Final)",
+    "views": 25000,
+    "duration": 1054,
+    "url": "https://www.youtube.com/watch?v=CD2CyQdVkGs"
+   },
+   {
+    "id": "ViOCWR0iECo",
+    "title": "Zombie Outbreak: 60 Days on a Lighthouse Island (Part 2)",
+    "views": 20000,
+    "duration": 430,
+    "url": "https://www.youtube.com/watch?v=ViOCWR0iECo"
+   },
+   {
+    "id": "G2r45kIc72k",
+    "title": "Zombie Outbreak: 100 Days Surviving in the London Tube",
+    "views": 14000,
+    "duration": 622,
+    "url": "https://www.youtube.com/watch?v=G2r45kIc72k"
+   },
+   {
+    "id": "d8DRXtx5dzM",
+    "title": "Zombie Outbreak: 30 Days in a Lighthouse Cut Off by the Tide",
+    "views": 89000,
+    "duration": 929,
+    "url": "https://www.youtube.com/watch?v=d8DRXtx5dzM"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 4,
+  "outliers_3x": 3,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Curious Guy",
+  "channel_id": "UC5Nzt_MAYzvw91gP0Ffeb_w",
+  "handle": "@CuriousGuy-l8y",
+  "url": "https://www.youtube.com/channel/UC5Nzt_MAYzvw91gP0Ffeb_w",
+  "videos_sampled": 7,
+  "median_views": 89000,
+  "average_views": 551428,
+  "cv": 2.04,
+  "max_views": 3300000,
+  "subscribers": 20900,
+  "reach_avg_views_per_sub": 26.38,
+  "median_duration_s": 707,
+  "share_over_8min": 0.86,
+  "newest_upload": "20261129",
+  "total_long_videos": 7,
+  "first_upload": "20261119",
+  "outliers": [
+   {
+    "id": "RzOKtiNZRUg",
+    "title": "What If Your CRUSH Could Feel Everything You Do?!",
+    "views": 3300000,
+    "duration": 509,
+    "url": "https://www.youtube.com/watch?v=RzOKtiNZRUg",
+    "neighbour_ratio": 44.0
+   },
+   {
+    "id": "adZ3AvGnHG8",
+    "title": "What If Your CRUSH Became Obsessed With You?!",
+    "views": 205000,
+    "duration": 905,
+    "url": "https://www.youtube.com/watch?v=adZ3AvGnHG8",
+    "neighbour_ratio": 2.73
+   }
+  ],
+  "videos": [
+   {
+    "id": "Uxd8HSt9lyk",
+    "title": "What If You Got Handcuffed To Your CRUSH For 24 Hours?",
+    "views": 14000,
+    "duration": 707,
+    "url": "https://www.youtube.com/watch?v=Uxd8HSt9lyk"
+   },
+   {
+    "id": "UE93VW6WzO0",
+    "title": "What If You And Your CRUSH Were The Last Two Humans ALIVE?",
+    "views": 117000,
+    "duration": 1069,
+    "url": "https://www.youtube.com/watch?v=UE93VW6WzO0"
+   },
+   {
+    "id": "tUNg7ei5Gg4",
+    "title": "What If You And Your CRUSH Got Stuck In A Bathroom?",
+    "views": 89000,
+    "duration": 936,
+    "url": "https://www.youtube.com/watch?v=tUNg7ei5Gg4"
+   },
+   {
+    "id": "adZ3AvGnHG8",
+    "title": "What If Your CRUSH Became Obsessed With You?!",
+    "views": 205000,
+    "duration": 905,
+    "url": "https://www.youtube.com/watch?v=adZ3AvGnHG8"
+   },
+   {
+    "id": "oFWXMMKEDb4",
+    "title": "What If Your CRUSH Turned Into A Zombie?!",
+    "views": 60000,
+    "duration": 482,
+    "url": "https://www.youtube.com/watch?v=oFWXMMKEDb4"
+   },
+   {
+    "id": "RzOKtiNZRUg",
+    "title": "What If Your CRUSH Could Feel Everything You Do?!",
+    "views": 3300000,
+    "duration": 509,
+    "url": "https://www.youtube.com/watch?v=RzOKtiNZRUg"
+   },
+   {
+    "id": "HjynPrEQXhQ",
+    "title": "What If You And Your CRUSH Got Trapped In A ZOMBIE APOCALYPSE?!",
+    "views": 75000,
+    "duration": 448,
+    "url": "https://www.youtube.com/watch?v=HjynPrEQXhQ"
+   }
+  ],
+  "age_months": 0.4,
+  "outliers_2x": 2,
+  "outliers_3x": 1,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "single_hit": true
+  },
+  "single_hit": true
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "IfYou Films",
+  "channel_id": "UCdvbGznFEcB7E3IS7Wo-F7A",
+  "handle": "@IfYouFilms",
+  "url": "https://www.youtube.com/channel/UCdvbGznFEcB7E3IS7Wo-F7A",
+  "videos_sampled": 33,
+  "median_views": 28000,
+  "average_views": 145981,
+  "cv": 2.9,
+  "max_views": 2400000,
+  "subscribers": 9470,
+  "reach_avg_views_per_sub": 15.42,
+  "median_duration_s": 530,
+  "share_over_8min": 0.82,
+  "momentum_new10_vs_prev10": 0.34,
+  "newest_upload": "20261129",
+  "total_long_videos": 33,
+  "first_upload": null,
+  "outliers": [
+   {
+    "id": "6qIJI38aTmE",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Full Story)",
+    "views": 2400000,
+    "duration": 1416,
+    "url": "https://www.youtube.com/watch?v=6qIJI38aTmE",
+    "neighbour_ratio": 81.36
+   },
+   {
+    "id": "Q4phfD_oBoY",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero?",
+    "views": 828000,
+    "duration": 448,
+    "url": "https://www.youtube.com/watch?v=Q4phfD_oBoY",
+    "neighbour_ratio": 7.81
+   },
+   {
+    "id": "Ik4uIdr2NIY",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think?",
+    "views": 159000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=Ik4uIdr2NIY",
+    "neighbour_ratio": 6.62
+   },
+   {
+    "id": "9Lm-0ROeuSE",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think? (Part 2)",
+    "views": 128000,
+    "duration": 538,
+    "url": "https://www.youtube.com/watch?v=9Lm-0ROeuSE",
+    "neighbour_ratio": 4.65
+   },
+   {
+    "id": "KH0-lytwKXA",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Part 2)",
+    "views": 230000,
+    "duration": 416,
+    "url": "https://www.youtube.com/watch?v=KH0-lytwKXA",
+    "neighbour_ratio": 3.8
+   },
+   {
+    "id": "IpnFpRZiDtU",
+    "title": "What If You Were the Only Person Left on Earth?",
+    "views": 196000,
+    "duration": 519,
+    "url": "https://www.youtube.com/watch?v=IpnFpRZiDtU",
+    "neighbour_ratio": 3.24
+   },
+   {
+    "id": "BOq_vFQ4jv4",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think? (Finale)",
+    "views": 68000,
+    "duration": 581,
+    "url": "https://www.youtube.com/watch?v=BOq_vFQ4jv4",
+    "neighbour_ratio": 3.16
+   },
+   {
+    "id": "xOp6gmQ4d7k",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think? (Part 3)",
+    "views": 60000,
+    "duration": 487,
+    "url": "https://www.youtube.com/watch?v=xOp6gmQ4d7k",
+    "neighbour_ratio": 2.5
+   },
+   {
+    "id": "59F30vIEPtI",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Part 3)",
+    "views": 131000,
+    "duration": 595,
+    "url": "https://www.youtube.com/watch?v=59F30vIEPtI",
+    "neighbour_ratio": 2.17
+   },
+   {
+    "id": "g0dvehqnZjc",
+    "title": "What If You Had Infinite IQ in the Hunger Games?",
+    "views": 44000,
+    "duration": 599,
+    "url": "https://www.youtube.com/watch?v=g0dvehqnZjc",
+    "neighbour_ratio": 2.0
+   }
+  ],
+  "videos": [
+   {
+    "id": "40gMW4FdIyo",
+    "title": "What If You Could Steal Any Talent With One Touch?",
+    "views": 3600,
+    "duration": 566,
+    "url": "https://www.youtube.com/watch?v=40gMW4FdIyo"
+   },
+   {
+    "id": "MRakrLkM7Us",
+    "title": "Zombie Outbreak: What If YOU Got a 7-Day Warning?",
+    "views": 7000,
+    "duration": 868,
+    "url": "https://www.youtube.com/watch?v=MRakrLkM7Us"
+   },
+   {
+    "id": "3HZnSGR_c84",
+    "title": "What If Every Guy on Earth Disappeared Except YOU?",
+    "views": 5100,
+    "duration": 512,
+    "url": "https://www.youtube.com/watch?v=3HZnSGR_c84"
+   },
+   {
+    "id": "y6MD5PNqdbw",
+    "title": "What If YOU Had Infinite IQ in a Zombie Outbreak?",
+    "views": 22000,
+    "duration": 885,
+    "url": "https://www.youtube.com/watch?v=y6MD5PNqdbw"
+   },
+   {
+    "id": "pPEkSvD32JE",
+    "title": "What If Your Credit Card Never Declined?",
+    "views": 3000,
+    "duration": 511,
+    "url": "https://www.youtube.com/watch?v=pPEkSvD32JE"
+   },
+   {
+    "id": "g0dvehqnZjc",
+    "title": "What If You Had Infinite IQ in the Hunger Games?",
+    "views": 44000,
+    "duration": 599,
+    "url": "https://www.youtube.com/watch?v=g0dvehqnZjc"
+   },
+   {
+    "id": "WMBgHUs1xwA",
+    "title": "What If Your Crush Could See Everything You Do?",
+    "views": 24000,
+    "duration": 573,
+    "url": "https://www.youtube.com/watch?v=WMBgHUs1xwA"
+   },
+   {
+    "id": "-5FRR5P1g6k",
+    "title": "What If You Could Breathe Underwater?",
+    "views": 8700,
+    "duration": 530,
+    "url": "https://www.youtube.com/watch?v=-5FRR5P1g6k"
+   },
+   {
+    "id": "BOq_vFQ4jv4",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think? (Finale)",
+    "views": 68000,
+    "duration": 581,
+    "url": "https://www.youtube.com/watch?v=BOq_vFQ4jv4"
+   },
+   {
+    "id": "7XrcUPFZITA",
+    "title": "What If You Controlled Gravity?",
+    "views": 11000,
+    "duration": 545,
+    "url": "https://www.youtube.com/watch?v=7XrcUPFZITA"
+   },
+   {
+    "id": "-6jzTQFM_3Q",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think? (Part 4)",
+    "views": 28000,
+    "duration": 539,
+    "url": "https://www.youtube.com/watch?v=-6jzTQFM_3Q"
+   },
+   {
+    "id": "XJhlSDBgZa8",
+    "title": "What If You Could See in the Dark?",
+    "views": 21000,
+    "duration": 504,
+    "url": "https://www.youtube.com/watch?v=XJhlSDBgZa8"
+   },
+   {
+    "id": "xOp6gmQ4d7k",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think? (Part 3)",
+    "views": 60000,
+    "duration": 487,
+    "url": "https://www.youtube.com/watch?v=xOp6gmQ4d7k"
+   },
+   {
+    "id": "OSFOHKrVZ8o",
+    "title": "What If You Had to Repopulate Earth With Your Ex? (Part 2)",
+    "views": 15000,
+    "duration": 503,
+    "url": "https://www.youtube.com/watch?v=OSFOHKrVZ8o"
+   },
+   {
+    "id": "9Lm-0ROeuSE",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think? (Part 2)",
+    "views": 128000,
+    "duration": 538,
+    "url": "https://www.youtube.com/watch?v=9Lm-0ROeuSE"
+   },
+   {
+    "id": "J6PrauIZtGA",
+    "title": "What If YOU Were in a Coma?",
+    "views": 27000,
+    "duration": 525,
+    "url": "https://www.youtube.com/watch?v=J6PrauIZtGA"
+   },
+   {
+    "id": "Ik4uIdr2NIY",
+    "title": "Zombie Outbreak: What If YOU Could Hear What Zombies Think?",
+    "views": 159000,
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=Ik4uIdr2NIY"
+   },
+   {
+    "id": "RjkDuQM_VXs",
+    "title": "What If Your Money Doubled Every Day?",
+    "views": 11000,
+    "duration": 512,
+    "url": "https://www.youtube.com/watch?v=RjkDuQM_VXs"
+   },
+   {
+    "id": "4jepe3jDrc8",
+    "title": "What If Every Lie You Told Came True?",
+    "views": 30000,
+    "duration": 491,
+    "url": "https://www.youtube.com/watch?v=4jepe3jDrc8"
+   },
+   {
+    "id": "6qIJI38aTmE",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Full Story)",
+    "views": 2400000,
+    "duration": 1416,
+    "url": "https://www.youtube.com/watch?v=6qIJI38aTmE"
+   },
+   {
+    "id": "ftpen28QVzY",
+    "title": "What If You Were the Biggest Streamer on Earth?",
+    "views": 9200,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=ftpen28QVzY"
+   },
+   {
+    "id": "DCfxpCDo1rU",
+    "title": "What If You Knew Exactly How Much Everyone Likes You?",
+    "views": 16000,
+    "duration": 650,
+    "url": "https://www.youtube.com/watch?v=DCfxpCDo1rU"
+   },
+   {
+    "id": "FaRXENxTB30",
+    "title": "Nuclear Apocalypse: What If You Were Locked With Your Crush?",
+    "views": 33000,
+    "duration": 632,
+    "url": "https://www.youtube.com/watch?v=FaRXENxTB30"
+   },
+   {
+    "id": "C4PIjoNkyKA",
+    "title": "What If You Got Trapped in Walmart After Closing?",
+    "views": 29000,
+    "duration": 498,
+    "url": "https://www.youtube.com/watch?v=C4PIjoNkyKA"
+   },
+   {
+    "id": "2ezEIGffePI",
+    "title": "What If You Had to Repopulate Earth With Your Ex?",
+    "views": 88000,
+    "duration": 465,
+    "url": "https://www.youtube.com/watch?v=2ezEIGffePI"
+   },
+   {
+    "id": "59F30vIEPtI",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Part 3)",
+    "views": 131000,
+    "duration": 595,
+    "url": "https://www.youtube.com/watch?v=59F30vIEPtI"
+   },
+   {
+    "id": "KH0-lytwKXA",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero? (Part 2)",
+    "views": 230000,
+    "duration": 416,
+    "url": "https://www.youtube.com/watch?v=KH0-lytwKXA"
+   },
+   {
+    "id": "IpnFpRZiDtU",
+    "title": "What If You Were the Only Person Left on Earth?",
+    "views": 196000,
+    "duration": 519,
+    "url": "https://www.youtube.com/watch?v=IpnFpRZiDtU"
+   },
+   {
+    "id": "PBGf69ozFd8",
+    "title": "What IF You Had 9 Lives?",
+    "views": 124000,
+    "duration": 464,
+    "url": "https://www.youtube.com/watch?v=PBGf69ozFd8"
+   },
+   {
+    "id": "Q4phfD_oBoY",
+    "title": "Zombie Outbreak: What If YOU Were Patient Zero?",
+    "views": 828000,
+    "duration": 448,
+    "url": "https://www.youtube.com/watch?v=Q4phfD_oBoY"
+   },
+   {
+    "id": "jilysj2t7Do",
+    "title": "What If You Got Trapped in an Underwater Cave?",
+    "views": 7800,
+    "duration": 473,
+    "url": "https://www.youtube.com/watch?v=jilysj2t7Do"
+   },
+   {
+    "id": "SzkE2nANhOo",
+    "title": "What If Every Girl on Earth Had a Crush on You?",
+    "views": 31000,
+    "duration": 446,
+    "url": "https://www.youtube.com/watch?v=SzkE2nANhOo"
+   },
+   {
+    "id": "5WLrCNRg2lE",
+    "title": "What If You Got Younger With All Your Memories?",
+    "views": 19000,
+    "duration": 593,
+    "url": "https://www.youtube.com/watch?v=5WLrCNRg2lE"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 10,
+  "outliers_3x": 7,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "ConChaser",
+  "channel_id": "UCt-GhchW5nGSjr-ETeGab_g",
+  "handle": "@ConChaser",
+  "url": "https://www.youtube.com/channel/UCt-GhchW5nGSjr-ETeGab_g",
+  "videos_sampled": 39,
+  "median_views": 92000,
+  "average_views": 368820,
+  "cv": 1.86,
+  "max_views": 3300000,
+  "subscribers": 36900,
+  "reach_avg_views_per_sub": 10.0,
+  "median_duration_s": 875,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.38,
+  "newest_upload": null,
+  "total_long_videos": 39,
+  "first_upload": "20261023",
+  "outliers": [
+   {
+    "id": "i1puviLScBw",
+    "title": "What If You Had Infinite Luck in Prison?",
+    "views": 404000,
+    "duration": 1207,
+    "url": "https://www.youtube.com/watch?v=i1puviLScBw",
+    "neighbour_ratio": 13.47
+   },
+   {
+    "id": "ol7h-lKbq14",
+    "title": "What If You Could See Everyone's Dating Standards?",
+    "views": 837000,
+    "duration": 846,
+    "url": "https://www.youtube.com/watch?v=ol7h-lKbq14",
+    "neighbour_ratio": 10.33
+   },
+   {
+    "id": "k00lF9AQx0U",
+    "title": "What If You Could See Who Finds You Attractive?",
+    "views": 939000,
+    "duration": 962,
+    "url": "https://www.youtube.com/watch?v=k00lF9AQx0U",
+    "neighbour_ratio": 9.99
+   },
+   {
+    "id": "2TsZSQ77E9o",
+    "title": "What If You Could See Everyone's IQ?",
+    "views": 3300000,
+    "duration": 831,
+    "url": "https://www.youtube.com/watch?v=2TsZSQ77E9o",
+    "neighbour_ratio": 8.67
+   },
+   {
+    "id": "i7xw0ZRT-DI",
+    "title": "What If You Could See Everyone's Future Height?",
+    "views": 1800000,
+    "duration": 1106,
+    "url": "https://www.youtube.com/watch?v=i7xw0ZRT-DI",
+    "neighbour_ratio": 7.2
+   },
+   {
+    "id": "DK4EOHCrVvM",
+    "title": "What If You Could See Everyone's Future Wealth?",
+    "views": 2500000,
+    "duration": 648,
+    "url": "https://www.youtube.com/watch?v=DK4EOHCrVvM",
+    "neighbour_ratio": 6.3
+   },
+   {
+    "id": "jKSU5CPxRn8",
+    "title": "What If Everyone Could See Your Body Fat Percentage?",
+    "views": 199000,
+    "duration": 847,
+    "url": "https://www.youtube.com/watch?v=jKSU5CPxRn8",
+    "neighbour_ratio": 5.61
+   },
+   {
+    "id": "GtD2W5gkagM",
+    "title": "What If Everyone Had a Secret Rating for You?",
+    "views": 180000,
+    "duration": 1046,
+    "url": "https://www.youtube.com/watch?v=GtD2W5gkagM",
+    "neighbour_ratio": 4.68
+   },
+   {
+    "id": "qsRV0ym_uJA",
+    "title": "What If Every Insult Made You More Attractive?",
+    "views": 267000,
+    "duration": 765,
+    "url": "https://www.youtube.com/watch?v=qsRV0ym_uJA",
+    "neighbour_ratio": 3.66
+   },
+   {
+    "id": "dlJ_roZ_fAM",
+    "title": "What If You Could See How Many Lives Everyone Has Saved?",
+    "views": 403000,
+    "duration": 865,
+    "url": "https://www.youtube.com/watch?v=dlJ_roZ_fAM",
+    "neighbour_ratio": 3.36
+   }
+  ],
+  "videos": [
+   {
+    "id": "gOM490S6wUo",
+    "title": "What If You Could See Who Your Parents Are Most Proud Of?",
+    "views": 61000,
+    "duration": 1105,
+    "url": "https://www.youtube.com/watch?v=gOM490S6wUo"
+   },
+   {
+    "id": "UYOX6-nB4Oo",
+    "title": "You Can Read Your Interviewer's Mind",
+    "views": 27000,
+    "duration": 999,
+    "url": "https://www.youtube.com/watch?v=UYOX6-nB4Oo"
+   },
+   {
+    "id": "H5Vza6FvkOc",
+    "title": "What If You Could Read Minds During a Job Interview?",
+    "views": 16000,
+    "duration": 875,
+    "url": "https://www.youtube.com/watch?v=H5Vza6FvkOc"
+   },
+   {
+    "id": "SLiiJkBLMws",
+    "title": "Surviving a Zombie Apocalypse With 1,000 Charisma",
+    "views": 12000,
+    "duration": 808,
+    "url": "https://www.youtube.com/watch?v=SLiiJkBLMws"
+   },
+   {
+    "id": "i1puviLScBw",
+    "title": "What If You Had Infinite Luck in Prison?",
+    "views": 404000,
+    "duration": 1207,
+    "url": "https://www.youtube.com/watch?v=i1puviLScBw"
+   },
+   {
+    "id": "qkaLCatCd5o",
+    "title": "What If You Could See How Long Until Someone Crashes Out?",
+    "views": 36000,
+    "duration": 985,
+    "url": "https://www.youtube.com/watch?v=qkaLCatCd5o"
+   },
+   {
+    "id": "_qAOLAjHiPc",
+    "title": "What If You Could See the Exact Reason Someone Rejected You?",
+    "views": 34000,
+    "duration": 1003,
+    "url": "https://www.youtube.com/watch?v=_qAOLAjHiPc"
+   },
+   {
+    "id": "HG0M-oo9Law",
+    "title": "Every Rejection Makes You Hotter and Them Uglier",
+    "views": 26000,
+    "duration": 958,
+    "url": "https://www.youtube.com/watch?v=HG0M-oo9Law"
+   },
+   {
+    "id": "gBjIDiwuBuc",
+    "title": "Your Entire Life as Trevor Philips",
+    "views": 11000,
+    "duration": 728,
+    "url": "https://www.youtube.com/watch?v=gBjIDiwuBuc"
+   },
+   {
+    "id": "jKSU5CPxRn8",
+    "title": "What If Everyone Could See Your Body Fat Percentage?",
+    "views": 199000,
+    "duration": 847,
+    "url": "https://www.youtube.com/watch?v=jKSU5CPxRn8"
+   },
+   {
+    "id": "vTRNGTwUYvk",
+    "title": "Why Everyone Thought His Wife Was Cheating",
+    "views": 26000,
+    "duration": 851,
+    "url": "https://www.youtube.com/watch?v=vTRNGTwUYvk"
+   },
+   {
+    "id": "GtD2W5gkagM",
+    "title": "What If Everyone Had a Secret Rating for You?",
+    "views": 180000,
+    "duration": 1046,
+    "url": "https://www.youtube.com/watch?v=GtD2W5gkagM"
+   },
+   {
+    "id": "Ju7CKYU_kP8",
+    "title": "What If Everyone Had to Follow Their Own Dating Standards?",
+    "views": 35000,
+    "duration": 769,
+    "url": "https://www.youtube.com/watch?v=Ju7CKYU_kP8"
+   },
+   {
+    "id": "ol7h-lKbq14",
+    "title": "What If You Could See Everyone's Dating Standards?",
+    "views": 837000,
+    "duration": 846,
+    "url": "https://www.youtube.com/watch?v=ol7h-lKbq14"
+   },
+   {
+    "id": "HdSBY-DPDrk",
+    "title": "Superpowers Suddenly Cost $1 an Hour",
+    "views": 42000,
+    "duration": 778,
+    "url": "https://www.youtube.com/watch?v=HdSBY-DPDrk"
+   },
+   {
+    "id": "qsRV0ym_uJA",
+    "title": "What If Every Insult Made You More Attractive?",
+    "views": 267000,
+    "duration": 765,
+    "url": "https://www.youtube.com/watch?v=qsRV0ym_uJA"
+   },
+   {
+    "id": "EM2Fax7sA9I",
+    "title": "You Get $1,000 Every Time Someone Rejects You",
+    "views": 92000,
+    "duration": 860,
+    "url": "https://www.youtube.com/watch?v=EM2Fax7sA9I"
+   },
+   {
+    "id": "xJv6ODDBjUQ",
+    "title": "What If You Were Trapped in a Dating Simulator?",
+    "views": 70000,
+    "duration": 1229,
+    "url": "https://www.youtube.com/watch?v=xJv6ODDBjUQ"
+   },
+   {
+    "id": "XjLuIzTImes",
+    "title": "Imagine Seeing Everyone's Bank Balance",
+    "views": 128000,
+    "duration": 804,
+    "url": "https://www.youtube.com/watch?v=XjLuIzTImes"
+   },
+   {
+    "id": "gDILE0DwzfI",
+    "title": "What If Everyone Could See Your Search History?",
+    "views": 34000,
+    "duration": 929,
+    "url": "https://www.youtube.com/watch?v=gDILE0DwzfI"
+   },
+   {
+    "id": "-TobwH3z_7k",
+    "title": "Everyone Can Suddenly Hear Your Thoughts",
+    "views": 76000,
+    "duration": 994,
+    "url": "https://www.youtube.com/watch?v=-TobwH3z_7k"
+   },
+   {
+    "id": "FWiZVL0ekwg",
+    "title": "What If You Could See Who Talks Behind Your Back?",
+    "views": 137000,
+    "duration": 1227,
+    "url": "https://www.youtube.com/watch?v=FWiZVL0ekwg"
+   },
+   {
+    "id": "PQ5n2vlysBc",
+    "title": "What If You Played GTA 6 Before Anyone Else?",
+    "views": 40000,
+    "duration": 867,
+    "url": "https://www.youtube.com/watch?v=PQ5n2vlysBc"
+   },
+   {
+    "id": "k00lF9AQx0U",
+    "title": "What If You Could See Who Finds You Attractive?",
+    "views": 939000,
+    "duration": 962,
+    "url": "https://www.youtube.com/watch?v=k00lF9AQx0U"
+   },
+   {
+    "id": "r-2AwgUYods",
+    "title": "What If You Could See Who Will Become Famous?",
+    "views": 90000,
+    "duration": 918,
+    "url": "https://www.youtube.com/watch?v=r-2AwgUYods"
+   },
+   {
+    "id": "qpfFDh9ZTWc",
+    "title": "Imagine If You Could See Everyone's IQ",
+    "views": 98000,
+    "duration": 1028,
+    "url": "https://www.youtube.com/watch?v=qpfFDh9ZTWc"
+   },
+   {
+    "id": "WefHf8KgZHM",
+    "title": "What If You Could See Who the Antichrist Is?",
+    "views": 37000,
+    "duration": 942,
+    "url": "https://www.youtube.com/watch?v=WefHf8KgZHM"
+   },
+   {
+    "id": "dlJ_roZ_fAM",
+    "title": "What If You Could See How Many Lives Everyone Has Saved?",
+    "views": 403000,
+    "duration": 865,
+    "url": "https://www.youtube.com/watch?v=dlJ_roZ_fAM"
+   },
+   {
+    "id": "JvorMSW9zDE",
+    "title": "You Wake Up 10 Years Younger With All Your Memories",
+    "views": 142000,
+    "duration": 748,
+    "url": "https://www.youtube.com/watch?v=JvorMSW9zDE"
+   },
+   {
+    "id": "iBg7NlaVLJ4",
+    "title": "Imagine Knowing Everyone's Biggest Mistake",
+    "views": 57000,
+    "duration": 651,
+    "url": "https://www.youtube.com/watch?v=iBg7NlaVLJ4"
+   },
+   {
+    "id": "i7xw0ZRT-DI",
+    "title": "What If You Could See Everyone's Future Height?",
+    "views": 1800000,
+    "duration": 1106,
+    "url": "https://www.youtube.com/watch?v=i7xw0ZRT-DI"
+   },
+   {
+    "id": "2TsZSQ77E9o",
+    "title": "What If You Could See Everyone's IQ?",
+    "views": 3300000,
+    "duration": 831,
+    "url": "https://www.youtube.com/watch?v=2TsZSQ77E9o"
+   },
+   {
+    "id": "J0pP4q9nOAM",
+    "title": "What If You Could See Everyone's Biggest Regret?",
+    "views": 358000,
+    "duration": 1039,
+    "url": "https://www.youtube.com/watch?v=J0pP4q9nOAM"
+   },
+   {
+    "id": "rTwtWqOFPDA",
+    "title": "What If You Could See Winning Lottery Tickets?",
+    "views": 465000,
+    "duration": 993,
+    "url": "https://www.youtube.com/watch?v=rTwtWqOFPDA"
+   },
+   {
+    "id": "iKZw4OZ6S6E",
+    "title": "What If You Could See How Many People Have a Crush on You?",
+    "views": 696000,
+    "duration": 809,
+    "url": "https://www.youtube.com/watch?v=iKZw4OZ6S6E"
+   },
+   {
+    "id": "grnsQxRNEII",
+    "title": "What If You Could See How Many Partners Everyone Has Had?",
+    "views": 81000,
+    "duration": 781,
+    "url": "https://www.youtube.com/watch?v=grnsQxRNEII"
+   },
+   {
+    "id": "DK4EOHCrVvM",
+    "title": "What If You Could See Everyone's Future Wealth?",
+    "views": 2500000,
+    "duration": 648,
+    "url": "https://www.youtube.com/watch?v=DK4EOHCrVvM"
+   },
+   {
+    "id": "L3PPO4MdLyY",
+    "title": "What If You Could See How Many Days People Have Left?",
+    "views": 397000,
+    "duration": 895,
+    "url": "https://www.youtube.com/watch?v=L3PPO4MdLyY"
+   },
+   {
+    "id": "BepbYfGBO5I",
+    "title": "What If You Could See 10 Seconds Into the Future?",
+    "views": 231000,
+    "duration": 640,
+    "url": "https://www.youtube.com/watch?v=BepbYfGBO5I"
+   }
+  ],
+  "age_months": 1.2,
+  "outliers_2x": 10,
+  "outliers_3x": 10,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "single_hit": false
+  },
+  "single_hit": false
+ }
+]

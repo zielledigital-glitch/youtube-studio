@@ -1,0 +1,16 @@
+{
+ "niche": "animated survival and what-if stories",
+ "format": "simple 2D stick/character animation, 'Day 1 vs Day 30', '1 year trapped', 15-50 min full stories",
+ "judgment": {
+  "advertiser_tier": "low",
+  "production_difficulty": 3,
+  "policy_risk": "medium",
+  "notes": "tier low: cartoon style and topics likely draw kids/young teens (judgment from thumbnails, not measured). difficulty 3: consistent custom 2D characters across long runtimes. risk medium: made-for-kids classification risk."
+ },
+ "language": "en",
+ "profiles": "profB_ontopic.json",
+ "money": "../moneyB.json",
+ "trends": "../trends.json",
+ "trend_term": "not available (429)",
+ "channels_from_relevance_search": 4
+}

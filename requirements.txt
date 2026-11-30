@@ -1,0 +1,5 @@
+# Free research tooling. No API keys needed.
+# yt-dlp changes fast to keep up with YouTube: upgrade it often (pip install -U yt-dlp).
+yt-dlp>=2026.11.23
+pytrends>=4.9.2
+pillow>=10.0

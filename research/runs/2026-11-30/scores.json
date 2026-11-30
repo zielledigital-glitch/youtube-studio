@@ -1,0 +1,188 @@
+[
+ {
+  "niche": "animated survival and what-if stories",
+  "format": "simple 2D stick/character animation, 'Day 1 vs Day 30', '1 year trapped', 15-50 min full stories",
+  "language": "en",
+  "verdict": "VALIDATED",
+  "why": "8 distinct channels with 3x outliers, 5 small channels growing",
+  "opportunity": 76,
+  "scores": {
+   "demand": 72,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 37,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 9,
+   "median_of_channel_medians": 143000,
+   "channels_with_3x_outlier": [
+    "Nobody Gets In",
+    "Beanie Survives",
+    "WhatWouldYouDo",
+    "One Year Inside",
+    "TRZ_FTB",
+    "Headlamp Guy",
+    "IfYou Films",
+    "ConChaser"
+   ],
+   "channels_with_2x_outlier": 8,
+   "small_growing": [
+    "WhatWouldYouDo",
+    "One Year Inside",
+    "TRZ_FTB",
+    "Doobly",
+    "Headlamp Guy"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Nobody Gets In",
+    "Beanie Survives",
+    "IfYou Films",
+    "ConChaser"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "1/10",
+   "median_share_videos_8min_plus": 0.94,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier low: cartoon style and topics likely draw kids/young teens (judgment from thumbnails, not measured). difficulty 3: consistent custom 2D characters across long runtimes. risk medium: made-for-kids classification risk."
+  },
+  "excluded": [
+   "Doobly: reach 37.56 > 3x sample median, left out of Openness"
+  ],
+  "notes": [
+   "trends file missing: ../trends.json - scored without it"
+  ]
+ },
+ {
+  "niche": "entire history of X in N minutes, animated maps",
+  "format": "maps + illustrated scenes, 'X: 5000 BC - 2026', 15-50 min",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels from relevance search 2<3",
+  "opportunity": 80,
+  "scores": {
+   "demand": 59,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 60,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 10,
+   "median_of_channel_medians": 57500,
+   "channels_with_3x_outlier": [
+    "Animated History ",
+    "History on Maps",
+    "History in Minutes",
+    "The Entire War",
+    "Ethos",
+    "Map Empire",
+    "Genius History",
+    "Artificial History"
+   ],
+   "channels_with_2x_outlier": 9,
+   "small_growing": [
+    "Barely Accurate",
+    "History in Minutes",
+    "The Entire War",
+    "Ethos",
+    "Genius History",
+    "Artificial History"
+   ],
+   "channels_over_1M_subs": 1,
+   "fading": [
+    "Animated History ",
+    "Map Empire"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 2,
+   "tubelab_market_size_formula": 93,
+   "channels_showing_non_ad_income": "0/10",
+   "median_share_videos_8min_plus": 0.955,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 2,
+   "policy_risk": "medium",
+   "notes": "tier medium: adult general-interest history. difficulty 2: maps and illustrations, templated. risk medium: several outlier thumbnails look AI-generated; competitors now label '[NO AI]'."
+  },
+  "excluded": [
+   "Barely Accurate: reach 16.99 > 3x sample median, left out of Openness",
+   "Map Empire: reach 28.74 > 3x sample median, left out of Openness"
+  ],
+  "notes": [
+   "trends file missing: ../trends.json - scored without it"
+  ]
+ },
+ {
+  "niche": "3D reconstructions of real crashes and disasters",
+  "format": "3D re-creation + real ATC/data audio, 8-20 min, 'last N seconds' titles",
+  "language": "en",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: demand 37<50",
+  "opportunity": 72,
+  "scores": {
+   "demand": 37,
+   "breakout": 100,
+   "openness": 100,
+   "money_signal": 70,
+   "production_ease": 40
+  },
+  "evidence": {
+   "channels_scored": 8,
+   "median_of_channel_medians": 13000,
+   "channels_with_3x_outlier": [
+    "3DCrash",
+    "TALEYE",
+    "Fault Lines Official",
+    "Taking Off",
+    "Wright Sim",
+    "Retraced",
+    "Last Known Track",
+    "Rewynd3D"
+   ],
+   "channels_with_2x_outlier": 8,
+   "small_growing": [
+    "3DCrash",
+    "Last Known Track",
+    "Rewynd3D"
+   ],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "Fault Lines Official",
+    "Retraced"
+   ],
+   "openness_tubelab_formula": 100,
+   "openness_median_reach": 100,
+   "channels_from_relevance_search": 6,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "6/12",
+   "median_share_videos_8min_plus": 0.925,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 4,
+   "policy_risk": "medium",
+   "notes": "tier: adult general-interest aviation/safety audience, no buying-intent product (judgment). difficulty 4: every outlier shows 3D aircraft/scene work plus research from NTSB/ATC sources. risk medium: recent real victims; TALEYE states some scenes are AI-assisted."
+  },
+  "excluded": [
+   "TALEYE: reach 70.2 > 3x sample median, left out of Openness",
+   "Last Known Track: reach 52.35 > 3x sample median, left out of Openness"
+  ],
+  "notes": [
+   "trends file missing: ../trends.json - scored without it"
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "niche": "entire history of X in N minutes, animated maps",
+ "format": "maps + illustrated scenes, 'X: 5000 BC - 2026', 15-50 min",
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 2,
+  "policy_risk": "medium",
+  "notes": "tier medium: adult general-interest history. difficulty 2: maps and illustrations, templated. risk medium: several outlier thumbnails look AI-generated; competitors now label '[NO AI]'."
+ },
+ "language": "en",
+ "profiles": "profC_ontopic.json",
+ "money": "../moneyC.json",
+ "trends": "../trends.json",
+ "trend_term": "not available (429)",
+ "channels_from_relevance_search": 2
+}

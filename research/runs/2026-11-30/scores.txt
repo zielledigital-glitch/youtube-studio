@@ -1,0 +1,41 @@
+
+  animated survival and what-if stories  [simple 2D stick/character animation, 'Day 1 vs Day 30', '1 year trapped', 15-50 min full stories]
+    VERDICT VALIDATED  opportunity 76 🟢  - 8 distinct channels with 3x outliers, 5 small channels growing
+      demand             72 🟢
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       37 🔴
+      production_ease    60 🟡
+    channels 9, median of medians 143000, 3x-outlier channels 8, small growing 5, 1M+ channels 0, fading 4, trend not checked
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Doobly: reach 37.56 > 3x sample median, left out of Openness
+    note: trends file missing: ../trends.json - scored without it
+
+  entire history of X in N minutes, animated maps  [maps + illustrated scenes, 'X: 5000 BC - 2026', 15-50 min]
+    VERDICT PROMISING  opportunity 80 🟢  - signal on several channels but a gate is not met: channels from relevance search 2<3
+      demand             59 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       60 🟡
+      production_ease    80 🟢
+    channels 10, median of medians 57500, 3x-outlier channels 8, small growing 6, 1M+ channels 1, fading 2, trend not checked
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Barely Accurate: reach 16.99 > 3x sample median, left out of Openness
+    excluded: Map Empire: reach 28.74 > 3x sample median, left out of Openness
+    note: trends file missing: ../trends.json - scored without it
+
+  3D reconstructions of real crashes and disasters  [3D re-creation + real ATC/data audio, 8-20 min, 'last N seconds' titles]
+    VERDICT PROMISING  opportunity 72 🟢  - signal on several channels but a gate is not met: demand 37<50
+      demand             37 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       70 🟡
+      production_ease    40 🔴
+    channels 8, median of medians 13000, 3x-outlier channels 8, small growing 3, 1M+ channels 0, fading 2, trend not checked
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: TALEYE: reach 70.2 > 3x sample median, left out of Openness
+    excluded: Last Known Track: reach 52.35 > 3x sample median, left out of Openness
+    note: trends file missing: ../trends.json - scored without it
+
+  Bands: 🟢 71+  🟡 50-70  🔴 <50. Money is a visible-signal score, not revenue.
+

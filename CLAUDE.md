@@ -1,0 +1,52 @@
+# youtube-studio
+
+Research workspace for choosing a niche for a **faceless animated YouTube channel** (3D,
+stories, curiosities, science, mysteries, visual explainers, or whatever the data shows).
+
+## Current phase: research tooling only
+- The research tool is built and tested. **Do not create a channel, write scripts or produce
+  videos** until the user explicitly starts that phase.
+- Do not start a new research run unless the user asks for one.
+- Next step when the user asks: a full run of `youtube-niche-finder-free` with the complete seed list
+  (`.claude/skills/youtube-niche-finder-free/references/seed-queries.md`), not just the 3 test niches.
+
+## Start of every session
+1. `bash scripts/setup.sh` - installs or upgrades yt-dlp, pytrends and Pillow, then runs the gate
+   tests. Cloud sessions start from a fresh container, so this is needed each time there.
+2. Read `research/STATUS.md` for where the work stands.
+
+## Hard rules (permanent)
+- **Free sources only:** public YouTube through yt-dlp (metadata only, never media downloads), web
+  search, Google Trends, and these TubeLab tools: `get_credits_balance`, `get_channel`,
+  `get_channel_videos`, `get_channel_shorts`, `get_video`, `get_video_transcript`,
+  `get_video_comments`.
+- **Never call** TubeLab `search_channels`, `search_outliers`, `search_related_channels`,
+  `search_related_outliers` or `search_trending_formats`. No credits, paid APIs, API keys,
+  subscriptions, cookies or logged-in sessions. The skills in `reference/tubelab-research-skills/`
+  call those paid searches: they are reference material, never run them.
+- **No invented numbers.** Every figure comes from a saved tool output. Revenue, RPM and AdSense
+  status are not public: never state them as figures. Views are not revenue.
+- **One viral video validates nothing.** Verdicts come from `score_niche.py` and its gates; never
+  override a verdict by hand.
+- Separate fact, inference and judgment in every report. Label judgment calls with their reason.
+- Never commit credentials, tokens, cookies or `.env` files.
+
+## Layout
+| Path | What |
+|---|---|
+| `.claude/skills/youtube-niche-finder-free/` | The research skill: SKILL.md, scripts, references, tests |
+| `.claude/skills/yt-*/` | 11 production skills from Jakeschincariol/youtube-agent-skill (MIT), for later phases |
+| `reference/tubelab-research-skills/` | TubeLabHQ/youtube-research-skills (MIT), read-only source of the method |
+| `research/runs/YYYY-MM-DD/` | One folder per research run: raw data, profiles, scores, report |
+| `research/STATUS.md` | Checkpoint: what is done, what is open, next action |
+| `templates/voice.md` | Voice profile template used by the yt-* skills |
+| `scripts/setup.sh` | Tool install / upgrade + tests |
+
+## Known environment limits
+- From cloud IPs YouTube sometimes answers single-video pages with "Sign in to confirm you're not
+  a bot". Do not use cookies; fall back to TubeLab `get_video` (free) or report the gap.
+- Google Trends via pytrends often returns 429 from cloud IPs. Retry later or read
+  trends.google.com by hand; never guess a direction.
+- TubeLab `get_channel` responses are ~75K characters and get saved to a file: parse, never echo.
+- Run `python3 .claude/skills/youtube-niche-finder-free/tests/test_gates.py` after editing
+  `score_niche.py`. Every gate must PASS.

@@ -1,0 +1,2945 @@
+[
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "3DCrash",
+  "channel_id": "UCGAiy7Po03FjOfwAI9ZvT2g",
+  "handle": "@3dcrash",
+  "url": "https://www.youtube.com/channel/UCGAiy7Po03FjOfwAI9ZvT2g",
+  "videos_sampled": 60,
+  "median_views": 23500,
+  "average_views": 100526,
+  "cv": 2.52,
+  "max_views": 1700000,
+  "subscribers": 32500,
+  "reach_avg_views_per_sub": 3.09,
+  "median_duration_s": 465,
+  "share_over_8min": 0.45,
+  "momentum_new10_vs_prev10": 1.55,
+  "newest_upload": "20261127",
+  "total_long_videos": 68,
+  "first_upload": "20251214",
+  "outliers": [
+   {
+    "id": "fnRsgYy-yU4",
+    "title": "3D Reconstruction of Ayrton Senna’s Fatal Crash.",
+    "views": 1700000,
+    "duration": 466,
+    "url": "https://www.youtube.com/watch?v=fnRsgYy-yU4",
+    "neighbour_ratio": 250.0
+   },
+   {
+    "id": "P3Uz_qs2Dcc",
+    "title": "3D Reconstruction of Marco Simoncelli's MotoGP Fatal Crash",
+    "views": 377000,
+    "duration": 311,
+    "url": "https://www.youtube.com/watch?v=P3Uz_qs2Dcc",
+    "neighbour_ratio": 27.93
+   },
+   {
+    "id": "7O-PHymGHxI",
+    "title": "3D Reconstruction of Gilles Villeneuve’s F1 Fatal Crash.",
+    "views": 406000,
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=7O-PHymGHxI",
+    "neighbour_ratio": 18.45
+   },
+   {
+    "id": "YKjPFU4VGwM",
+    "title": "3D Reconstruction of Princess Diana’s Fatal Crash.",
+    "views": 947000,
+    "duration": 481,
+    "url": "https://www.youtube.com/watch?v=YKjPFU4VGwM",
+    "neighbour_ratio": 17.06
+   },
+   {
+    "id": "vsYCgJnLWHE",
+    "title": "3D Reconstruction of Jim Clark’s Fatal Crash",
+    "views": 111000,
+    "duration": 373,
+    "url": "https://www.youtube.com/watch?v=vsYCgJnLWHE",
+    "neighbour_ratio": 10.09
+   },
+   {
+    "id": "5ERG8stizv0",
+    "title": "3D Reconstruction of Roland Ratzenberger’s Fatal F1 Crash",
+    "views": 140000,
+    "duration": 427,
+    "url": "https://www.youtube.com/watch?v=5ERG8stizv0",
+    "neighbour_ratio": 6.97
+   },
+   {
+    "id": "ELqt5Npi0Zo",
+    "title": "3D Reconstruction of James Dean’s Fatal Crash.",
+    "views": 397000,
+    "duration": 481,
+    "url": "https://www.youtube.com/watch?v=ELqt5Npi0Zo",
+    "neighbour_ratio": 6.9
+   },
+   {
+    "id": "s8mLaOznQkg",
+    "title": "3D Reconstruction of Henri Toivonen and Sergio Cresto’s Rally Crash.",
+    "views": 52000,
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=s8mLaOznQkg",
+    "neighbour_ratio": 5.2
+   },
+   {
+    "id": "2ypc8CIqwHw",
+    "title": "3D Reconstruction of Tom Pryce's Fatal Formula 1 Crash",
+    "views": 67000,
+    "duration": 370,
+    "url": "https://www.youtube.com/watch?v=2ypc8CIqwHw",
+    "neighbour_ratio": 4.96
+   },
+   {
+    "id": "HRX9arQcmQk",
+    "title": "3D Reconstruction of Lisa Lopes's Fatal Crash",
+    "views": 94000,
+    "duration": 355,
+    "url": "https://www.youtube.com/watch?v=HRX9arQcmQk",
+    "neighbour_ratio": 4.59
+   },
+   {
+    "id": "E6QGjnyibeg",
+    "title": "3D Reconstruction of Oliver Tree's Fatal Crash",
+    "views": 89000,
+    "duration": 436,
+    "url": "https://www.youtube.com/watch?v=E6QGjnyibeg",
+    "neighbour_ratio": 4.34
+   },
+   {
+    "id": "jSruK2kKbYE",
+    "title": "3D Reconstruction of Marc Surer’s Brutal Rally Crash.",
+    "views": 34000,
+    "duration": 496,
+    "url": "https://www.youtube.com/watch?v=jSruK2kKbYE",
+    "neighbour_ratio": 4.05
+   },
+   {
+    "id": "cE_E2EEw9mQ",
+    "title": "3D Reconstruction of Anthoine Hubert's F2 Fatal Crash",
+    "views": 95000,
+    "duration": 443,
+    "url": "https://www.youtube.com/watch?v=cE_E2EEw9mQ",
+    "neighbour_ratio": 4.04
+   },
+   {
+    "id": "a14tVW-Ekzs",
+    "title": "3D Reconstruction of François Cevert’s Fatal F1 Crash.",
+    "views": 169000,
+    "duration": 489,
+    "url": "https://www.youtube.com/watch?v=a14tVW-Ekzs",
+    "neighbour_ratio": 3.84
+   },
+   {
+    "id": "Er15-xbN6rc",
+    "title": "3D Reconstruction of Anne Heche’s Fatal Crash",
+    "views": 41000,
+    "duration": 381,
+    "url": "https://www.youtube.com/watch?v=Er15-xbN6rc",
+    "neighbour_ratio": 3.73
+   },
+   {
+    "id": "dtRb_LTle30",
+    "title": "3D Reconstruction of Jochen Rindt’s F1 Fatal Crash.",
+    "views": 151000,
+    "duration": 407,
+    "url": "https://www.youtube.com/watch?v=dtRb_LTle30",
+    "neighbour_ratio": 3.43
+   },
+   {
+    "id": "u1Lhs60Id6Y",
+    "title": "3D Reconstruction of Gordon Smiley's Fatal Crash.",
+    "views": 50000,
+    "duration": 454,
+    "url": "https://www.youtube.com/watch?v=u1Lhs60Id6Y",
+    "neighbour_ratio": 3.23
+   },
+   {
+    "id": "pdMA_Pi369A",
+    "title": "3D Reconstruction of Ryan Dunn’s Fatal Crash.",
+    "views": 176000,
+    "duration": 410,
+    "url": "https://www.youtube.com/watch?v=pdMA_Pi369A",
+    "neighbour_ratio": 3.06
+   },
+   {
+    "id": "cfVV50-LHkk",
+    "title": "3D Reconstruction of Shoya Tomizawa’s Fatal Moto2 Crash",
+    "views": 35000,
+    "duration": 393,
+    "url": "https://www.youtube.com/watch?v=cfVV50-LHkk",
+    "neighbour_ratio": 2.5
+   }
+  ],
+  "videos": [
+   {
+    "id": "5hpUW3xYVik",
+    "title": "3D Reconstruction of the World Trade Center Collapse",
+    "views": 1600,
+    "duration": 673,
+    "url": "https://www.youtube.com/watch?v=5hpUW3xYVik"
+   },
+   {
+    "id": "f0MkimafT8c",
+    "title": "3D Reconstruction of the Hindenburg Accident",
+    "views": 2400,
+    "duration": 471,
+    "url": "https://www.youtube.com/watch?v=f0MkimafT8c"
+   },
+   {
+    "id": "2p0FwawDcM4",
+    "title": "3D Reconstruction of the Learjet 60 Crash",
+    "views": 95000,
+    "duration": 498,
+    "url": "https://www.youtube.com/watch?v=2p0FwawDcM4"
+   },
+   {
+    "id": "neY359B3zcc",
+    "title": "3D Reconstruction of the Attempted Hijacking of Flydubai Flight FZ1073",
+    "views": 2900,
+    "duration": 431,
+    "url": "https://www.youtube.com/watch?v=neY359B3zcc"
+   },
+   {
+    "id": "5ERG8stizv0",
+    "title": "3D Reconstruction of Roland Ratzenberger’s Fatal F1 Crash",
+    "views": 140000,
+    "duration": 427,
+    "url": "https://www.youtube.com/watch?v=5ERG8stizv0"
+   },
+   {
+    "id": "-bckJcIsAgQ",
+    "title": "3D Reconstruction of Tupac’s Fatal Shooting",
+    "views": 4200,
+    "duration": 434,
+    "url": "https://www.youtube.com/watch?v=-bckJcIsAgQ"
+   },
+   {
+    "id": "SmYKOE5LPB4",
+    "title": "3D Reconstruction of Senna and Prost’s Controversial 1989 F1 Crash",
+    "views": 36000,
+    "duration": 509,
+    "url": "https://www.youtube.com/watch?v=SmYKOE5LPB4"
+   },
+   {
+    "id": "W-yMW4kVv3s",
+    "title": "3D Reconstruction of the Attack on Donald Trump",
+    "views": 2400,
+    "duration": 378,
+    "url": "https://www.youtube.com/watch?v=W-yMW4kVv3s"
+   },
+   {
+    "id": "Er15-xbN6rc",
+    "title": "3D Reconstruction of Anne Heche’s Fatal Crash",
+    "views": 41000,
+    "duration": 381,
+    "url": "https://www.youtube.com/watch?v=Er15-xbN6rc"
+   },
+   {
+    "id": "vsYCgJnLWHE",
+    "title": "3D Reconstruction of Jim Clark’s Fatal Crash",
+    "views": 111000,
+    "duration": 373,
+    "url": "https://www.youtube.com/watch?v=vsYCgJnLWHE"
+   },
+   {
+    "id": "MzFV76_drRQ",
+    "title": "How U.S. Captured Nicolás Maduro?",
+    "views": 1900,
+    "duration": 363,
+    "url": "https://www.youtube.com/watch?v=MzFV76_drRQ"
+   },
+   {
+    "id": "cfVV50-LHkk",
+    "title": "3D Reconstruction of Shoya Tomizawa’s Fatal Moto2 Crash",
+    "views": 35000,
+    "duration": 393,
+    "url": "https://www.youtube.com/watch?v=cfVV50-LHkk"
+   },
+   {
+    "id": "8IOipLYx09c",
+    "title": "3D Reconstruction of Vince Zampella's Fatal Crash",
+    "views": 14000,
+    "duration": 327,
+    "url": "https://www.youtube.com/watch?v=8IOipLYx09c"
+   },
+   {
+    "id": "ZGEwnWuxn5A",
+    "title": "3D Reconstruction of Fernando Alonso's 2016 Formula 1 Crash",
+    "views": 8000,
+    "duration": 485,
+    "url": "https://www.youtube.com/watch?v=ZGEwnWuxn5A"
+   },
+   {
+    "id": "8AxqS_8C3ZU",
+    "title": "3D Reconstruction of the Apollo 13 Disaster",
+    "views": 3400,
+    "duration": 489,
+    "url": "https://www.youtube.com/watch?v=8AxqS_8C3ZU"
+   },
+   {
+    "id": "eQ05aMBYfGU",
+    "title": "3D Reconstruction of Ronnie Peterson's Formula 1 Fatal Crash",
+    "views": 14000,
+    "duration": 464,
+    "url": "https://www.youtube.com/watch?v=eQ05aMBYfGU"
+   },
+   {
+    "id": "P3Uz_qs2Dcc",
+    "title": "3D Reconstruction of Marco Simoncelli's MotoGP Fatal Crash",
+    "views": 377000,
+    "duration": 311,
+    "url": "https://www.youtube.com/watch?v=P3Uz_qs2Dcc"
+   },
+   {
+    "id": "2ypc8CIqwHw",
+    "title": "3D Reconstruction of Tom Pryce's Fatal Formula 1 Crash",
+    "views": 67000,
+    "duration": 370,
+    "url": "https://www.youtube.com/watch?v=2ypc8CIqwHw"
+   },
+   {
+    "id": "RQ_VJLnbU_g",
+    "title": "3D Reconstruction of Jann Mardenborough's Crash",
+    "views": 12000,
+    "duration": 387,
+    "url": "https://www.youtube.com/watch?v=RQ_VJLnbU_g"
+   },
+   {
+    "id": "3lnohAtIjUw",
+    "title": "3D Reconstruction of the Bottas and Russell F1 Crash",
+    "views": 2600,
+    "duration": 455,
+    "url": "https://www.youtube.com/watch?v=3lnohAtIjUw"
+   },
+   {
+    "id": "3OQ1bnG-F1g",
+    "title": "3D Reconstruction of the Chernobyl Nuclear Explosion",
+    "views": 13000,
+    "duration": 602,
+    "url": "https://www.youtube.com/watch?v=3OQ1bnG-F1g"
+   },
+   {
+    "id": "cE_E2EEw9mQ",
+    "title": "3D Reconstruction of Anthoine Hubert's F2 Fatal Crash",
+    "views": 95000,
+    "duration": 443,
+    "url": "https://www.youtube.com/watch?v=cE_E2EEw9mQ"
+   },
+   {
+    "id": "E6QGjnyibeg",
+    "title": "3D Reconstruction of Oliver Tree's Fatal Crash",
+    "views": 89000,
+    "duration": 436,
+    "url": "https://www.youtube.com/watch?v=E6QGjnyibeg"
+   },
+   {
+    "id": "md0yoqoRXoA",
+    "title": "3D Reconstruction of the Aaliyah Fatal Plane Crash",
+    "views": 19000,
+    "duration": 357,
+    "url": "https://www.youtube.com/watch?v=md0yoqoRXoA"
+   },
+   {
+    "id": "HRX9arQcmQk",
+    "title": "3D Reconstruction of Lisa Lopes's Fatal Crash",
+    "views": 94000,
+    "duration": 355,
+    "url": "https://www.youtube.com/watch?v=HRX9arQcmQk"
+   },
+   {
+    "id": "j8eOO7mMJNQ",
+    "title": "3D Reconstruction of Felipe Massa's F1 Crash",
+    "views": 22000,
+    "duration": 374,
+    "url": "https://www.youtube.com/watch?v=j8eOO7mMJNQ"
+   },
+   {
+    "id": "pJ6-NYRV7Yc",
+    "title": "3D Reconstruction of Sophia Flörsch's F3 Crash.",
+    "views": 25000,
+    "duration": 428,
+    "url": "https://www.youtube.com/watch?v=pJ6-NYRV7Yc"
+   },
+   {
+    "id": "r2vo7MwfDmo",
+    "title": "3D Reconstruction of Operation Neptune Spear.",
+    "views": 6300,
+    "duration": 509,
+    "url": "https://www.youtube.com/watch?v=r2vo7MwfDmo"
+   },
+   {
+    "id": "tFyzF92h_fg",
+    "title": "3D Reconstruction of Wolfgang von Trips’ Fatal F1 Crash.",
+    "views": 32000,
+    "duration": 389,
+    "url": "https://www.youtube.com/watch?v=tFyzF92h_fg"
+   },
+   {
+    "id": "Qxr4NlTaubU",
+    "title": "3D Reconstruction of Charlie Kirk's Assassination.",
+    "views": 14000,
+    "duration": 386,
+    "url": "https://www.youtube.com/watch?v=Qxr4NlTaubU"
+   },
+   {
+    "id": "WgWEmOJ9Ri8",
+    "title": "3D Reconstruction of Michael Park’s Fatal Rally Crash.",
+    "views": 15000,
+    "duration": 375,
+    "url": "https://www.youtube.com/watch?v=WgWEmOJ9Ri8"
+   },
+   {
+    "id": "rT6eEIsyAy8",
+    "title": "3D Reconstruction of Fukushima’s Nuclear Disaster",
+    "views": 4300,
+    "duration": 604,
+    "url": "https://www.youtube.com/watch?v=rT6eEIsyAy8"
+   },
+   {
+    "id": "4D_ezbB_Lyw",
+    "title": "3D Reconstruction of Potomac Air Disaster.",
+    "views": 14000,
+    "duration": 483,
+    "url": "https://www.youtube.com/watch?v=4D_ezbB_Lyw"
+   },
+   {
+    "id": "u1Lhs60Id6Y",
+    "title": "3D Reconstruction of Gordon Smiley's Fatal Crash.",
+    "views": 50000,
+    "duration": 454,
+    "url": "https://www.youtube.com/watch?v=u1Lhs60Id6Y"
+   },
+   {
+    "id": "FrbCrwiHIBY",
+    "title": "3D Reconstruction of Germanwings Flight 9525.",
+    "views": 7900,
+    "duration": 452,
+    "url": "https://www.youtube.com/watch?v=FrbCrwiHIBY"
+   },
+   {
+    "id": "m4CDRuop6xE",
+    "title": "3D Reconstruction of the Costa Concordia Shipwreck.",
+    "views": 16000,
+    "duration": 545,
+    "url": "https://www.youtube.com/watch?v=m4CDRuop6xE"
+   },
+   {
+    "id": "XHBF1KGiAVY",
+    "title": "3D Reconstruction of Lorenzo Bandini’s Fatal F1 Crash.",
+    "views": 47000,
+    "duration": 470,
+    "url": "https://www.youtube.com/watch?v=XHBF1KGiAVY"
+   },
+   {
+    "id": "a14tVW-Ekzs",
+    "title": "3D Reconstruction of François Cevert’s Fatal F1 Crash.",
+    "views": 169000,
+    "duration": 489,
+    "url": "https://www.youtube.com/watch?v=a14tVW-Ekzs"
+   },
+   {
+    "id": "QnayeRuJrgY",
+    "title": "3D Reconstruction of the Concorde’s Crash.",
+    "views": 21000,
+    "duration": 499,
+    "url": "https://www.youtube.com/watch?v=QnayeRuJrgY"
+   },
+   {
+    "id": "dtRb_LTle30",
+    "title": "3D Reconstruction of Jochen Rindt’s F1 Fatal Crash.",
+    "views": 151000,
+    "duration": 407,
+    "url": "https://www.youtube.com/watch?v=dtRb_LTle30"
+   },
+   {
+    "id": "kS3nDH76vkE",
+    "title": "3D Reconstruction of John F. Kennedy Jr.’s Plane Crash.",
+    "views": 59000,
+    "duration": 481,
+    "url": "https://www.youtube.com/watch?v=kS3nDH76vkE"
+   },
+   {
+    "id": "ELqt5Npi0Zo",
+    "title": "3D Reconstruction of James Dean’s Fatal Crash.",
+    "views": 397000,
+    "duration": 481,
+    "url": "https://www.youtube.com/watch?v=ELqt5Npi0Zo"
+   },
+   {
+    "id": "q8iK7KbEUbk",
+    "title": "3D Reconstruction of the Challenger’s Disaster.",
+    "views": 41000,
+    "duration": 482,
+    "url": "https://www.youtube.com/watch?v=q8iK7KbEUbk"
+   },
+   {
+    "id": "u8xaVEW9iSI",
+    "title": "3D Reconstruction of LaGuardia Airport’s Collision.",
+    "views": 7900,
+    "duration": 487,
+    "url": "https://www.youtube.com/watch?v=u8xaVEW9iSI"
+   },
+   {
+    "id": "Rw6KkZ8VYTw",
+    "title": "3D Reconstruction of Jules Bianchi’s Fatal Crash.",
+    "views": 56000,
+    "duration": 414,
+    "url": "https://www.youtube.com/watch?v=Rw6KkZ8VYTw"
+   },
+   {
+    "id": "imVUPMZhjV0",
+    "title": "3D Reconstruction of Diogo Jota’s Fatal Crash.",
+    "views": 59000,
+    "duration": 490,
+    "url": "https://www.youtube.com/watch?v=imVUPMZhjV0"
+   },
+   {
+    "id": "SStzg9hh0cI",
+    "title": "3D Reconstruction of the Space Shuttle Columbia Disaster (STS 107).",
+    "views": 98000,
+    "duration": 453,
+    "url": "https://www.youtube.com/watch?v=SStzg9hh0cI"
+   },
+   {
+    "id": "zzBul89v1DM",
+    "title": "3D Reconstruction of Nagasaki’s Atomic Explosion.",
+    "views": 12000,
+    "duration": 541,
+    "url": "https://www.youtube.com/watch?v=zzBul89v1DM"
+   },
+   {
+    "id": "pdMA_Pi369A",
+    "title": "3D Reconstruction of Ryan Dunn’s Fatal Crash.",
+    "views": 176000,
+    "duration": 410,
+    "url": "https://www.youtube.com/watch?v=pdMA_Pi369A"
+   },
+   {
+    "id": "kN7LpAPawQs",
+    "title": "3D Reconstruction of Hiroshima’s Atomic Explosion.",
+    "views": 84000,
+    "duration": 606,
+    "url": "https://www.youtube.com/watch?v=kN7LpAPawQs"
+   },
+   {
+    "id": "YKjPFU4VGwM",
+    "title": "3D Reconstruction of Princess Diana’s Fatal Crash.",
+    "views": 947000,
+    "duration": 481,
+    "url": "https://www.youtube.com/watch?v=YKjPFU4VGwM"
+   },
+   {
+    "id": "gXJoRYhAKbE",
+    "title": "3D Reconstruction of Odisha Balasore Train Tragedy.",
+    "views": 1700,
+    "duration": 481,
+    "url": "https://www.youtube.com/watch?v=gXJoRYhAKbE"
+   },
+   {
+    "id": "4KZDNxIeF7U",
+    "title": "3D Reconstruction of the GOL Flight 1907 Air Disaster",
+    "views": 10000,
+    "duration": 456,
+    "url": "https://www.youtube.com/watch?v=4KZDNxIeF7U"
+   },
+   {
+    "id": "7O-PHymGHxI",
+    "title": "3D Reconstruction of Gilles Villeneuve’s F1 Fatal Crash.",
+    "views": 406000,
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=7O-PHymGHxI"
+   },
+   {
+    "id": "MmB8-HBQyOk",
+    "title": "3D Reconstruction of Titanic’s Sinking",
+    "views": 5600,
+    "duration": 591,
+    "url": "https://www.youtube.com/watch?v=MmB8-HBQyOk"
+   },
+   {
+    "id": "s8mLaOznQkg",
+    "title": "3D Reconstruction of Henri Toivonen and Sergio Cresto’s Rally Crash.",
+    "views": 52000,
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=s8mLaOznQkg"
+   },
+   {
+    "id": "jSruK2kKbYE",
+    "title": "3D Reconstruction of Marc Surer’s Brutal Rally Crash.",
+    "views": 34000,
+    "duration": 496,
+    "url": "https://www.youtube.com/watch?v=jSruK2kKbYE"
+   },
+   {
+    "id": "mXK-rYNJnG0",
+    "title": "3D Reconstruction of the 1956 Grand Canyon Air Disaster.",
+    "views": 2700,
+    "duration": 485,
+    "url": "https://www.youtube.com/watch?v=mXK-rYNJnG0"
+   },
+   {
+    "id": "2hJNXoTbMas",
+    "title": "3D Reconstruction of Romain Grosjean’s F1 Crash.",
+    "views": 6800,
+    "duration": 508,
+    "url": "https://www.youtube.com/watch?v=2hJNXoTbMas"
+   },
+   {
+    "id": "fnRsgYy-yU4",
+    "title": "3D Reconstruction of Ayrton Senna’s Fatal Crash.",
+    "views": 1700000,
+    "duration": 466,
+    "url": "https://www.youtube.com/watch?v=fnRsgYy-yU4"
+   }
+  ],
+  "age_months": 11.5,
+  "outliers_2x": 19,
+  "outliers_3x": 18,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": false,
+  "reach_median_views_per_sub": 0.72
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "TALEYE",
+  "channel_id": "UC_9A1c12YJXjADklUU2MVug",
+  "handle": "@TALEYE",
+  "url": "https://www.youtube.com/channel/UC_9A1c12YJXjADklUU2MVug",
+  "videos_sampled": 15,
+  "median_views": 935,
+  "average_views": 309573,
+  "cv": 3.53,
+  "max_views": 4400000,
+  "subscribers": 4410,
+  "reach_avg_views_per_sub": 70.2,
+  "median_duration_s": 525,
+  "share_over_8min": 0.8,
+  "newest_upload": "20261130",
+  "total_long_videos": 15,
+  "first_upload": null,
+  "outliers": [
+   {
+    "id": "Szd5g7vt8R8",
+    "title": "The Last 77 Seconds of the Florida Learjet 60 Before The Crash",
+    "views": 4400000,
+    "duration": 521,
+    "url": "https://www.youtube.com/watch?v=Szd5g7vt8R8",
+    "neighbour_ratio": 3666.67
+   },
+   {
+    "id": "M6Gh8Sf5iJk",
+    "title": "6 Killed: What Really Happened to the Cessna 210 Off the Mississippi Coast?",
+    "views": 59000,
+    "duration": 511,
+    "url": "https://www.youtube.com/watch?v=M6Gh8Sf5iJk",
+    "neighbour_ratio": 107.86
+   },
+   {
+    "id": "VcqZvEV8Dfg",
+    "title": "What the Florida Learjet's Data Was Hiding",
+    "views": 85000,
+    "duration": 633,
+    "url": "https://www.youtube.com/watch?v=VcqZvEV8Dfg",
+    "neighbour_ratio": 90.91
+   },
+   {
+    "id": "UTguqPOesgw",
+    "title": "The Last 8 Seconds Before Two Helicopters Collided Near Everest",
+    "views": 9600,
+    "duration": 547,
+    "url": "https://www.youtube.com/watch?v=UTguqPOesgw",
+    "neighbour_ratio": 8.99
+   },
+   {
+    "id": "vfR3iVl40RQ",
+    "title": "This Learjet Had Already Failed Once. 179 Days Before the Crash",
+    "views": 4900,
+    "duration": 734,
+    "url": "https://www.youtube.com/watch?v=vfR3iVl40RQ",
+    "neighbour_ratio": 6.74
+   }
+  ],
+  "videos": [
+   {
+    "id": "4EtjQ4HQFzo",
+    "title": "6 Thanksgiving Flights. 6 Pilots. 21 People Killed!",
+    "views": 232,
+    "duration": 926,
+    "url": "https://www.youtube.com/watch?v=4EtjQ4HQFzo"
+   },
+   {
+    "id": "xJhxcXvQ7Z4",
+    "title": "What You'd Have Felt on This Plane During the LA Earthquake",
+    "views": 80000,
+    "duration": 608,
+    "url": "https://www.youtube.com/watch?v=xJhxcXvQ7Z4"
+   },
+   {
+    "id": "eQQzrmmbZFE",
+    "title": "One Box Stopped Every Flight in America",
+    "views": 160,
+    "duration": 525,
+    "url": "https://www.youtube.com/watch?v=eQQzrmmbZFE"
+   },
+   {
+    "id": "u1o2bn1vfmk",
+    "title": "The Last 56 Seconds of the Miami FedEx MD-11 Before It Ran Off the Runway",
+    "views": 621,
+    "duration": 497,
+    "url": "https://www.youtube.com/watch?v=u1o2bn1vfmk"
+   },
+   {
+    "id": "M6Gh8Sf5iJk",
+    "title": "6 Killed: What Really Happened to the Cessna 210 Off the Mississippi Coast?",
+    "views": 59000,
+    "duration": 511,
+    "url": "https://www.youtube.com/watch?v=M6Gh8Sf5iJk"
+   },
+   {
+    "id": "eG0uOHtgmGE",
+    "title": "Amtrak vs Bulldozer, 95 Passengers on Board | Reconstructed in 3D",
+    "views": 205,
+    "duration": 546,
+    "url": "https://www.youtube.com/watch?v=eG0uOHtgmGE"
+   },
+   {
+    "id": "vfR3iVl40RQ",
+    "title": "This Learjet Had Already Failed Once. 179 Days Before the Crash",
+    "views": 4900,
+    "duration": 734,
+    "url": "https://www.youtube.com/watch?v=vfR3iVl40RQ"
+   },
+   {
+    "id": "2y-ch5ZNaqA",
+    "title": "The Last 30 Seconds of Flight 5342 Until the Black Hawk Collision",
+    "views": 473,
+    "duration": 887,
+    "url": "https://www.youtube.com/watch?v=2y-ch5ZNaqA"
+   },
+   {
+    "id": "SpwoZuqdWQ4",
+    "title": "What Happened in the First 3 Seconds of the Florida Learjet's Dive?",
+    "views": 935,
+    "duration": 450,
+    "url": "https://www.youtube.com/watch?v=SpwoZuqdWQ4"
+   },
+   {
+    "id": "hoFcEPrH2F0",
+    "title": "What If You Were on the Riverboat the Tanker Hit? (3D Reconstruction)",
+    "views": 440,
+    "duration": 458,
+    "url": "https://www.youtube.com/watch?v=hoFcEPrH2F0"
+   },
+   {
+    "id": "nmexrfStQEo",
+    "title": "Who Was Really at Fault in the LAX Near Collision?",
+    "views": 1200,
+    "duration": 516,
+    "url": "https://www.youtube.com/watch?v=nmexrfStQEo"
+   },
+   {
+    "id": "xc68Za-Petc",
+    "title": "They Found the Learjet's Black Box Here's What We Know Now",
+    "views": 834,
+    "duration": 459,
+    "url": "https://www.youtube.com/watch?v=xc68Za-Petc"
+   },
+   {
+    "id": "VcqZvEV8Dfg",
+    "title": "What the Florida Learjet's Data Was Hiding",
+    "views": 85000,
+    "duration": 633,
+    "url": "https://www.youtube.com/watch?v=VcqZvEV8Dfg"
+   },
+   {
+    "id": "UTguqPOesgw",
+    "title": "The Last 8 Seconds Before Two Helicopters Collided Near Everest",
+    "views": 9600,
+    "duration": 547,
+    "url": "https://www.youtube.com/watch?v=UTguqPOesgw"
+   },
+   {
+    "id": "Szd5g7vt8R8",
+    "title": "The Last 77 Seconds of the Florida Learjet 60 Before The Crash",
+    "views": 4400000,
+    "duration": 521,
+    "url": "https://www.youtube.com/watch?v=Szd5g7vt8R8"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 5,
+  "outliers_3x": 5,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": false,
+   "fading": false,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": false,
+  "reach_median_views_per_sub": 0.21
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Fault Lines Official",
+  "channel_id": "UCB389sx-L4Jiy79-K0kGUiA",
+  "handle": "@FaultLinesOficial",
+  "url": "https://www.youtube.com/channel/UCB389sx-L4Jiy79-K0kGUiA",
+  "videos_sampled": 21,
+  "median_views": 6500,
+  "average_views": 134601,
+  "cv": 3.06,
+  "max_views": 1900000,
+  "subscribers": 11100,
+  "reach_avg_views_per_sub": 12.13,
+  "median_duration_s": 647,
+  "share_over_8min": 0.9,
+  "momentum_new10_vs_prev10": 0.03,
+  "newest_upload": "20261130",
+  "total_long_videos": 21,
+  "first_upload": null,
+  "outliers": [
+   {
+    "id": "dcfldWqanJc",
+    "title": "The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details)",
+    "views": 1900000,
+    "duration": 608,
+    "url": "https://www.youtube.com/watch?v=dcfldWqanJc",
+    "neighbour_ratio": 105.56
+   },
+   {
+    "id": "_peYDAe_PQI",
+    "title": "The Florida Learjet Crash Explained: 60 Seconds From 35,000 Feet (What We Know) - Final Mayday Call",
+    "views": 555000,
+    "duration": 587,
+    "url": "https://www.youtube.com/watch?v=_peYDAe_PQI",
+    "neighbour_ratio": 33.64
+   },
+   {
+    "id": "VVNjHOq8GbU",
+    "title": "Tanker Slams Into Docked Cruise Ship in New Orleans: Why It Capsized",
+    "views": 119000,
+    "duration": 695,
+    "url": "https://www.youtube.com/watch?v=VVNjHOq8GbU",
+    "neighbour_ratio": 17.0
+   },
+   {
+    "id": "O2I5drYXV0k",
+    "title": "The Florida Learjet Crash: The Complete Investigation (New Details)",
+    "views": 90000,
+    "duration": 2299,
+    "url": "https://www.youtube.com/watch?v=O2I5drYXV0k",
+    "neighbour_ratio": 10.91
+   },
+   {
+    "id": "HEaGzO5tM9Y",
+    "title": "New Evidence in the Florida Learjet Crash: Every Clue, Checked",
+    "views": 6500,
+    "duration": 1801,
+    "url": "https://www.youtube.com/watch?v=HEaGzO5tM9Y",
+    "neighbour_ratio": 4.06
+   },
+   {
+    "id": "1scubv3njzs",
+    "title": "16 Days After the Greenacres Learjet Crash, This Is What Investigators Have",
+    "views": 7500,
+    "duration": 639,
+    "url": "https://www.youtube.com/watch?v=1scubv3njzs",
+    "neighbour_ratio": 3.41
+   },
+   {
+    "id": "CZKWRmvIOM4",
+    "title": "A Stopped Train, Hit From Behind: The El-Ayyat Collision in Egypt",
+    "views": 52000,
+    "duration": 548,
+    "url": "https://www.youtube.com/watch?v=CZKWRmvIOM4",
+    "neighbour_ratio": 3.15
+   },
+   {
+    "id": "LsU9WeWNkPg",
+    "title": "Why Didn't Anything Stop This Train? Spain's High-Speed Crash, Rebuilt in 3D",
+    "views": 44000,
+    "duration": 593,
+    "url": "https://www.youtube.com/watch?v=LsU9WeWNkPg",
+    "neighbour_ratio": 2.93
+   }
+  ],
+  "videos": [
+   {
+    "id": "kqiQnBcgoqE",
+    "title": "The 1978 Repair That Brought Down JAL 123 · Full Case",
+    "views": 7,
+    "duration": 1250,
+    "url": "https://www.youtube.com/watch?v=kqiQnBcgoqE"
+   },
+   {
+    "id": "_Z27XENl04M",
+    "title": "Is a Bigger LA Earthquake Coming? What the USGS Numbers Say",
+    "views": 287,
+    "duration": 913,
+    "url": "https://www.youtube.com/watch?v=_Z27XENl04M"
+   },
+   {
+    "id": "-GgiGuYdVgY",
+    "title": "The Loose Terminal Wire That Took Down Baltimore's Bridge",
+    "views": 116,
+    "duration": 1291,
+    "url": "https://www.youtube.com/watch?v=-GgiGuYdVgY"
+   },
+   {
+    "id": "syN1GZBrgyM",
+    "title": "Mississippi Plane Crash: What the Data Shows | Cessna 210",
+    "views": 642,
+    "duration": 567,
+    "url": "https://www.youtube.com/watch?v=syN1GZBrgyM"
+   },
+   {
+    "id": "wBSTTfOgl8g",
+    "title": "The Army Blows Up 5 Tons of Lead Azide in Iowa — Why It Couldn't Just Be Moved",
+    "views": 339,
+    "duration": 292,
+    "url": "https://www.youtube.com/watch?v=wBSTTfOgl8g"
+   },
+   {
+    "id": "nJvHoP8Szjc",
+    "title": "The Tragic Story of Alaska Airlines Flight 261",
+    "views": 239,
+    "duration": 1377,
+    "url": "https://www.youtube.com/watch?v=nJvHoP8Szjc"
+   },
+   {
+    "id": "HEaGzO5tM9Y",
+    "title": "New Evidence in the Florida Learjet Crash: Every Clue, Checked",
+    "views": 6500,
+    "duration": 1801,
+    "url": "https://www.youtube.com/watch?v=HEaGzO5tM9Y"
+   },
+   {
+    "id": "1scubv3njzs",
+    "title": "16 Days After the Greenacres Learjet Crash, This Is What Investigators Have",
+    "views": 7500,
+    "duration": 639,
+    "url": "https://www.youtube.com/watch?v=1scubv3njzs"
+   },
+   {
+    "id": "wJo9VnNpjsI",
+    "title": "This Black Box Spent 2 Years Under the Ocean. It Still Worked.",
+    "views": 1000,
+    "duration": 718,
+    "url": "https://www.youtube.com/watch?v=wJo9VnNpjsI"
+   },
+   {
+    "id": "VVNjHOq8GbU",
+    "title": "Tanker Slams Into Docked Cruise Ship in New Orleans: Why It Capsized",
+    "views": 119000,
+    "duration": 695,
+    "url": "https://www.youtube.com/watch?v=VVNjHOq8GbU"
+   },
+   {
+    "id": "MQTLT00aDII",
+    "title": "Brooklyn Building Collapse: The Hole Next Door and What Engineers Will Look For",
+    "views": 2200,
+    "duration": 872,
+    "url": "https://www.youtube.com/watch?v=MQTLT00aDII"
+   },
+   {
+    "id": "O2I5drYXV0k",
+    "title": "The Florida Learjet Crash: The Complete Investigation (New Details)",
+    "views": 90000,
+    "duration": 2299,
+    "url": "https://www.youtube.com/watch?v=O2I5drYXV0k"
+   },
+   {
+    "id": "k-hG_WbnhCY",
+    "title": "16 Dead at a Turkish Steel Mill: What We Know So Far",
+    "views": 9000,
+    "duration": 502,
+    "url": "https://www.youtube.com/watch?v=k-hG_WbnhCY"
+   },
+   {
+    "id": "CZKWRmvIOM4",
+    "title": "A Stopped Train, Hit From Behind: The El-Ayyat Collision in Egypt",
+    "views": 52000,
+    "duration": 548,
+    "url": "https://www.youtube.com/watch?v=CZKWRmvIOM4"
+   },
+   {
+    "id": "MBDL9FUIR74",
+    "title": "Two Helicopters Collide Near Everest: The Final Seconds Reconstructed in 3D",
+    "views": 18000,
+    "duration": 647,
+    "url": "https://www.youtube.com/watch?v=MBDL9FUIR74"
+   },
+   {
+    "id": "kU8XN70SR0w",
+    "title": "What Really Went Wrong? Disasters Rebuilt Piece by Piece The Moments Nobody Saw Coming (Compilation)",
+    "views": 4700,
+    "duration": 4429,
+    "url": "https://www.youtube.com/watch?v=kU8XN70SR0w"
+   },
+   {
+    "id": "dcfldWqanJc",
+    "title": "The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details)",
+    "views": 1900000,
+    "duration": 608,
+    "url": "https://www.youtube.com/watch?v=dcfldWqanJc"
+   },
+   {
+    "id": "_peYDAe_PQI",
+    "title": "The Florida Learjet Crash Explained: 60 Seconds From 35,000 Feet (What We Know) - Final Mayday Call",
+    "views": 555000,
+    "duration": 587,
+    "url": "https://www.youtube.com/watch?v=_peYDAe_PQI"
+   },
+   {
+    "id": "XHWayw0wud0",
+    "title": "Europe Is Telling Millions to Stock Up for 72 Hours. Here's the Real Reason",
+    "views": 15000,
+    "duration": 402,
+    "url": "https://www.youtube.com/watch?v=XHWayw0wud0"
+   },
+   {
+    "id": "9tZsUvygo_s",
+    "title": "This 63-Metre Tower Collapsed Before the Blast… With Workers Still On It",
+    "views": 1100,
+    "duration": 550,
+    "url": "https://www.youtube.com/watch?v=9tZsUvygo_s"
+   },
+   {
+    "id": "LsU9WeWNkPg",
+    "title": "Why Didn't Anything Stop This Train? Spain's High-Speed Crash, Rebuilt in 3D",
+    "views": 44000,
+    "duration": 593,
+    "url": "https://www.youtube.com/watch?v=LsU9WeWNkPg"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 8,
+  "outliers_3x": 7,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": true,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": true,
+  "reach_median_views_per_sub": 0.59
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Taking Off",
+  "channel_id": "UC_JVFhPXaWB4toVQHQoHe8g",
+  "handle": "@TakingOff",
+  "url": "https://www.youtube.com/channel/UC_JVFhPXaWB4toVQHQoHe8g",
+  "videos_sampled": 60,
+  "median_views": 115500,
+  "average_views": 210750,
+  "cv": 1.64,
+  "max_views": 2600000,
+  "subscribers": 284000,
+  "reach_avg_views_per_sub": 0.74,
+  "median_duration_s": 1141,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.88,
+  "newest_upload": "20261128",
+  "total_long_videos": 1121,
+  "first_upload": "20180118",
+  "outliers": [
+   {
+    "id": "R2rel6nBafA",
+    "title": "What They Got WRONG About the Learjet Crash",
+    "views": 2600000,
+    "duration": 1138,
+    "url": "https://www.youtube.com/watch?v=R2rel6nBafA",
+    "neighbour_ratio": 15.29
+   },
+   {
+    "id": "WovTLIu3HhE",
+    "title": "Philly Learjet Crash Shocking New Details Released!",
+    "views": 493000,
+    "duration": 1190,
+    "url": "https://www.youtube.com/watch?v=WovTLIu3HhE",
+    "neighbour_ratio": 6.4
+   },
+   {
+    "id": "YVatKcWas1A",
+    "title": "The PLOT To Take Out Air Force One",
+    "views": 469000,
+    "duration": 841,
+    "url": "https://www.youtube.com/watch?v=YVatKcWas1A",
+    "neighbour_ratio": 6.09
+   },
+   {
+    "id": "IIqKfNEkGYg",
+    "title": "What Everyone Got WRONG About the LA Chopper Crash",
+    "views": 772000,
+    "duration": 1180,
+    "url": "https://www.youtube.com/watch?v=IIqKfNEkGYg",
+    "neighbour_ratio": 6.08
+   },
+   {
+    "id": "binITueRPzY",
+    "title": "NTSB Releases Docket!  What Brought Down NYC Tour Helicopter",
+    "views": 457000,
+    "duration": 1394,
+    "url": "https://www.youtube.com/watch?v=binITueRPzY",
+    "neighbour_ratio": 5.16
+   },
+   {
+    "id": "AorIc6AOrtI",
+    "title": "SHOCKING Details on the Pilots of Brazil ATR Crash!",
+    "views": 436000,
+    "duration": 1440,
+    "url": "https://www.youtube.com/watch?v=AorIc6AOrtI",
+    "neighbour_ratio": 4.93
+   },
+   {
+    "id": "LHauL5VovDA",
+    "title": "UPDATE on News Helicopter CRASH That Killed Three Operator Had Earlier Crash",
+    "views": 479000,
+    "duration": 866,
+    "url": "https://www.youtube.com/watch?v=LHauL5VovDA",
+    "neighbour_ratio": 3.77
+   },
+   {
+    "id": "6n-PR1RnYLo",
+    "title": "What Really Happened in JFK Jr 's Final 45 Seconds",
+    "views": 324000,
+    "duration": 1885,
+    "url": "https://www.youtube.com/watch?v=6n-PR1RnYLo",
+    "neighbour_ratio": 3.5
+   },
+   {
+    "id": "BDUlY505Ses",
+    "title": "They Found the Learjet's Voice Recorder: Will It Talk?",
+    "views": 392000,
+    "duration": 1232,
+    "url": "https://www.youtube.com/watch?v=BDUlY505Ses",
+    "neighbour_ratio": 3.38
+   },
+   {
+    "id": "mq6ZGlBxJr8",
+    "title": "NEW Info DCA Midair: Army Finally Releases Report!",
+    "views": 305000,
+    "duration": 1355,
+    "url": "https://www.youtube.com/watch?v=mq6ZGlBxJr8",
+    "neighbour_ratio": 2.33
+   },
+   {
+    "id": "2y4RQRze2ck",
+    "title": "The Pilots Tried to Go Around, Then Changed Their Mind",
+    "views": 298000,
+    "duration": 546,
+    "url": "https://www.youtube.com/watch?v=2y4RQRze2ck",
+    "neighbour_ratio": 2.22
+   },
+   {
+    "id": "37I8-nsxROc",
+    "title": "Flydubai Pilot Gives 1st Interview",
+    "views": 248000,
+    "duration": 1290,
+    "url": "https://www.youtube.com/watch?v=37I8-nsxROc",
+    "neighbour_ratio": 2.21
+   },
+   {
+    "id": "iDqaTzGRKJk",
+    "title": "What the NTSB Just Revealed About the Amazon 767 Miami Crash",
+    "views": 313000,
+    "duration": 1262,
+    "url": "https://www.youtube.com/watch?v=iDqaTzGRKJk",
+    "neighbour_ratio": 2.13
+   },
+   {
+    "id": "qDmC5L7wBRk",
+    "title": "NTSB UPDATE: Helicopter Wasn’t Even On The Runway",
+    "views": 161000,
+    "duration": 879,
+    "url": "https://www.youtube.com/watch?v=qDmC5L7wBRk",
+    "neighbour_ratio": 2.09
+   },
+   {
+    "id": "mjlOdY6DM58",
+    "title": "Learjet Crash Update: Pilot's Father SPEAKS & More!",
+    "views": 200000,
+    "duration": 1278,
+    "url": "https://www.youtube.com/watch?v=mjlOdY6DM58",
+    "neighbour_ratio": 2.02
+   }
+  ],
+  "videos": [
+   {
+    "id": "vqQin8kxIVE",
+    "title": "Gulf Coast Cessna 210 Crash: Latest UPDATES",
+    "views": 115000,
+    "duration": 1582,
+    "url": "https://www.youtube.com/watch?v=vqQin8kxIVE"
+   },
+   {
+    "id": "gSZx3_2np3w",
+    "title": "Flight 587: What Everyone Got WRONG",
+    "views": 30000,
+    "duration": 1538,
+    "url": "https://www.youtube.com/watch?v=gSZx3_2np3w"
+   },
+   {
+    "id": "SDudn38jm4E",
+    "title": "The NTSB Found NO Signs of Mast Bumping in This R44",
+    "views": 66000,
+    "duration": 1228,
+    "url": "https://www.youtube.com/watch?v=SDudn38jm4E"
+   },
+   {
+    "id": "cHEB0Gpnnwg",
+    "title": "The Real Reason for the FAA Airspace Shut Down",
+    "views": 56000,
+    "duration": 1145,
+    "url": "https://www.youtube.com/watch?v=cHEB0Gpnnwg"
+   },
+   {
+    "id": "Ewycf0I3LEk",
+    "title": "THIS Scares the Airlines!",
+    "views": 34000,
+    "duration": 1269,
+    "url": "https://www.youtube.com/watch?v=Ewycf0I3LEk"
+   },
+   {
+    "id": "a-1xrg4oJi0",
+    "title": "UPDATE: Why the US Airspace Was Shut Down",
+    "views": 190000,
+    "duration": 1262,
+    "url": "https://www.youtube.com/watch?v=a-1xrg4oJi0"
+   },
+   {
+    "id": "eyM-aOdHxNs",
+    "title": "Shocking NTSB Find: The Tower Was in the GPS All Along",
+    "views": 82000,
+    "duration": 704,
+    "url": "https://www.youtube.com/watch?v=eyM-aOdHxNs"
+   },
+   {
+    "id": "BDUlY505Ses",
+    "title": "They Found the Learjet's Voice Recorder: Will It Talk?",
+    "views": 392000,
+    "duration": 1232,
+    "url": "https://www.youtube.com/watch?v=BDUlY505Ses"
+   },
+   {
+    "id": "mjlOdY6DM58",
+    "title": "Learjet Crash Update: Pilot's Father SPEAKS & More!",
+    "views": 200000,
+    "duration": 1278,
+    "url": "https://www.youtube.com/watch?v=mjlOdY6DM58"
+   },
+   {
+    "id": "efCM9oTHrIk",
+    "title": "John Denver Crash: What They Got WRONG",
+    "views": 186000,
+    "duration": 1258,
+    "url": "https://www.youtube.com/watch?v=efCM9oTHrIk"
+   },
+   {
+    "id": "R2rel6nBafA",
+    "title": "What They Got WRONG About the Learjet Crash",
+    "views": 2600000,
+    "duration": 1138,
+    "url": "https://www.youtube.com/watch?v=R2rel6nBafA"
+   },
+   {
+    "id": "S_346bqlkZ0",
+    "title": "Two Helicopters Collide: What the NTSB Just Revealed",
+    "views": 116000,
+    "duration": 1074,
+    "url": "https://www.youtube.com/watch?v=S_346bqlkZ0"
+   },
+   {
+    "id": "Y2AulMtJ18g",
+    "title": "Mechanic Warned About This Helicopter Before It Crashed",
+    "views": 36000,
+    "duration": 1644,
+    "url": "https://www.youtube.com/watch?v=Y2AulMtJ18g"
+   },
+   {
+    "id": "1bJwqPegyYI",
+    "title": "The NTSB Said Engine Issues, The Report Doesn't",
+    "views": 65000,
+    "duration": 1270,
+    "url": "https://www.youtube.com/watch?v=1bJwqPegyYI"
+   },
+   {
+    "id": "5lCeDueF7Jw",
+    "title": "Super Puma Crash Firefighters' Videos Reveal New Details",
+    "views": 154000,
+    "duration": 1346,
+    "url": "https://www.youtube.com/watch?v=5lCeDueF7Jw"
+   },
+   {
+    "id": "37I8-nsxROc",
+    "title": "Flydubai Pilot Gives 1st Interview",
+    "views": 248000,
+    "duration": 1290,
+    "url": "https://www.youtube.com/watch?v=37I8-nsxROc"
+   },
+   {
+    "id": "bWz3B3Figrw",
+    "title": "The TRUTH Behind Lynyrd Skynyrd's Last Flight!",
+    "views": 41000,
+    "duration": 1509,
+    "url": "https://www.youtube.com/watch?v=bWz3B3Figrw"
+   },
+   {
+    "id": "gIuPXyleO5g",
+    "title": "Did Pilot Error Really Cause Congressman's Crash? NTSB Prelim Breakdown",
+    "views": 108000,
+    "duration": 902,
+    "url": "https://www.youtube.com/watch?v=gIuPXyleO5g"
+   },
+   {
+    "id": "mq6ZGlBxJr8",
+    "title": "NEW Info DCA Midair: Army Finally Releases Report!",
+    "views": 305000,
+    "duration": 1355,
+    "url": "https://www.youtube.com/watch?v=mq6ZGlBxJr8"
+   },
+   {
+    "id": "shitha1mL4Y",
+    "title": "Pilot Crashes Jet at 7x the Limit… Says the Vodka Burned Up!",
+    "views": 81000,
+    "duration": 1005,
+    "url": "https://www.youtube.com/watch?v=shitha1mL4Y"
+   },
+   {
+    "id": "tgHwCqEew6A",
+    "title": "The Story Behind TV News Hoax: Korean Pilots Names Asiana 214 Crash",
+    "views": 268000,
+    "duration": 1070,
+    "url": "https://www.youtube.com/watch?v=tgHwCqEew6A"
+   },
+   {
+    "id": "Aj0J7NBnGxY",
+    "title": "The Pilot WARNED About Overweight Flights Before This Crash",
+    "views": 60000,
+    "duration": 1082,
+    "url": "https://www.youtube.com/watch?v=Aj0J7NBnGxY"
+   },
+   {
+    "id": "iDqaTzGRKJk",
+    "title": "What the NTSB Just Revealed About the Amazon 767 Miami Crash",
+    "views": 313000,
+    "duration": 1262,
+    "url": "https://www.youtube.com/watch?v=iDqaTzGRKJk"
+   },
+   {
+    "id": "kryx_f0ohM0",
+    "title": "LATEST Update Pilot STABS Other Pilot: FlyDubai 1073",
+    "views": 172000,
+    "duration": 942,
+    "url": "https://www.youtube.com/watch?v=kryx_f0ohM0"
+   },
+   {
+    "id": "390iilyjGow",
+    "title": "German Report Points to Pilot MISTAKE on Boeing 787!",
+    "views": 215000,
+    "duration": 1247,
+    "url": "https://www.youtube.com/watch?v=390iilyjGow"
+   },
+   {
+    "id": "n6S9QUbGFrM",
+    "title": "Greg Biffles Crash Is NOT The Reason for FAA's Single Pilot Change",
+    "views": 122000,
+    "duration": 1052,
+    "url": "https://www.youtube.com/watch?v=n6S9QUbGFrM"
+   },
+   {
+    "id": "70qxN_YugbA",
+    "title": "Alaska Crash Kills 8: NTSB Prelim",
+    "views": 101000,
+    "duration": 1319,
+    "url": "https://www.youtube.com/watch?v=70qxN_YugbA"
+   },
+   {
+    "id": "ehh1NLULH3s",
+    "title": "CHILLING New Info on Houston Helicopter Crash",
+    "views": 177000,
+    "duration": 1377,
+    "url": "https://www.youtube.com/watch?v=ehh1NLULH3s"
+   },
+   {
+    "id": "5y2HkQZP2dU",
+    "title": "Oops! Why a Cut Cable Canceled Hundreds of Flights",
+    "views": 64000,
+    "duration": 1057,
+    "url": "https://www.youtube.com/watch?v=5y2HkQZP2dU"
+   },
+   {
+    "id": "IIqKfNEkGYg",
+    "title": "What Everyone Got WRONG About the LA Chopper Crash",
+    "views": 772000,
+    "duration": 1180,
+    "url": "https://www.youtube.com/watch?v=IIqKfNEkGYg"
+   },
+   {
+    "id": "LHauL5VovDA",
+    "title": "UPDATE on News Helicopter CRASH That Killed Three Operator Had Earlier Crash",
+    "views": 479000,
+    "duration": 866,
+    "url": "https://www.youtube.com/watch?v=LHauL5VovDA"
+   },
+   {
+    "id": "nQdbD0UvGG8",
+    "title": "The CRASH That Started the Passenger Safety Brief",
+    "views": 26000,
+    "duration": 958,
+    "url": "https://www.youtube.com/watch?v=nQdbD0UvGG8"
+   },
+   {
+    "id": "Gt4SvlwAK_k",
+    "title": "Congressman's Plane Plunges Into A Lake at Night!",
+    "views": 75000,
+    "duration": 816,
+    "url": "https://www.youtube.com/watch?v=Gt4SvlwAK_k"
+   },
+   {
+    "id": "SvG-zXi0EGE",
+    "title": "This Captain Was DEMOTED For Brilliant Flying",
+    "views": 132000,
+    "duration": 1973,
+    "url": "https://www.youtube.com/watch?v=SvG-zXi0EGE"
+   },
+   {
+    "id": "MQY3XGHUbcA",
+    "title": "Why NTSB's Latest Data Makes Me ANGRY",
+    "views": 343000,
+    "duration": 1580,
+    "url": "https://www.youtube.com/watch?v=MQY3XGHUbcA"
+   },
+   {
+    "id": "2y4RQRze2ck",
+    "title": "The Pilots Tried to Go Around, Then Changed Their Mind",
+    "views": 298000,
+    "duration": 546,
+    "url": "https://www.youtube.com/watch?v=2y4RQRze2ck"
+   },
+   {
+    "id": "3x1NKAblxEw",
+    "title": "LATEST Info On Miami Plane Crash from NTSB",
+    "views": 219000,
+    "duration": 1260,
+    "url": "https://www.youtube.com/watch?v=3x1NKAblxEw"
+   },
+   {
+    "id": "U6NlimtQ7-g",
+    "title": "$23 Million Citation Jet Fiery Crash Landing! NTSB Final Report",
+    "views": 136000,
+    "duration": 1072,
+    "url": "https://www.youtube.com/watch?v=U6NlimtQ7-g"
+   },
+   {
+    "id": "IepQclBfjdo",
+    "title": "UPDATE- Rugby Stadium Low Pass: SACAA Speaks!",
+    "views": 88000,
+    "duration": 756,
+    "url": "https://www.youtube.com/watch?v=IepQclBfjdo"
+   },
+   {
+    "id": "udK-BZwj_l4",
+    "title": "NTSB Reveals Prelim on the Cessna Slammed Into a Police Helicopter",
+    "views": 245000,
+    "duration": 642,
+    "url": "https://www.youtube.com/watch?v=udK-BZwj_l4"
+   },
+   {
+    "id": "K2vKdK5xitk",
+    "title": "What’s the Big Deal on South Africa Airliner Low Pass?",
+    "views": 97000,
+    "duration": 712,
+    "url": "https://www.youtube.com/watch?v=K2vKdK5xitk"
+   },
+   {
+    "id": "xFtyODMDrUo",
+    "title": "UPDATE: Marine One & Airliner CLOSE Call",
+    "views": 17000,
+    "duration": 731,
+    "url": "https://www.youtube.com/watch?v=xFtyODMDrUo"
+   },
+   {
+    "id": "9OTB1Akcwrs",
+    "title": "The TRUTH About the Crash That Killed Stevie Ray Vaughan!",
+    "views": 69000,
+    "duration": 1502,
+    "url": "https://www.youtube.com/watch?v=9OTB1Akcwrs"
+   },
+   {
+    "id": "qDmC5L7wBRk",
+    "title": "NTSB UPDATE: Helicopter Wasn’t Even On The Runway",
+    "views": 161000,
+    "duration": 879,
+    "url": "https://www.youtube.com/watch?v=qDmC5L7wBRk"
+   },
+   {
+    "id": "WovTLIu3HhE",
+    "title": "Philly Learjet Crash Shocking New Details Released!",
+    "views": 493000,
+    "duration": 1190,
+    "url": "https://www.youtube.com/watch?v=WovTLIu3HhE"
+   },
+   {
+    "id": "iM38FM2TAmw",
+    "title": "Term Paper Got a “C”- Airport Renamed in His Honor",
+    "views": 13000,
+    "duration": 849,
+    "url": "https://www.youtube.com/watch?v=iM38FM2TAmw"
+   },
+   {
+    "id": "93lLXNsWp9Q",
+    "title": "How Did THIS Happen?? Same Flight Number!",
+    "views": 30000,
+    "duration": 636,
+    "url": "https://www.youtube.com/watch?v=93lLXNsWp9Q"
+   },
+   {
+    "id": "Vdyp-xP_ddY",
+    "title": "Ryanair UPDATE: Fan Blade Fatigue Crack Blew Out a Ryanair Window",
+    "views": 71000,
+    "duration": 776,
+    "url": "https://www.youtube.com/watch?v=Vdyp-xP_ddY"
+   },
+   {
+    "id": "VIUXHkWxztk",
+    "title": "Flamingo Air Was Already In Trouble — Then 10 People Died",
+    "views": 83000,
+    "duration": 768,
+    "url": "https://www.youtube.com/watch?v=VIUXHkWxztk"
+   },
+   {
+    "id": "YVatKcWas1A",
+    "title": "The PLOT To Take Out Air Force One",
+    "views": 469000,
+    "duration": 841,
+    "url": "https://www.youtube.com/watch?v=YVatKcWas1A"
+   },
+   {
+    "id": "G9uH58rIWEk",
+    "title": "How a 747 Got LOST Over Dallas!",
+    "views": 25000,
+    "duration": 2143,
+    "url": "https://www.youtube.com/watch?v=G9uH58rIWEk"
+   },
+   {
+    "id": "binITueRPzY",
+    "title": "NTSB Releases Docket!  What Brought Down NYC Tour Helicopter",
+    "views": 457000,
+    "duration": 1394,
+    "url": "https://www.youtube.com/watch?v=binITueRPzY"
+   },
+   {
+    "id": "AorIc6AOrtI",
+    "title": "SHOCKING Details on the Pilots of Brazil ATR Crash!",
+    "views": 436000,
+    "duration": 1440,
+    "url": "https://www.youtube.com/watch?v=AorIc6AOrtI"
+   },
+   {
+    "id": "i53-K9YUw6I",
+    "title": "It's Smoking! France's Deadly Skydive Plane Crash Prelim Report",
+    "views": 94000,
+    "duration": 1138,
+    "url": "https://www.youtube.com/watch?v=i53-K9YUw6I"
+   },
+   {
+    "id": "voXKbqrKNEM",
+    "title": "UPDATE Delta 2351 & American 3161 Runway Incursion",
+    "views": 24000,
+    "duration": 895,
+    "url": "https://www.youtube.com/watch?v=voXKbqrKNEM"
+   },
+   {
+    "id": "_of5GGPMkx0",
+    "title": "UPDATE: The TRUTH on the Blue Angels Flyover",
+    "views": 167000,
+    "duration": 1122,
+    "url": "https://www.youtube.com/watch?v=_of5GGPMkx0"
+   },
+   {
+    "id": "6n-PR1RnYLo",
+    "title": "What Really Happened in JFK Jr 's Final 45 Seconds",
+    "views": 324000,
+    "duration": 1885,
+    "url": "https://www.youtube.com/watch?v=6n-PR1RnYLo"
+   },
+   {
+    "id": "aRkgzY2R8-E",
+    "title": "The REAL Facts of the Laredo Jet Crash & Why \"Experts\" Got It Wrong",
+    "views": 24000,
+    "duration": 817,
+    "url": "https://www.youtube.com/watch?v=aRkgzY2R8-E"
+   },
+   {
+    "id": "4__z5TzHqSc",
+    "title": "UPDATE Gulfstream G200 Crash Preliminary Report",
+    "views": 91000,
+    "duration": 878,
+    "url": "https://www.youtube.com/watch?v=4__z5TzHqSc"
+   },
+   {
+    "id": "wON1Qt_7EIc",
+    "title": "NTSB UPDATE: Pilot in Fatal Alaska Crash Was Suspended a Year Earlier",
+    "views": 90000,
+    "duration": 1193,
+    "url": "https://www.youtube.com/watch?v=wON1Qt_7EIc"
+   }
+  ],
+  "age_months": 106.5,
+  "outliers_2x": 15,
+  "outliers_3x": 9,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": false,
+  "reach_median_views_per_sub": 0.41
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Wright Sim",
+  "channel_id": "UCtGP1kTdi260Uga_uYlfJjg",
+  "handle": "@WrightSim",
+  "url": "https://www.youtube.com/channel/UCtGP1kTdi260Uga_uYlfJjg",
+  "videos_sampled": 60,
+  "median_views": 10000,
+  "average_views": 44671,
+  "cv": 2.53,
+  "max_views": 824000,
+  "subscribers": 53200,
+  "reach_avg_views_per_sub": 0.84,
+  "median_duration_s": 2287,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 0.56,
+  "newest_upload": null,
+  "total_long_videos": 395,
+  "first_upload": "20201020",
+  "outliers": [
+   {
+    "id": "q20RiRwCafY",
+    "title": "9-11 Cockpit Camera Compilation Final Moments Reconstruction | The First Flight | Flight Simulator",
+    "views": 824000,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=q20RiRwCafY",
+    "neighbour_ratio": 222.7
+   },
+   {
+    "id": "wih_JR6-p3w",
+    "title": "9-11 Cockpit Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 255000,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=wih_JR6-p3w",
+    "neighbour_ratio": 34.23
+   },
+   {
+    "id": "tmhZLfkHCrk",
+    "title": "9-11 Cockpit Final Moments Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 207000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=tmhZLfkHCrk",
+    "neighbour_ratio": 30.22
+   },
+   {
+    "id": "6DqDBhCTU38",
+    "title": "9-11 In The Cabin Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 131000,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=6DqDBhCTU38",
+    "neighbour_ratio": 17.24
+   },
+   {
+    "id": "5Zjo4G4yNm4",
+    "title": "9-11 Cockpit Fixed CAMERA 2 Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 106000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=5Zjo4G4yNm4",
+    "neighbour_ratio": 9.64
+   },
+   {
+    "id": "gVlaDANganU",
+    "title": "9-11 Cabin Window Final Moments Reconstruction | The First Flight | Microsoft Flight Simulator | 4K",
+    "views": 24000,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=gVlaDANganU",
+    "neighbour_ratio": 6.49
+   },
+   {
+    "id": "wZyUItC8mcg",
+    "title": "9-11 Left Engine Camera Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator",
+    "views": 115000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=wZyUItC8mcg",
+    "neighbour_ratio": 5.48
+   },
+   {
+    "id": "wQpizSREZkU",
+    "title": "9-11 Chase Camera Final Moments Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K",
+    "views": 45000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=wQpizSREZkU",
+    "neighbour_ratio": 4.89
+   },
+   {
+    "id": "_kBhaNUbLz0",
+    "title": "9-11 Tail Camera Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K UHD",
+    "views": 143000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=_kBhaNUbLz0",
+    "neighbour_ratio": 4.33
+   },
+   {
+    "id": "Q5VM9TjhwOU",
+    "title": "9-11 Cabin Window Final Moments Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K",
+    "views": 29000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=Q5VM9TjhwOU",
+    "neighbour_ratio": 4.23
+   },
+   {
+    "id": "UTaqokhRMgc",
+    "title": "9-11 Cockpit Camera Compilation Crucial Moments Reconstruction | The First Flight | Flight Simulator",
+    "views": 113000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=UTaqokhRMgc",
+    "neighbour_ratio": 3.9
+   },
+   {
+    "id": "56BiEIHTaFw",
+    "title": "9-11 Cockpit Fixed Camera 3 Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator",
+    "views": 45000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=56BiEIHTaFw",
+    "neighbour_ratio": 3.46
+   },
+   {
+    "id": "PymXOB1oLSM",
+    "title": "9-11 Tail Cam Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 99000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=PymXOB1oLSM",
+    "neighbour_ratio": 3.41
+   },
+   {
+    "id": "QrjxcgiIujo",
+    "title": "9-11 Right Cabin Window Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 46000,
+    "duration": 1785,
+    "url": "https://www.youtube.com/watch?v=QrjxcgiIujo",
+    "neighbour_ratio": 3.17
+   },
+   {
+    "id": "d_-Gm4RqS58",
+    "title": "9-11 Cockpit Fixed Camera 4 Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator",
+    "views": 20000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=d_-Gm4RqS58",
+    "neighbour_ratio": 2.09
+   },
+   {
+    "id": "Ih-KDFoP1RQ",
+    "title": "9-11 Tail Cam Final Moments Reconstruction | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7500,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=Ih-KDFoP1RQ",
+    "neighbour_ratio": 2.03
+   }
+  ],
+  "videos": [
+   {
+    "id": "6SevSi_vKQk",
+    "title": "9-11 Cockpit Fixed Camera 3 Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 6400,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=6SevSi_vKQk"
+   },
+   {
+    "id": "S2jq2zNTzX0",
+    "title": "9-11 Cockpit Fixed Camera 2 Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7500,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=S2jq2zNTzX0"
+   },
+   {
+    "id": "2QuGFfEpJy0",
+    "title": "9-11 Cockpit Fixed Camera 1 Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7200,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=2QuGFfEpJy0"
+   },
+   {
+    "id": "2NRjDOs0A1E",
+    "title": "9-11 Right Cabin Window Reconstruction | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7800,
+    "duration": 4133,
+    "url": "https://www.youtube.com/watch?v=2NRjDOs0A1E"
+   },
+   {
+    "id": "PLuOu49XHQc",
+    "title": "9-11 Cockpit CAMERA Compilation Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 9000,
+    "duration": 4134,
+    "url": "https://www.youtube.com/watch?v=PLuOu49XHQc"
+   },
+   {
+    "id": "W8-uzqbYS8s",
+    "title": "9-11 Cockpit Fixed CAMERA 1 Reconstruction | The First Flight | Microsoft Flight Simulator | 4KUHD",
+    "views": 7900,
+    "duration": 4134,
+    "url": "https://www.youtube.com/watch?v=W8-uzqbYS8s"
+   },
+   {
+    "id": "UqYRtlD2Qnk",
+    "title": "9-11 Cabin Window Reconstruction No ATC | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 8400,
+    "duration": 3631,
+    "url": "https://www.youtube.com/watch?v=UqYRtlD2Qnk"
+   },
+   {
+    "id": "UpqMnuew4ws",
+    "title": "9-11 Cockpit Camera Compilation Reconstruction | No ATC | The Second Flight | Microsoft Simulator",
+    "views": 16000,
+    "duration": 3801,
+    "url": "https://www.youtube.com/watch?v=UpqMnuew4ws"
+   },
+   {
+    "id": "d_-Gm4RqS58",
+    "title": "9-11 Cockpit Fixed Camera 4 Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator",
+    "views": 20000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=d_-Gm4RqS58"
+   },
+   {
+    "id": "mGLw7Vy5d3E",
+    "title": "9-11 Cockpit Fixed CAMERA 1 Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 10000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=mGLw7Vy5d3E"
+   },
+   {
+    "id": "5Zjo4G4yNm4",
+    "title": "9-11 Cockpit Fixed CAMERA 2 Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 106000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=5Zjo4G4yNm4"
+   },
+   {
+    "id": "56BiEIHTaFw",
+    "title": "9-11 Cockpit Fixed Camera 3 Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator",
+    "views": 45000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=56BiEIHTaFw"
+   },
+   {
+    "id": "jeqrp4k6lFY",
+    "title": "9-11 Cockpit Fixed CAMERA 3 Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 12000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=jeqrp4k6lFY"
+   },
+   {
+    "id": "PQmQAQA2IPY",
+    "title": "9-11 Aerial Camera Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K UHD",
+    "views": 9100,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=PQmQAQA2IPY"
+   },
+   {
+    "id": "dP9pVyaB7B0",
+    "title": "9-11 Left Wing Camera Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K",
+    "views": 15000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=dP9pVyaB7B0"
+   },
+   {
+    "id": "EDGl3r5O4G4",
+    "title": "9-11 Left Wing Cam Crucial Moments Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 4800,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=EDGl3r5O4G4"
+   },
+   {
+    "id": "QE-UnlF1WO4",
+    "title": "9-11 Left Cabin Window Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K",
+    "views": 14000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=QE-UnlF1WO4"
+   },
+   {
+    "id": "QrjxcgiIujo",
+    "title": "9-11 Right Cabin Window Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 46000,
+    "duration": 1785,
+    "url": "https://www.youtube.com/watch?v=QrjxcgiIujo"
+   },
+   {
+    "id": "HK17JbRgKtY",
+    "title": "9-11 Fuselage Camera Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K",
+    "views": 24000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=HK17JbRgKtY"
+   },
+   {
+    "id": "uvJtIicOcb4",
+    "title": "9-11 Fuselage Cam Crucial Moments Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 13000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=uvJtIicOcb4"
+   },
+   {
+    "id": "ui7iSe91TcM",
+    "title": "9-11 Cockpit Camera Compilation Crucial Moments Reconstruction | The Second Flight | Simulation",
+    "views": 35000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=ui7iSe91TcM"
+   },
+   {
+    "id": "UTaqokhRMgc",
+    "title": "9-11 Cockpit Camera Compilation Crucial Moments Reconstruction | The First Flight | Flight Simulator",
+    "views": 113000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=UTaqokhRMgc"
+   },
+   {
+    "id": "_kBhaNUbLz0",
+    "title": "9-11 Tail Camera Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K UHD",
+    "views": 143000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=_kBhaNUbLz0"
+   },
+   {
+    "id": "PymXOB1oLSM",
+    "title": "9-11 Tail Cam Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 99000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=PymXOB1oLSM"
+   },
+   {
+    "id": "u5B17uTedbU",
+    "title": "9-11 Cockpit Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K UHD",
+    "views": 31000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=u5B17uTedbU"
+   },
+   {
+    "id": "Sf7Lptq8Hz4",
+    "title": "9-11 Cockpit Crucial Moments Reconstruction | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 27000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=Sf7Lptq8Hz4"
+   },
+   {
+    "id": "k0Gu7S-PhT0",
+    "title": "9-11 Cabin Window Crucial Moments Reconstruction | The First Flight | Microsoft Simulator",
+    "views": 26000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=k0Gu7S-PhT0"
+   },
+   {
+    "id": "wZyUItC8mcg",
+    "title": "9-11 Left Engine Camera Crucial Moments Reconstruction | The Second Flight | Microsoft Simulator",
+    "views": 115000,
+    "duration": 2287,
+    "url": "https://www.youtube.com/watch?v=wZyUItC8mcg"
+   },
+   {
+    "id": "lcOSKX4CBW0",
+    "title": "9-11 Left Engine Cam Crucial Moments Reconstruction | The First Flight | Microsoft Simulator | 4K",
+    "views": 11000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=lcOSKX4CBW0"
+   },
+   {
+    "id": "05QRC2a139c",
+    "title": "9-11 Chase Cam Crucial Moments Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 16000,
+    "duration": 1786,
+    "url": "https://www.youtube.com/watch?v=05QRC2a139c"
+   },
+   {
+    "id": "-bGHCknWLxU",
+    "title": "9-11 Rear Tail Wing Cam Reconstruction No ATC | The First Flight | Microsoft Flight Simulator | 4K",
+    "views": 2900,
+    "duration": 3631,
+    "url": "https://www.youtube.com/watch?v=-bGHCknWLxU"
+   },
+   {
+    "id": "Xa1lOJOspos",
+    "title": "9-11 Chase Cam Reconstruction No ATC | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 10000,
+    "duration": 3631,
+    "url": "https://www.youtube.com/watch?v=Xa1lOJOspos"
+   },
+   {
+    "id": "QODAgw91iRM",
+    "title": "9-11 Left Cabin Window Reconstruction | No ATC | The Second Flight | Microsoft Flight Simulator | 4K",
+    "views": 7500,
+    "duration": 3801,
+    "url": "https://www.youtube.com/watch?v=QODAgw91iRM"
+   },
+   {
+    "id": "VZB6NsSUYf0",
+    "title": "9-11 Cockpit Fixed Camera 4 Reconstruction | No ATC | The Second Flight | Microsoft Flight Simulator",
+    "views": 13000,
+    "duration": 3801,
+    "url": "https://www.youtube.com/watch?v=VZB6NsSUYf0"
+   },
+   {
+    "id": "3AU1AceeHWg",
+    "title": "9-11 Chase Camera Reconstruction | No ATC | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 10000,
+    "duration": 3801,
+    "url": "https://www.youtube.com/watch?v=3AU1AceeHWg"
+   },
+   {
+    "id": "U8U9kzyHF2w",
+    "title": "9-11 Left Engine Cam Reconstruction No ATC | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7100,
+    "duration": 3631,
+    "url": "https://www.youtube.com/watch?v=U8U9kzyHF2w"
+   },
+   {
+    "id": "ySvxXpkQo3o",
+    "title": "9-11 Right Cabin Window Reconstruction No ATC | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 4200,
+    "duration": 3631,
+    "url": "https://www.youtube.com/watch?v=ySvxXpkQo3o"
+   },
+   {
+    "id": "DhBhWxTpoCs",
+    "title": "9-11 Cockpit Camera Compilation Reconstruction No ATC | The First Flight | Microsoft Simulator | 4K",
+    "views": 18000,
+    "duration": 3631,
+    "url": "https://www.youtube.com/watch?v=DhBhWxTpoCs"
+   },
+   {
+    "id": "wQpizSREZkU",
+    "title": "9-11 Chase Camera Final Moments Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K",
+    "views": 45000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=wQpizSREZkU"
+   },
+   {
+    "id": "SRUOBkI3UoY",
+    "title": "9-11 Aerial Camera Final Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K UHD",
+    "views": 8400,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=SRUOBkI3UoY"
+   },
+   {
+    "id": "yVUPdWZcUuA",
+    "title": "9-11 Left Wing Camera Final Moments Reconstruction | The Second Flight | Microsoft Simulator | 4K",
+    "views": 7000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=yVUPdWZcUuA"
+   },
+   {
+    "id": "Q5VM9TjhwOU",
+    "title": "9-11 Cabin Window Final Moments Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K",
+    "views": 29000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=Q5VM9TjhwOU"
+   },
+   {
+    "id": "tmhZLfkHCrk",
+    "title": "9-11 Cockpit Final Moments Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 207000,
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=tmhZLfkHCrk"
+   },
+   {
+    "id": "Zb1_W4yidew",
+    "title": "9-11 Chase Cam Final Moments Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 6700,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=Zb1_W4yidew"
+   },
+   {
+    "id": "nbfaDtmtdRs",
+    "title": "9-11 Aerial Cam Final Moments Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 3600,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=nbfaDtmtdRs"
+   },
+   {
+    "id": "KXy6T8VOV4k",
+    "title": "9-11 Left Engine Cam Final Moments Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 2600,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=KXy6T8VOV4k"
+   },
+   {
+    "id": "9eu0ZAZmrRY",
+    "title": "9-11 Tail Wing Cam Final Moments Reconstruction | The First Flight | Microsoft Flight Simulator | 4K",
+    "views": 3400,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=9eu0ZAZmrRY"
+   },
+   {
+    "id": "vXlKpyQUgwU",
+    "title": "9-11 Fuselage Cam Final Moments Reconstruction | The First Flight | Microsoft Simulator | 4K UHD",
+    "views": 3700,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=vXlKpyQUgwU"
+   },
+   {
+    "id": "gVlaDANganU",
+    "title": "9-11 Cabin Window Final Moments Reconstruction | The First Flight | Microsoft Flight Simulator | 4K",
+    "views": 24000,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=gVlaDANganU"
+   },
+   {
+    "id": "q20RiRwCafY",
+    "title": "9-11 Cockpit Camera Compilation Final Moments Reconstruction | The First Flight | Flight Simulator",
+    "views": 824000,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=q20RiRwCafY"
+   },
+   {
+    "id": "Ih-KDFoP1RQ",
+    "title": "9-11 Tail Cam Final Moments Reconstruction | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7500,
+    "duration": 762,
+    "url": "https://www.youtube.com/watch?v=Ih-KDFoP1RQ"
+   },
+   {
+    "id": "OTzW6WpXMKI",
+    "title": "9-11 Aerial Camera Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 3700,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=OTzW6WpXMKI"
+   },
+   {
+    "id": "7SLbQSVew2o",
+    "title": "9-11 Chase Camera Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 8800,
+    "duration": 4228,
+    "url": "https://www.youtube.com/watch?v=7SLbQSVew2o"
+   },
+   {
+    "id": "hmNuZRrQtWI",
+    "title": "9-11 Engine Camera Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 3700,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=hmNuZRrQtWI"
+   },
+   {
+    "id": "WN9P-ClWpso",
+    "title": "9-11 Tail Wing Cam Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 3500,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=WN9P-ClWpso"
+   },
+   {
+    "id": "9oDRqlzLQRE",
+    "title": "9-11 Fuselage Cam Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 10000,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=9oDRqlzLQRE"
+   },
+   {
+    "id": "XPx2ed7gSP0",
+    "title": "9-11 Left Wing Camera Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7300,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=XPx2ed7gSP0"
+   },
+   {
+    "id": "6DqDBhCTU38",
+    "title": "9-11 In The Cabin Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 131000,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=6DqDBhCTU38"
+   },
+   {
+    "id": "wih_JR6-p3w",
+    "title": "9-11 Cockpit Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 255000,
+    "duration": 4225,
+    "url": "https://www.youtube.com/watch?v=wih_JR6-p3w"
+   },
+   {
+    "id": "r4DKEwns19I",
+    "title": "9-11 Aerial Camera Reconstruction | The First Flight | Microsoft Flight Simulator | 4K UHD",
+    "views": 7600,
+    "duration": 4134,
+    "url": "https://www.youtube.com/watch?v=r4DKEwns19I"
+   }
+  ],
+  "age_months": 73.4,
+  "outliers_2x": 16,
+  "outliers_3x": 14,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": false,
+  "reach_median_views_per_sub": 0.19
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Retraced",
+  "channel_id": "UCG33f-wID4XLQJsqiWRFVtg",
+  "handle": "@RetracedNews",
+  "url": "https://www.youtube.com/channel/UCG33f-wID4XLQJsqiWRFVtg",
+  "videos_sampled": 21,
+  "median_views": 30000,
+  "average_views": 126190,
+  "cv": 1.45,
+  "max_views": 632000,
+  "subscribers": 10800,
+  "reach_avg_views_per_sub": 11.68,
+  "median_duration_s": 836,
+  "share_over_8min": 0.95,
+  "momentum_new10_vs_prev10": 0.14,
+  "newest_upload": "20261129",
+  "total_long_videos": 21,
+  "first_upload": "20261026",
+  "outliers": [
+   {
+    "id": "BpKJvqivDKk",
+    "title": "Why There Was Nothing Left of the Florida Plane Crash",
+    "views": 489000,
+    "duration": 476,
+    "url": "https://www.youtube.com/watch?v=BpKJvqivDKk",
+    "neighbour_ratio": 14.38
+   },
+   {
+    "id": "bSGI08uxvWY",
+    "title": "The Spy Who Seduced Nvidia's CEO",
+    "views": 632000,
+    "duration": 1051,
+    "url": "https://www.youtube.com/watch?v=bSGI08uxvWY",
+    "neighbour_ratio": 13.45
+   },
+   {
+    "id": "W_IeoZmt_S8",
+    "title": "How Binance Lost $6.3 Billion in 20 Minutes",
+    "views": 323000,
+    "duration": 841,
+    "url": "https://www.youtube.com/watch?v=W_IeoZmt_S8",
+    "neighbour_ratio": 10.77
+   },
+   {
+    "id": "Z9aLq9Ok108",
+    "title": "Why an ER Doctor Shot 6 People in Washington DC",
+    "views": 322000,
+    "duration": 656,
+    "url": "https://www.youtube.com/watch?v=Z9aLq9Ok108",
+    "neighbour_ratio": 10.56
+   },
+   {
+    "id": "KwEIbyY4ucw",
+    "title": "Why Jensen Huang Is Afraid of Her",
+    "views": 368000,
+    "duration": 836,
+    "url": "https://www.youtube.com/watch?v=KwEIbyY4ucw",
+    "neighbour_ratio": 7.83
+   },
+   {
+    "id": "W5roGpP8TaA",
+    "title": "What Really Happened at the Citibank Shooting",
+    "views": 211000,
+    "duration": 1107,
+    "url": "https://www.youtube.com/watch?v=W5roGpP8TaA",
+    "neighbour_ratio": 6.21
+   },
+   {
+    "id": "npMo00I5UxI",
+    "title": "The Hunt for the Peoria Bomber",
+    "views": 52000,
+    "duration": 788,
+    "url": "https://www.youtube.com/watch?v=npMo00I5UxI",
+    "neighbour_ratio": 2.97
+   },
+   {
+    "id": "x_wXRUTM108",
+    "title": "How China Smuggled $2.5 Billion of Nvidia Chips",
+    "views": 56000,
+    "duration": 1201,
+    "url": "https://www.youtube.com/watch?v=x_wXRUTM108",
+    "neighbour_ratio": 2.43
+   }
+  ],
+  "videos": [
+   {
+    "id": "aqBSNsYBLl8",
+    "title": "How a Florida Airbnb Party Became a Gunfight",
+    "views": 12000,
+    "duration": 641,
+    "url": "https://www.youtube.com/watch?v=aqBSNsYBLl8"
+   },
+   {
+    "id": "Oy6ZCT8SKQk",
+    "title": "Why the Mississippi Plane Fell 10,000 Feet a Minute",
+    "views": 48000,
+    "duration": 843,
+    "url": "https://www.youtube.com/watch?v=Oy6ZCT8SKQk"
+   },
+   {
+    "id": "_1qyN6nuErQ",
+    "title": "Why Nobody Could Fire Jensen Huang",
+    "views": 1800,
+    "duration": 826,
+    "url": "https://www.youtube.com/watch?v=_1qyN6nuErQ"
+   },
+   {
+    "id": "uDF4NhVt6-0",
+    "title": "Why an Uber Driver Burned Down the Palisades",
+    "views": 23000,
+    "duration": 754,
+    "url": "https://www.youtube.com/watch?v=uDF4NhVt6-0"
+   },
+   {
+    "id": "npMo00I5UxI",
+    "title": "The Hunt for the Peoria Bomber",
+    "views": 52000,
+    "duration": 788,
+    "url": "https://www.youtube.com/watch?v=npMo00I5UxI"
+   },
+   {
+    "id": "CIB778l_2Vw",
+    "title": "Why Two 77-Year-Olds Shot a New York Times Executive",
+    "views": 4000,
+    "duration": 734,
+    "url": "https://www.youtube.com/watch?v=CIB778l_2Vw"
+   },
+   {
+    "id": "saqjvX0hsJE",
+    "title": "What Really Happened When an Oil Tanker Hit a Cruise Ship",
+    "views": 5600,
+    "duration": 828,
+    "url": "https://www.youtube.com/watch?v=saqjvX0hsJE"
+   },
+   {
+    "id": "x_wXRUTM108",
+    "title": "How China Smuggled $2.5 Billion of Nvidia Chips",
+    "views": 56000,
+    "duration": 1201,
+    "url": "https://www.youtube.com/watch?v=x_wXRUTM108"
+   },
+   {
+    "id": "Z9aLq9Ok108",
+    "title": "Why an ER Doctor Shot 6 People in Washington DC",
+    "views": 322000,
+    "duration": 656,
+    "url": "https://www.youtube.com/watch?v=Z9aLq9Ok108"
+   },
+   {
+    "id": "ff-S8RQq1hk",
+    "title": "Why Nvidia WILL FAIL Without Jensen Huang",
+    "views": 12000,
+    "duration": 1295,
+    "url": "https://www.youtube.com/watch?v=ff-S8RQq1hk"
+   },
+   {
+    "id": "PGW8llcxCKE",
+    "title": "Did Russell Brand Get a Fair Trial?",
+    "views": 12000,
+    "duration": 1154,
+    "url": "https://www.youtube.com/watch?v=PGW8llcxCKE"
+   },
+   {
+    "id": "KwEIbyY4ucw",
+    "title": "Why Jensen Huang Is Afraid of Her",
+    "views": 368000,
+    "duration": 836,
+    "url": "https://www.youtube.com/watch?v=KwEIbyY4ucw"
+   },
+   {
+    "id": "bSGI08uxvWY",
+    "title": "The Spy Who Seduced Nvidia's CEO",
+    "views": 632000,
+    "duration": 1051,
+    "url": "https://www.youtube.com/watch?v=bSGI08uxvWY"
+   },
+   {
+    "id": "v_BeD41xBGo",
+    "title": "Why Nobody Stopped the Kraków Gunman",
+    "views": 38000,
+    "duration": 799,
+    "url": "https://www.youtube.com/watch?v=v_BeD41xBGo"
+   },
+   {
+    "id": "BpKJvqivDKk",
+    "title": "Why There Was Nothing Left of the Florida Plane Crash",
+    "views": 489000,
+    "duration": 476,
+    "url": "https://www.youtube.com/watch?v=BpKJvqivDKk"
+   },
+   {
+    "id": "W5roGpP8TaA",
+    "title": "What Really Happened at the Citibank Shooting",
+    "views": 211000,
+    "duration": 1107,
+    "url": "https://www.youtube.com/watch?v=W5roGpP8TaA"
+   },
+   {
+    "id": "IEOGTf4SamA",
+    "title": "How Iran Made Trump Lose the Midterms",
+    "views": 2900,
+    "duration": 1028,
+    "url": "https://www.youtube.com/watch?v=IEOGTf4SamA"
+   },
+   {
+    "id": "nkqLzPKK0sM",
+    "title": "Why the Florida Plane Crashed?",
+    "views": 30000,
+    "duration": 845,
+    "url": "https://www.youtube.com/watch?v=nkqLzPKK0sM"
+   },
+   {
+    "id": "W_IeoZmt_S8",
+    "title": "How Binance Lost $6.3 Billion in 20 Minutes",
+    "views": 323000,
+    "duration": 841,
+    "url": "https://www.youtube.com/watch?v=W_IeoZmt_S8"
+   },
+   {
+    "id": "Kryt30PEj2E",
+    "title": "How Iran Almost Burned America's Bombers",
+    "views": 5800,
+    "duration": 806,
+    "url": "https://www.youtube.com/watch?v=Kryt30PEj2E"
+   },
+   {
+    "id": "wltwznA7Jpg",
+    "title": "What Really Happened at the Jordan Church Shooting",
+    "views": 1900,
+    "duration": 854,
+    "url": "https://www.youtube.com/watch?v=wltwznA7Jpg"
+   }
+  ],
+  "age_months": 1.2,
+  "outliers_2x": 8,
+  "outliers_3x": 6,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": true,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": true,
+  "reach_median_views_per_sub": 2.78
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Last Known Track",
+  "channel_id": "UC9orYUePkoRf1JqRP6Jz41Q",
+  "handle": "@LastKnownTrack",
+  "url": "https://www.youtube.com/channel/UC9orYUePkoRf1JqRP6Jz41Q",
+  "videos_sampled": 11,
+  "median_views": 7600,
+  "average_views": 96327,
+  "cv": 1.89,
+  "max_views": 491000,
+  "subscribers": 1840,
+  "reach_avg_views_per_sub": 52.35,
+  "median_duration_s": 753,
+  "share_over_8min": 0.75,
+  "newest_upload": "20261130",
+  "total_long_videos": 12,
+  "first_upload": "20261107",
+  "outliers": [
+   {
+    "id": "qHIIo4C-T5o",
+    "title": "We Rebuilt the Learjet's Final Minutes in Real Time. No Cuts.",
+    "views": 473000,
+    "duration": 497,
+    "url": "https://www.youtube.com/watch?v=qHIIo4C-T5o",
+    "neighbour_ratio": 47.3
+   },
+   {
+    "id": "u0WNXv4S0xQ",
+    "title": "The Learjet Crash Storm Wasn’t What We Thought",
+    "views": 491000,
+    "duration": 429,
+    "url": "https://www.youtube.com/watch?v=u0WNXv4S0xQ",
+    "neighbour_ratio": 30.69
+   },
+   {
+    "id": "zEzDfxDsxGc",
+    "title": "Part of the Learjet's Tail Came Off Before the Crash. We Rebuilt the Last 76 Seconds Around It",
+    "views": 22000,
+    "duration": 933,
+    "url": "https://www.youtube.com/watch?v=zEzDfxDsxGc",
+    "neighbour_ratio": 2.2
+   },
+   {
+    "id": "gyYGyrnizyg",
+    "title": "We Simulated Every Route the Learjet 60 Could Have Taken to Survive",
+    "views": 48000,
+    "duration": 470,
+    "url": "https://www.youtube.com/watch?v=gyYGyrnizyg",
+    "neighbour_ratio": 2.18
+   }
+  ],
+  "videos": [
+   {
+    "id": "q2fcJdLZlBo",
+    "title": "The Learjet Crash Happened Before? We Compared It to 4 Learjets That Fell in 1980",
+    "views": 24,
+    "duration": 945,
+    "url": "https://www.youtube.com/watch?v=q2fcJdLZlBo"
+   },
+   {
+    "id": "hBDhRkszocQ",
+    "title": "The Real Reason The Boeing 747 Has A Hump",
+    "views": 153,
+    "duration": 905,
+    "url": "https://www.youtube.com/watch?v=hBDhRkszocQ"
+   },
+   {
+    "id": "hHl1eLC3IYg",
+    "title": "Plane With 6 Aboard Crashes Off Mississippi: The Final 25 Minutes in Real Time",
+    "views": 239,
+    "duration": 2043,
+    "url": "https://www.youtube.com/watch?v=hHl1eLC3IYg"
+   },
+   {
+    "id": "y25ReAq27Mw",
+    "title": "Plane Hits Fire Truck While Landing at LaGuardia, Shown in Real Time",
+    "views": 284,
+    "duration": 619,
+    "url": "https://www.youtube.com/watch?v=y25ReAq27Mw"
+   },
+   {
+    "id": "PmwLLc1nX-M",
+    "title": "The Learjet's Final Minutes in Real Time, Inside the Storm",
+    "views": 7300,
+    "duration": 548,
+    "url": "https://www.youtube.com/watch?v=PmwLLc1nX-M"
+   },
+   {
+    "id": "63E9KtbR3Ow",
+    "title": "We Rebuilt the Learjet's Final Minutes. Then We Tested Every Theory.",
+    "views": 7600,
+    "duration": 939,
+    "url": "https://www.youtube.com/watch?v=63E9KtbR3Ow"
+   },
+   {
+    "id": "raUXyXGuvkg",
+    "title": "The Learjet Wasn't Flying Over the Storm. Satellite Data Shows Where It Really Was",
+    "views": null,
+    "duration": 888,
+    "url": "https://www.youtube.com/watch?v=raUXyXGuvkg"
+   },
+   {
+    "id": "qHIIo4C-T5o",
+    "title": "We Rebuilt the Learjet's Final Minutes in Real Time. No Cuts.",
+    "views": 473000,
+    "duration": 497,
+    "url": "https://www.youtube.com/watch?v=qHIIo4C-T5o"
+   },
+   {
+    "id": "zEzDfxDsxGc",
+    "title": "Part of the Learjet's Tail Came Off Before the Crash. We Rebuilt the Last 76 Seconds Around It",
+    "views": 22000,
+    "duration": 933,
+    "url": "https://www.youtube.com/watch?v=zEzDfxDsxGc"
+   },
+   {
+    "id": "u0WNXv4S0xQ",
+    "title": "The Learjet Crash Storm Wasn’t What We Thought",
+    "views": 491000,
+    "duration": 429,
+    "url": "https://www.youtube.com/watch?v=u0WNXv4S0xQ"
+   },
+   {
+    "id": "gyYGyrnizyg",
+    "title": "We Simulated Every Route the Learjet 60 Could Have Taken to Survive",
+    "views": 48000,
+    "duration": 470,
+    "url": "https://www.youtube.com/watch?v=gyYGyrnizyg"
+   },
+   {
+    "id": "WJ0bAlTaQ2w",
+    "title": "Learjet 60 Crash: The Moment They Could Still Turn Back",
+    "views": 10000,
+    "duration": 459,
+    "url": "https://www.youtube.com/watch?v=WJ0bAlTaQ2w"
+   }
+  ],
+  "age_months": 0.8,
+  "outliers_2x": 4,
+  "outliers_3x": 2,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": false,
+  "reach_median_views_per_sub": 4.13
+ },
+ {
+  "source": "yt-dlp public channel page",
+  "channel": "Rewynd3D",
+  "channel_id": "UCfDPwaVu8uF1_C4_uy6ntVw",
+  "handle": "@Rewynd3D",
+  "url": "https://www.youtube.com/channel/UCfDPwaVu8uF1_C4_uy6ntVw",
+  "videos_sampled": 30,
+  "median_views": 16000,
+  "average_views": 189440,
+  "cv": 2.58,
+  "max_views": 2600000,
+  "subscribers": 14000,
+  "reach_avg_views_per_sub": 13.53,
+  "median_duration_s": 1406,
+  "share_over_8min": 1.0,
+  "momentum_new10_vs_prev10": 1.9,
+  "newest_upload": "20261130",
+  "total_long_videos": 30,
+  "first_upload": "20261024",
+  "outliers": [
+   {
+    "id": "Q_FxACX_0Qw",
+    "title": "The Challenger Disaster: What Happened Inside the Crew Cabin",
+    "views": 531000,
+    "duration": 1503,
+    "url": "https://www.youtube.com/watch?v=Q_FxACX_0Qw",
+    "neighbour_ratio": 37.93
+   },
+   {
+    "id": "GZLfUvXO84A",
+    "title": "What Happened Inside the United Airline Flight 175?",
+    "views": 415000,
+    "duration": 1330,
+    "url": "https://www.youtube.com/watch?v=GZLfUvXO84A",
+    "neighbour_ratio": 29.75
+   },
+   {
+    "id": "JwdYUos5ihA",
+    "title": "What REALLY Happened to the Titan Submarine?",
+    "views": 113000,
+    "duration": 962,
+    "url": "https://www.youtube.com/watch?v=JwdYUos5ihA",
+    "neighbour_ratio": 17.94
+   },
+   {
+    "id": "MUNk6xBdxig",
+    "title": "The Paul Walker Crash Full Story | Rebuild in 3D",
+    "views": 76000,
+    "duration": 1457,
+    "url": "https://www.youtube.com/watch?v=MUNk6xBdxig",
+    "neighbour_ratio": 15.2
+   },
+   {
+    "id": "lNA03U4litA",
+    "title": "The Florida Learjet Crash: What Really Happened Inside The Cockpit?",
+    "views": 2600000,
+    "duration": 1344,
+    "url": "https://www.youtube.com/watch?v=lNA03U4litA",
+    "neighbour_ratio": 14.61
+   },
+   {
+    "id": "7irtu9gynns",
+    "title": "7 Disturbing New Details in the Florida Learjet Crash",
+    "views": 487000,
+    "duration": 1341,
+    "url": "https://www.youtube.com/watch?v=7irtu9gynns",
+    "neighbour_ratio": 7.49
+   },
+   {
+    "id": "jt52z-4usxw",
+    "title": "Learjet 60 Pilots’ Fatal Mistake Was Worse Than We Thought (3D)",
+    "views": 69000,
+    "duration": 1641,
+    "url": "https://www.youtube.com/watch?v=jt52z-4usxw",
+    "neighbour_ratio": 5.0
+   },
+   {
+    "id": "MWGizN0fKts",
+    "title": "The Apollo 1 Disaster: What Really Happened in Those 17 Seconds",
+    "views": 26000,
+    "duration": 1232,
+    "url": "https://www.youtube.com/watch?v=MWGizN0fKts",
+    "neighbour_ratio": 4.33
+   },
+   {
+    "id": "KJS6EEOXQUk",
+    "title": "New Details in the Florida Learjet Crash: Inside the NTSB’s Two Labs",
+    "views": 30000,
+    "duration": 1400,
+    "url": "https://www.youtube.com/watch?v=KJS6EEOXQUk",
+    "neighbour_ratio": 3.95
+   },
+   {
+    "id": "G6ZbpjZkcsg",
+    "title": "9/11 Through the Eyes of the Survivor | Rebuilt in 3D",
+    "views": 839000,
+    "duration": 1292,
+    "url": "https://www.youtube.com/watch?v=G6ZbpjZkcsg",
+    "neighbour_ratio": 2.88
+   }
+  ],
+  "videos": [
+   {
+    "id": "C3l81zugmV0",
+    "title": "Columbia: The Last 40 Seconds (3D Reconstruction)",
+    "views": 1700,
+    "duration": 1831,
+    "url": "https://www.youtube.com/watch?v=C3l81zugmV0"
+   },
+   {
+    "id": "kH6KMvhbveY",
+    "title": "The Learjet Mystery SOLVED? | It All Happened Before",
+    "views": 7800,
+    "duration": 2058,
+    "url": "https://www.youtube.com/watch?v=kH6KMvhbveY"
+   },
+   {
+    "id": "k-ScK2-3qmQ",
+    "title": "The Costa Concordia Disaster: Rebuilt in 3D",
+    "views": 1800,
+    "duration": 1839,
+    "url": "https://www.youtube.com/watch?v=k-ScK2-3qmQ"
+   },
+   {
+    "id": "6g1I3mMGiVU",
+    "title": "Mississippi Plane Crash: What Really Happened? | Cessna 210",
+    "views": 21000,
+    "duration": 1345,
+    "url": "https://www.youtube.com/watch?v=6g1I3mMGiVU"
+   },
+   {
+    "id": "bwdffbYwSrA",
+    "title": "How Did a Rider Come Out of His Seat on Goliath? - Rebuilt in 3D",
+    "views": 6500,
+    "duration": 1501,
+    "url": "https://www.youtube.com/watch?v=bwdffbYwSrA"
+   },
+   {
+    "id": "H_BWxdvCy48",
+    "title": "Challenger Disaster: What Happened to the Crew After the Explosion",
+    "views": 7600,
+    "duration": 1402,
+    "url": "https://www.youtube.com/watch?v=H_BWxdvCy48"
+   },
+   {
+    "id": "jt52z-4usxw",
+    "title": "Learjet 60 Pilots’ Fatal Mistake Was Worse Than We Thought (3D)",
+    "views": 69000,
+    "duration": 1641,
+    "url": "https://www.youtube.com/watch?v=jt52z-4usxw"
+   },
+   {
+    "id": "Q_FxACX_0Qw",
+    "title": "The Challenger Disaster: What Happened Inside the Crew Cabin",
+    "views": 531000,
+    "duration": 1503,
+    "url": "https://www.youtube.com/watch?v=Q_FxACX_0Qw"
+   },
+   {
+    "id": "k9xV1vvXn0g",
+    "title": "They Knew This Part Was Failing: UPS Flight 2976",
+    "views": 20000,
+    "duration": 1548,
+    "url": "https://www.youtube.com/watch?v=k9xV1vvXn0g"
+   },
+   {
+    "id": "KJS6EEOXQUk",
+    "title": "New Details in the Florida Learjet Crash: Inside the NTSB’s Two Labs",
+    "views": 30000,
+    "duration": 1400,
+    "url": "https://www.youtube.com/watch?v=KJS6EEOXQUk"
+   },
+   {
+    "id": "99cQMJ5z_BI",
+    "title": "How This Jumbo Jet FELL 30,000 Feet in Less Than 2.5 Minutes | China Airlines 006",
+    "views": 7000,
+    "duration": 1697,
+    "url": "https://www.youtube.com/watch?v=99cQMJ5z_BI"
+   },
+   {
+    "id": "1XCEmF0f-Hg",
+    "title": "The Hijacking That Could Have Been 9/11, 7 Years Early | Air France 8969",
+    "views": 1000,
+    "duration": 1468,
+    "url": "https://www.youtube.com/watch?v=1XCEmF0f-Hg"
+   },
+   {
+    "id": "2D4CB9mPIBY",
+    "title": "What Really Happened to the Florida Learjet?",
+    "views": 14000,
+    "duration": 1514,
+    "url": "https://www.youtube.com/watch?v=2D4CB9mPIBY"
+   },
+   {
+    "id": "DdXzo9sFJt4",
+    "title": "How America Found Saddam Hussein?",
+    "views": 1300,
+    "duration": 1200,
+    "url": "https://www.youtube.com/watch?v=DdXzo9sFJt4"
+   },
+   {
+    "id": "re_lv778gsw",
+    "title": "New Orleans Cruise Ship Crash: The Full Story",
+    "views": 7600,
+    "duration": 1422,
+    "url": "https://www.youtube.com/watch?v=re_lv778gsw"
+   },
+   {
+    "id": "MWGizN0fKts",
+    "title": "The Apollo 1 Disaster: What Really Happened in Those 17 Seconds",
+    "views": 26000,
+    "duration": 1232,
+    "url": "https://www.youtube.com/watch?v=MWGizN0fKts"
+   },
+   {
+    "id": "MUNk6xBdxig",
+    "title": "The Paul Walker Crash Full Story | Rebuild in 3D",
+    "views": 76000,
+    "duration": 1457,
+    "url": "https://www.youtube.com/watch?v=MUNk6xBdxig"
+   },
+   {
+    "id": "sYIA1We_lF4",
+    "title": "Is Everything Over for Nvidia?",
+    "views": 2200,
+    "duration": 1411,
+    "url": "https://www.youtube.com/watch?v=sYIA1We_lF4"
+   },
+   {
+    "id": "JwdYUos5ihA",
+    "title": "What REALLY Happened to the Titan Submarine?",
+    "views": 113000,
+    "duration": 962,
+    "url": "https://www.youtube.com/watch?v=JwdYUos5ihA"
+   },
+   {
+    "id": "7pqGSACRRxg",
+    "title": "NTSB Reveals SHOCKING New Details in Florida Learjet Crash",
+    "views": 3800,
+    "duration": 1475,
+    "url": "https://www.youtube.com/watch?v=7pqGSACRRxg"
+   },
+   {
+    "id": "WkF48mKln9I",
+    "title": "The Last Survivors of TITANIC | Rebuilt in 3D",
+    "views": 5000,
+    "duration": 1438,
+    "url": "https://www.youtube.com/watch?v=WkF48mKln9I"
+   },
+   {
+    "id": "UuyAylKZyGA",
+    "title": "They Thought It Was a Bomb: Chilling 911 Calls From the Florida Learjet Crash",
+    "views": 5000,
+    "duration": 1230,
+    "url": "https://www.youtube.com/watch?v=UuyAylKZyGA"
+   },
+   {
+    "id": "GZLfUvXO84A",
+    "title": "What Happened Inside the United Airline Flight 175?",
+    "views": 415000,
+    "duration": 1330,
+    "url": "https://www.youtube.com/watch?v=GZLfUvXO84A"
+   },
+   {
+    "id": "qF-SWGGOuPk",
+    "title": "The 9 People on the Florida Learjet: Who They Were?",
+    "views": 18000,
+    "duration": 1272,
+    "url": "https://www.youtube.com/watch?v=qF-SWGGOuPk"
+   },
+   {
+    "id": "i-0bXYZ7Qsk",
+    "title": "Learjet Crash Update: NTSB Just Revealed New Evidences",
+    "views": 65000,
+    "duration": 1186,
+    "url": "https://www.youtube.com/watch?v=i-0bXYZ7Qsk"
+   },
+   {
+    "id": "7irtu9gynns",
+    "title": "7 Disturbing New Details in the Florida Learjet Crash",
+    "views": 487000,
+    "duration": 1341,
+    "url": "https://www.youtube.com/watch?v=7irtu9gynns"
+   },
+   {
+    "id": "lNA03U4litA",
+    "title": "The Florida Learjet Crash: What Really Happened Inside The Cockpit?",
+    "views": 2600000,
+    "duration": 1344,
+    "url": "https://www.youtube.com/watch?v=lNA03U4litA"
+   },
+   {
+    "id": "FS9jQz7d0iU",
+    "title": "Flydubai 1073: What Really Happened inside the Cockpit",
+    "views": 9900,
+    "duration": 1118,
+    "url": "https://www.youtube.com/watch?v=FS9jQz7d0iU"
+   },
+   {
+    "id": "NlQftc-35n4",
+    "title": "Why Were They Left To Die? | Paria Diving Disaster",
+    "views": 291000,
+    "duration": 1183,
+    "url": "https://www.youtube.com/watch?v=NlQftc-35n4"
+   },
+   {
+    "id": "G6ZbpjZkcsg",
+    "title": "9/11 Through the Eyes of the Survivor | Rebuilt in 3D",
+    "views": 839000,
+    "duration": 1292,
+    "url": "https://www.youtube.com/watch?v=G6ZbpjZkcsg"
+   }
+  ],
+  "age_months": 1.2,
+  "outliers_2x": 10,
+  "outliers_3x": 9,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "single_hit": false,
+  "fading": false,
+  "reach_median_views_per_sub": 1.14
+ }
+]

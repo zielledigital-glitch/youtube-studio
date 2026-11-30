@@ -1,0 +1,16 @@
+{
+ "niche": "3D reconstructions of real crashes and disasters",
+ "format": "3D re-creation + real ATC/data audio, 8-20 min, 'last N seconds' titles",
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 4,
+  "policy_risk": "medium",
+  "notes": "tier: adult general-interest aviation/safety audience, no buying-intent product (judgment). difficulty 4: every outlier shows 3D aircraft/scene work plus research from NTSB/ATC sources. risk medium: recent real victims; TALEYE states some scenes are AI-assisted."
+ },
+ "language": "en",
+ "profiles": "profA_ontopic.json",
+ "money": "../moneyA.json",
+ "trends": "../trends.json",
+ "trend_term": "not available (429)",
+ "channels_from_relevance_search": 6
+}

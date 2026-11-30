@@ -1,0 +1,531 @@
+[
+ {
+  "channel": "3DCrash",
+  "channel_id": "UCGAiy7Po03FjOfwAI9ZvT2g",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "affiliate": 1,
+   "merch_product": 1
+  },
+  "like_per_view_median": 0.0172,
+  "reads": [
+   {
+    "id": "fnRsgYy-yU4",
+    "title": "3D Reconstruction of Ayrton Senna’s Fatal Crash.",
+    "upload_date": "20260128",
+    "views": 1719333,
+    "likes": 11589,
+    "comments": 618,
+    "duration": 465,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "YKjPFU4VGwM",
+    "title": "3D Reconstruction of Princess Diana’s Fatal Crash.",
+    "upload_date": "20260308",
+    "views": 947931,
+    "likes": 16276,
+    "comments": 3400,
+    "duration": 481,
+    "language": "en",
+    "categories": [
+     "Science & Technology"
+    ],
+    "signals": {}
+   },
+   {
+    "id": "5hpUW3xYVik",
+    "title": "3D Reconstruction of the World Trade Center Collapse",
+    "upload_date": "20261127",
+    "views": 1637,
+    "likes": 59,
+    "comments": 12,
+    "duration": 673,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "affiliate": "ter Towers — NIST NCSTAR 1-6. -National Commission on Terrorist Attacks Upon the United States. The 9/11 Commi",
+     "merch_product": "a deeper understanding of the content. Our approach includes adding commentary, creating timelines, and co"
+    }
+   }
+  ]
+ },
+ {
+  "channel": "TALEYE",
+  "channel_id": "UC_9A1c12YJXjADklUU2MVug",
+  "descriptions_read": 2,
+  "methods_seen": {},
+  "like_per_view_median": 0.0088,
+  "reads": [
+   {
+    "id": "VcqZvEV8Dfg",
+    "title": "What the Florida Learjet's Data Was Hiding",
+    "upload_date": "20261108",
+    "views": 85125,
+    "likes": 469,
+    "comments": 147,
+    "duration": 633,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "4EtjQ4HQFzo",
+    "title": "Pilots' Fatal Thanksgiving Decisions Killed 21 People!",
+    "upload_date": "20261130",
+    "views": 228,
+    "likes": 2,
+    "comments": null,
+    "duration": 925,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Fault Lines Official",
+  "channel_id": "UCB389sx-L4Jiy79-K0kGUiA",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "affiliate": 1
+  },
+  "like_per_view_median": 0.0107,
+  "reads": [
+   {
+    "id": "dcfldWqanJc",
+    "title": "The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details)",
+    "upload_date": "20261102",
+    "views": 1945280,
+    "likes": 20720,
+    "comments": 1900,
+    "duration": 608,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "_peYDAe_PQI",
+    "title": "The Florida Learjet Crash Explained: 60 Seconds From 35,000 Feet (What We Know) - Final Mayday Call",
+    "upload_date": "20261102",
+    "views": 555004,
+    "likes": 3909,
+    "comments": 663,
+    "duration": 586,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "kqiQnBcgoqE",
+    "title": "JAL 123: One Row of Rivets That Tore Off a 747's Tail",
+    "upload_date": "20261130",
+    "views": 4,
+    "likes": null,
+    "comments": null,
+    "duration": 1249,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "affiliate": "Japan's Aircraft Accident Investigation Commission concluded and what changed afterwards.  Every number, quote"
+    }
+   }
+  ]
+ },
+ {
+  "channel": "Taking Off",
+  "channel_id": "UC_JVFhPXaWB4toVQHQoHe8g",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "sponsor": 3,
+   "affiliate": 2,
+   "newsletter": 2
+  },
+  "like_per_view_median": 0.0146,
+  "reads": [
+   {
+    "id": "R2rel6nBafA",
+    "title": "What They Got WRONG About the Learjet Crash",
+    "upload_date": "20261102",
+    "views": 2682825,
+    "likes": 39056,
+    "comments": 7200,
+    "duration": 1138,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "sponsor": "pany? → sales@s-films.com ▸ AEROVERSE - Use code TakingOff for 15% off! → https://www.aeroverse.com/ ▸ Flyin",
+     "affiliate": "Check out Dan's new book! → https://www.amazon.com/dp/B0HKKN3VNL ▸ Sign up for our email newsletter! → https://ta",
+     "newsletter": "https://www.amazon.com/dp/B0HKKN3VNL ▸ Sign up for our email newsletter! → https://taking-off.kit.com/d0caf18c"
+    }
+   },
+   {
+    "id": "IIqKfNEkGYg",
+    "title": "What Everyone Got WRONG About the LA Chopper Crash",
+    "upload_date": "20260918",
+    "views": 772772,
+    "likes": 10752,
+    "comments": 1300,
+    "duration": 1180,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "sponsor": "any? → sales@s-films.com  ▸ AEROVERSE – Use code TakingOff for 15% off! → https://www.aeroverse.com/ ▸ Flyin"
+    }
+   },
+   {
+    "id": "vqQin8kxIVE",
+    "title": "Gulf Coast Cessna 210 Crash: Latest UPDATES",
+    "upload_date": "20261128",
+    "views": 115691,
+    "likes": 2501,
+    "comments": 340,
+    "duration": 1582,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "sponsor": "pany? → sales@s-films.com ▸ AEROVERSE - Use code TakingOff for 15% off! → https://www.aeroverse.com/ ▸ Flyin",
+     "affiliate": "Check out Dan's new book! → https://www.amazon.com/dp/B0HKKN3VNL ▸ Sign up for our email newsletter! → https://ta",
+     "newsletter": "https://www.amazon.com/dp/B0HKKN3VNL ▸ Sign up for our email newsletter! → https://taking-off.kit.com/d0caf18c"
+    }
+   }
+  ]
+ },
+ {
+  "channel": "Lost in Time",
+  "channel_id": "UCac6m8K3OGHUT4itHwpCAmw",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "sponsor": 2
+  },
+  "like_per_view_median": 0.0085,
+  "reads": [
+   {
+    "id": "nWJeWYnTMSY",
+    "title": "The Genius Tricks Behind 1920s Movie Stunts",
+    "upload_date": "20250505",
+    "views": 9541400,
+    "likes": 81447,
+    "comments": 1200,
+    "duration": 416,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "sponsor": "time.io/ Use the code TIMELESS to get 20% off your first purchase.  In this video we're breaking down how"
+    }
+   },
+   {
+    "id": "boTUOgka3LA",
+    "title": "The Advanced Tech of The Roman Empire",
+    "upload_date": "20250810",
+    "views": 5623154,
+    "likes": 81613,
+    "comments": 2700,
+    "duration": 727,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "F20zQmyZa20",
+    "title": "Advanced Tech of Ancient Greece",
+    "upload_date": "20261118",
+    "views": 122265,
+    "likes": 863,
+    "comments": 56,
+    "duration": 991,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "sponsor": "Get 10% off on Manta Sleep: https://tinyurl.com/lostintime10  This vide"
+    }
+   }
+  ]
+ },
+ {
+  "channel": "Wright Sim",
+  "channel_id": "UCtGP1kTdi260Uga_uYlfJjg",
+  "descriptions_read": 3,
+  "methods_seen": {},
+  "like_per_view_median": 0.0085,
+  "reads": [
+   {
+    "id": "q20RiRwCafY",
+    "title": "9-11 Cockpit Camera Compilation Final Moments Reconstruction | The First Flight | Flight Simulator",
+    "upload_date": "20260117",
+    "views": 824690,
+    "likes": 7044,
+    "comments": 1900,
+    "duration": 761,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "wih_JR6-p3w",
+    "title": "9-11 Cockpit Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "upload_date": "20251214",
+    "views": 255561,
+    "likes": 3178,
+    "comments": 760,
+    "duration": 4225,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "6SevSi_vKQk",
+    "title": "9-11 Cockpit Fixed Camera 3 Reconstruction | The Second Flight | Microsoft Flight Simulator | 4K UHD",
+    "upload_date": "20261127",
+    "views": 6499,
+    "likes": 19,
+    "comments": 4,
+    "duration": 4225,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Retraced",
+  "channel_id": "UCG33f-wID4XLQJsqiWRFVtg",
+  "descriptions_read": 2,
+  "methods_seen": {},
+  "like_per_view_median": 0.0068,
+  "reads": [
+   {
+    "id": "BpKJvqivDKk",
+    "title": "Why There Was Nothing Left of the Florida Plane Crash",
+    "upload_date": "20261107",
+    "views": 489049,
+    "likes": 1913,
+    "comments": 308,
+    "duration": 476,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "aqBSNsYBLl8",
+    "title": "How a Florida Airbnb Party Became a Gunfight",
+    "upload_date": "20261129",
+    "views": 12730,
+    "likes": 86,
+    "comments": 14,
+    "duration": 640,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Last Known Track",
+  "channel_id": "UC9orYUePkoRf1JqRP6Jz41Q",
+  "descriptions_read": 2,
+  "methods_seen": {},
+  "like_per_view_median": 0.0031,
+  "reads": [
+   {
+    "id": "u0WNXv4S0xQ",
+    "title": "The Learjet Crash Storm Wasn’t What We Thought",
+    "upload_date": "20261109",
+    "views": 491057,
+    "likes": 1525,
+    "comments": 208,
+    "duration": 428,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "q2fcJdLZlBo",
+    "title": "The Learjet Crash Happened Before? We Compared It to 4 Learjets That Fell in 1980",
+    "upload_date": "20261130",
+    "views": 26,
+    "likes": null,
+    "comments": null,
+    "duration": 945,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Airliner Archive",
+  "channel_id": "UC1FPob-PFZAlw4nX5LmYddQ",
+  "descriptions_read": 2,
+  "methods_seen": {},
+  "like_per_view_median": 0.0158,
+  "reads": [
+   {
+    "id": "erqi6UlOovM",
+    "title": "Everyone Reported 8,750 Feet. The Learjet's Own Data Says 325.",
+    "upload_date": "20261103",
+    "views": 470368,
+    "likes": 7409,
+    "comments": 1800,
+    "duration": 918,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "1LT-Bf86YzA",
+    "title": "The Learjet’s Elevator Came Off Mid-Dive, the Data Shows. It Landed 3.8 Miles Away.",
+    "upload_date": "20261104",
+    "views": 153395,
+    "likes": 1321,
+    "comments": 356,
+    "duration": 707,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Rewynd3D",
+  "channel_id": "UCfDPwaVu8uF1_C4_uy6ntVw",
+  "descriptions_read": 2,
+  "methods_seen": {
+   "affiliate": 1
+  },
+  "like_per_view_median": 0.0221,
+  "reads": [
+   {
+    "id": "G6ZbpjZkcsg",
+    "title": "9/11 Through the Eyes of the Survivor | Rebuilt in 3D",
+    "upload_date": "20261024",
+    "views": 839764,
+    "likes": 5461,
+    "comments": 732,
+    "duration": 1292,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "affiliate": "e, and how he survived.  Using the 9/11 Commission Report, air traffic control recordings, and the federal inv"
+    }
+   },
+   {
+    "id": "C3l81zugmV0",
+    "title": "Columbia: The Last 40 Seconds (3D Reconstruction)",
+    "upload_date": "20261130",
+    "views": 1811,
+    "likes": 40,
+    "comments": 4,
+    "duration": 1830,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Mortality Lab",
+  "channel_id": "UCbvt0nrs8EX-zYD4doHuhxA",
+  "descriptions_read": 3,
+  "methods_seen": {},
+  "like_per_view_median": 0.0147,
+  "reads": [
+   {
+    "id": "PR_pFFGQCPA",
+    "title": "What Dying from Learjet 60 Plane Crash Feels Like",
+    "upload_date": "20261105",
+    "views": 293053,
+    "likes": 3474,
+    "comments": 862,
+    "duration": 362,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "uN2vGe-TGKk",
+    "title": "What Dying from Sepsis (Blood Poisoning) Feels Like",
+    "upload_date": "20260828",
+    "views": 33696,
+    "likes": 495,
+    "comments": 73,
+    "duration": 1207,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "gWkONX4AiTs",
+    "title": "Dying From Flesh-Eating Disease Feels Like Rotting Alive",
+    "upload_date": "20261129",
+    "views": 42,
+    "likes": 3,
+    "comments": 1,
+    "duration": 563,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Flight Paul Aviation",
+  "channel_id": "UCES18mjx8orx9iWP_o7oJiw",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "patreon_membership": 2,
+   "merch_product": 3,
+   "sponsor": 1
+  },
+  "like_per_view_median": 0.0134,
+  "reads": [
+   {
+    "id": "6mTpgeef3yE",
+    "title": "Animation MISTAKES in Air Crash Investigation | PART 2!!!",
+    "upload_date": "20250930",
+    "views": 612473,
+    "likes": 8188,
+    "comments": 1300,
+    "duration": 287,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "patreon_membership": "aviation/  Join the channel https://www.youtube.com/channel/UCES18mjx8orx9iWP_o7oJiw/join",
+     "merch_product": "_______________________________________ Merch: https://fpa-shop.fourthwall.com Twitter: https://x.com/Fli"
+    }
+   },
+   {
+    "id": "V6PfETAA-Zg",
+    "title": "Animation MISTAKES in Air Crash Investigation!",
+    "upload_date": "20250425",
+    "views": 483337,
+    "likes": 5144,
+    "comments": 870,
+    "duration": 211,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "merch_product": "--------------------------------------- Merch: https://fpa-shop.fourthwall.com Twitter: https://x.com/Fli"
+    }
+   },
+   {
+    "id": "UeTrGXkKYq4",
+    "title": "Upgrading My ENTIRE Flight Sim Setup! | WinCtrl FCU / EFIS / MCDU First Look",
+    "upload_date": "20261129",
+    "views": 1310,
+    "likes": 20,
+    "comments": 16,
+    "duration": 913,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "sponsor": "well. Everything is on sale today!!  15% off your entire order btw  Anyways HUGE thanks to @WINCTRL  for",
+     "patreon_membership": "y access in the future :)   https://www.youtube.com/channel/UCES18mjx8orx9iWP_o7oJiw/join",
+     "merch_product": "th some flight sim gear. But so does to merch store as well. Everything is on sale today!!  15% off your"
+    }
+   }
+  ]
+ }
+]
