@@ -133,7 +133,7 @@ Para cada um: o que é, a prova (canal · título exato · views · quanto super
 ### 9. História longa para dormir (EN) · PROMISING · opp 91
 - **Gate que falta:** 7 canais perfilados, precisa de 8. Fora isso, os números são os mais altos da rodada.
 - **Prova:** [Serious History Compilations](https://www.youtube.com/watch?v=CwJGd819z4o) · "2 Hours of Animated History to Fall Asleep to (NO AI)" · 1.745.981 · 7,2x · 29/06/2026 · [Sleepy History Channel](https://www.youtube.com/watch?v=b97NRrz1Rzg) · "Life In The Stone Age | Sleepy History" · 404.000 · 10,9x · 19/09/2026 (12 meses de canal segundo o TubeLab) · [Stephen Dalton's Humorously Dull History for Sleep](https://www.youtube.com/watch?v=kBV7M953sOM) · "CAUTION May Cause Laughter & Sleep | Boring History of Manners" · 101.359 · 4,0x · 18/10/2026
-- **O ponto que pesa (fato + inferência):** as provas que crescem se vendem como **feitas por humanos**. "AI Slop sucks so here's a 2 hours compilation of hand drawn..." e "This channel is created and narrated by a real human, not AI". Voz Kokoro em vídeo de 2 h é justamente o padrão que a política de "inauthentic content" de julho de 2026 mira. **Encaixe técnico 5, risco medium.**
+- **O ponto que pesa (fato + inferência):** as provas que crescem se vendem como **feitas por humanos**. "AI Slop sucks so here's a 2 hours compilation of hand drawn..." e "This channel is created and narrated by a real human, not AI". Voz Kokoro em vídeo de 2 h é justamente o padrão que a política de "inauthentic content" (renomeada em 15/07/2025 segundo a página oficial; ver ../2026-11-30-ci/POLICY.md) mira. **Encaixe técnico 5, risco medium.**
 
 ### 10. Economia e negócios animados (EN) · PROMISING · opp 90
 - **Gate que falta:** só 1 canal pequeno crescendo (Jet Crumbs), precisa de 2.
@@ -224,7 +224,7 @@ Fora da lista por custo: how-it-works 3D (encaixe 1-2), curtas de sci-fi com IA 
 Se eu tivesse que apostar com os dados de hoje, começaria pelo **POV "your life as" em inglês, long-form, com Shorts só como trailer**. Os motivos:
 - Fato: passou em todos os gates, com 5 canais pequenos crescendo e só 1 em queda.
 - Fato: a produção cabe no que você tem sem depender de vídeo gerado em volume.
-- Julgamento: o formato carrega roteiro original e voz narrativa forte, que é o que separa conteúdo com IA "com valor" do que a política de julho de 2026 desmonetiza.
+- Julgamento: o formato carrega roteiro original e voz narrativa forte, que é o que separa conteúdo com IA "com valor" do que a política de "inauthentic content" desmonetiza (data oficial: 15/07/2025, ver ../2026-11-30-ci/POLICY.md).
 
 **O contra-argumento mais forte:** a amostra tem 8 canais, o mínimo para validar. E os maiores outliers (Born in Lore, 5,8M) vêm de personagens de games, que é IP alheio. Sem esse ângulo, os números são menores (You Are History: 1,4M; Beariosity: 82 mil).
 

@@ -1,0 +1,16 @@
+{
+ "niche": "POV expanded (N32 + new channels)",
+ "format": "POV",
+ "language": "en",
+ "profiles": "POV_profiles.json",
+ "money": "POV_money.json",
+ "trends": "../../2026-11-30-full/raw/trends_en.json",
+ "trend_term": "pov",
+ "channels_from_relevance_search": 19,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult history. difficulty 3: custom 2D/AI illustration. risk low."
+ }
+}

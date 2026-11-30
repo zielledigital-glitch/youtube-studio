@@ -1,0 +1,420 @@
+[
+ {
+  "channel": "Hypothetically",
+  "channel_id": "UC0L9hD7HMwWU7xuU5HRA6Iw",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "affiliate": 2
+  },
+  "like_per_view_median": 0.0215,
+  "reads": [
+   {
+    "id": "xPzwR_Y698o",
+    "title": "What It's Like to Be a Black Market Surgeon",
+    "upload_date": "20260228",
+    "views": 6557190,
+    "likes": 141045,
+    "comments": 4000,
+    "duration": 986,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "affiliate": "rder THE VOLUNTEER ($4.99): https://www.amazon.com/dp/B0GX31LLPJ  Business: sponsors@hypothetically.tv  Disclaime"
+    }
+   },
+   {
+    "id": "OPjgV5spyWM",
+    "title": "POV: You're a Trillionaire",
+    "upload_date": "20260413",
+    "views": 3201234,
+    "likes": 58951,
+    "comments": 3900,
+    "duration": 967,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "affiliate": "der THE VOLUNTEER ($4.99) → https://www.amazon.com/dp/B0GX31LLPJ  Business: sponsors@hypothetically.tv  Disclaime"
+    }
+   },
+   {
+    "id": "SFRxwNGaS2g",
+    "title": "How to Escape All 9 Circles of Hell (No AI)",
+    "upload_date": "20261125",
+    "views": 31497,
+    "likes": 793,
+    "comments": 82,
+    "duration": 1430,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "TheEmpirePOV",
+  "channel_id": "UCOIlw8T_9IQLyu3yoxGI4_w",
+  "descriptions_read": 2,
+  "methods_seen": {},
+  "like_per_view_median": 0.0294,
+  "reads": [
+   {
+    "id": "UnRrb266AWg",
+    "title": "Your Life as Every Level of Medieval Knight",
+    "upload_date": "20260218",
+    "views": 708579,
+    "likes": 20847,
+    "comments": 332,
+    "duration": 929,
+    "language": "en-US",
+    "categories": [
+     "People & Blogs"
+    ],
+    "signals": {}
+   },
+   {
+    "id": "KNII9YdPf5U",
+    "title": "POV: Your Life as a Medieval Peasant",
+    "upload_date": "20260313",
+    "views": 6390,
+    "likes": 132,
+    "comments": 13,
+    "duration": 876,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "SideQuest - Animated History",
+  "channel_id": "UCVVuMYbE98poTzS5Ohmz2DA",
+  "descriptions_read": 2,
+  "methods_seen": {
+   "patreon_membership": 2,
+   "merch_product": 1
+  },
+  "like_per_view_median": 0.0374,
+  "reads": [
+   {
+    "id": "583XfL94_gY",
+    "title": "Where Did Pirates Repair Their Ships?",
+    "upload_date": "20200815",
+    "views": 3028408,
+    "likes": 113396,
+    "comments": 2200,
+    "duration": 411,
+    "language": "en-US",
+    "categories": [
+     "Entertainment"
+    ],
+    "signals": {
+     "patreon_membership": "r supporting me on Patreon: https://www.patreon.com/sidequest_channel  Have a fancy historical idea you'd like"
+    }
+   },
+   {
+    "id": "PZOjIIQyvTs",
+    "title": "Who Thought Yugoslavia Was a Good Idea?",
+    "upload_date": "20261030",
+    "views": 700514,
+    "likes": 3299,
+    "comments": 337,
+    "duration": 774,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "patreon_membership": "r supporting me on Patreon: https://www.patreon.com/sidequest_channel  Have a fancy historical idea you'd like",
+     "merch_product": "ame/sidequest2025  Also grab the latest merch from SideQuest's merch store! https://sidequest.yt/  And la"
+    }
+   }
+  ]
+ },
+ {
+  "channel": "POVrank",
+  "channel_id": "UC3EpqIjfEUiZi1GvWKCWyuA",
+  "descriptions_read": 2,
+  "methods_seen": {},
+  "like_per_view_median": 0.0199,
+  "reads": [
+   {
+    "id": "QpespHTBFm0",
+    "title": "Your Life as Every Rank in Pablo Escobar's Medellín Cartel",
+    "upload_date": "20260821",
+    "views": 1052176,
+    "likes": 5743,
+    "comments": 169,
+    "duration": 1590,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "JIU8qjEmaoo",
+    "title": "POVrank update",
+    "upload_date": "20261123",
+    "views": 2709,
+    "likes": 54,
+    "comments": 11,
+    "duration": 542,
+    "language": "en",
+    "categories": [
+     "Entertainment"
+    ],
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "game.mp4",
+  "channel_id": "UCoiJkL70naHMQODWx3mL96g",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "sponsor": 2,
+   "patreon_membership": 1
+  },
+  "like_per_view_median": 0.0234,
+  "reads": [
+   {
+    "id": "MwJ9I6fypJM",
+    "title": "your life as the Emperor of mankind (Warhammer 40k)",
+    "upload_date": "20251002",
+    "views": 2692870,
+    "likes": 63022,
+    "comments": 2100,
+    "duration": 1317,
+    "language": "en-US",
+    "categories": [
+     "Film & Animation"
+    ],
+    "signals": {
+     "sponsor": "Emperor of mankind (Warhammer 40k)  Big thanks to Plaud Note Pro for sponsoring this video. Check it out here:  Plaud NotePRO：https://bit.l"
+    }
+   },
+   {
+    "id": "c7m4EH7UZ_8",
+    "title": "your life in Warhammer 40k (Space Marine)",
+    "upload_date": "20250717",
+    "views": 2407082,
+    "likes": 61739,
+    "comments": 1400,
+    "duration": 1053,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "sponsor": "PC or console: https://wo.ws/GameMP4  🎁 Use code STEPUP at sign-up for exclusive in-game rewards  your life"
+    }
+   },
+   {
+    "id": "uO3U8ZyAug0",
+    "title": "4 Hours Of Warhammer 40k Lore Explained",
+    "upload_date": "20261129",
+    "views": 47951,
+    "likes": 875,
+    "comments": 60,
+    "duration": 16629,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "patreon_membership": "- Adeptus Custodes Patreon: https://www.patreon.com/cw/gamemp4  For business: game.mp4@mp4productions.com  My X"
+    }
+   }
+  ]
+ },
+ {
+  "channel": "Bub Explains",
+  "channel_id": "UCuDUP15RMVaHsZ-ln9SyYqg",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "patreon_membership": 2
+  },
+  "like_per_view_median": 0.0131,
+  "reads": [
+   {
+    "id": "K5lLBqXT6ws",
+    "title": "Literally Everything There Is To Know About Chemistry (Explained Slowly)",
+    "upload_date": "20260511",
+    "views": 239445,
+    "likes": 3140,
+    "comments": 136,
+    "duration": 14099,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "patreon_membership": "ory of chemistry.  Patreon: https://www.patreon.com/cw/BubExplains/home?utm_source=campaign-search-results&vani"
+    }
+   },
+   {
+    "id": "w_UfcKuCja8",
+    "title": "The Entire History Of Computer Science (For Sleep)",
+    "upload_date": "20260430",
+    "views": 188042,
+    "likes": 4853,
+    "comments": 148,
+    "duration": 6708,
+    "language": "en",
+    "categories": [
+     "People & Blogs"
+    ],
+    "signals": {
+     "patreon_membership": "computer science.  Patreon: https://www.patreon.com/cw/BubExplains/home?utm_source=campaign-search-results&vani"
+    }
+   },
+   {
+    "id": "LMa-LBo8EbQ",
+    "title": "Literally Everything There is To Know About Integrals Explained For Sleep",
+    "upload_date": "20261126",
+    "views": 7951,
+    "likes": 87,
+    "comments": 11,
+    "duration": 15081,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Amoeba Sisters",
+  "channel_id": "UCb2GCoLSBXjmI_Qj1vk-44g",
+  "descriptions_read": 0,
+  "methods_seen": {},
+  "like_per_view_median": null,
+  "reads": []
+ },
+ {
+  "channel": "PENNY",
+  "channel_id": "UCrq_LwknwB3P9rSWy5CLTvQ",
+  "descriptions_read": 3,
+  "methods_seen": {},
+  "like_per_view_median": 0.0137,
+  "reads": [
+   {
+    "id": "TmlvDH0ZFB4",
+    "title": "Who Does America Owe $40 Trillion? (Explained Like You’re 5)",
+    "upload_date": "20261024",
+    "views": 1158457,
+    "likes": 13210,
+    "comments": 2000,
+    "duration": 887,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "JBh0pBN0Lis",
+    "title": "Once You Understand the Economy, You Can’t Be Fooled Anymore",
+    "upload_date": "20261116",
+    "views": 264333,
+    "likes": 3617,
+    "comments": 294,
+    "duration": 1065,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "Ew-TdoYS6b4",
+    "title": "Your Bank Was Hacked Overnight. What Happens to Your Money?",
+    "upload_date": "20261130",
+    "views": 788,
+    "likes": 23,
+    "comments": 3,
+    "duration": 565,
+    "language": "en",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Zenn",
+  "channel_id": "UCK8TbMQGDbB94EOR3aGJo3Q",
+  "descriptions_read": 2,
+  "methods_seen": {},
+  "like_per_view_median": 0.0279,
+  "reads": [
+   {
+    "id": "LuCans9euxY",
+    "title": "The Calhoun Effect",
+    "upload_date": "20260429",
+    "views": 5396598,
+    "likes": 118809,
+    "comments": 3300,
+    "duration": 513,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   },
+   {
+    "id": "Wt5wMACkJq4",
+    "title": "What Is Orwellian? - The Real Meaning Everyone Gets Wrong",
+    "upload_date": "20261129",
+    "views": 3511,
+    "likes": 98,
+    "comments": 8,
+    "duration": 898,
+    "language": "en-US",
+    "categories": null,
+    "signals": {}
+   }
+  ]
+ },
+ {
+  "channel": "Economics Explained",
+  "channel_id": "UCZ4AMrDcNrfy3X6nsU8-rPg",
+  "descriptions_read": 3,
+  "methods_seen": {
+   "patreon_membership": 3,
+   "newsletter": 3,
+   "sponsor": 1
+  },
+  "like_per_view_median": 0.0109,
+  "reads": [
+   {
+    "id": "F_VUBpALcVE",
+    "title": "Why Everyone is Leaving New Zealand",
+    "upload_date": "20251010",
+    "views": 3680147,
+    "likes": 40208,
+    "comments": 5900,
+    "duration": 813,
+    "language": "en",
+    "categories": null,
+    "signals": {
+     "patreon_membership": "xclusive Q&As, and more! ➡️ https://www.patreon.com/EconomicsExplained  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ Check out our",
+     "newsletter": "📫 95,000+ read our free newsletter that has weekly original stories  Sign up: → https://econom"
+    }
+   },
+   {
+    "id": "4hPRHFTY08I",
+    "title": "AI Is Speedrunning India's Economic Demise",
+    "upload_date": "20261125",
+    "views": 1925874,
+    "likes": 19137,
+    "comments": 2800,
+    "duration": 1055,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "patreon_membership": "xclusive Q&As, and more! ➡️ https://www.patreon.com/EconomicsExplained  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ Check out our",
+     "newsletter": "icsexplained    📫 95,000+ read our free newsletter that has weekly original stories  Sign up: → https://econom"
+    }
+   },
+   {
+    "id": "Z-rVf-35xZA",
+    "title": "The World's Fastest-Growing Economy Is Really Weird",
+    "upload_date": "20261129",
+    "views": 339585,
+    "likes": 3859,
+    "comments": 363,
+    "duration": 1137,
+    "language": "en-US",
+    "categories": null,
+    "signals": {
+     "sponsor": "can't harm you, if they can't find you! Use code ECONOMICS at the link below and get 60% off an annual plan:",
+     "patreon_membership": "xclusive Q&As, and more! ➡️ https://www.patreon.com/EconomicsExplained  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ Check out our",
+     "newsletter": ".com/economics  📫 95,000+ read our free newsletter that has weekly original stories  Sign up: → https://econom"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,59 @@
+
+  820 videos across 23 channels, outliers at 3.0x or better
+
+    724.99x    692,000  vs       954 median   The Basic Ages         What Was It Like To Be Rich In Middle Ages?
+            The Question
+    346.36x    257,000  vs       742 median   POV History Files      Your Life as a U.S. Soldier During the Civil War (PO
+            Unclassified
+    81.48x  2,200,000  vs    27,000 median   Drewno                 Your Life as Every Level Of The Illuminati
+            Unclassified
+    70.00x  2,100,000  vs    30,000 median   The Badd Lad           Your Life as a Pleasure Slave
+            Unclassified
+    55.00x     99,000  vs     1,800 median   Beariosity             POV: Your Life as a Comfort Woman
+            Unclassified
+    52.83x  1,400,000  vs    26,500 median   You Are History        Your Life as King Baldwin IV
+            Unclassified
+    50.57x    708,000  vs    14,000 median   TheEmpirePOV           Your Life as Every Level of Medieval Knight
+            Unclassified
+    45.56x     82,000  vs     1,800 median   Beariosity             POV: Your Life as Every Concubine Rank in Ming Dynas
+            Unclassified
+    31.51x    709,000  vs    22,500 median   stick figurist         Why It Sucks to Be Gay in Prison
+            The Question
+    23.56x    636,000  vs    27,000 median   Drewno                 Your Life as Every Level of Serial Killer
+            Unclassified
+    21.30x    575,000  vs    27,000 median   Drewno                 Your Life as Every level of Satanic Celebrity
+            Unclassified
+    21.07x    474,000  vs    22,500 median   stick figurist         Why It Sucks to Be Gay In Every Culture
+            The Question
+    20.74x    560,000  vs    27,000 median   Drewno                 Your Life as Every Level of Sith
+            Unclassified
+    20.30x    609,000  vs    30,000 median   The Badd Lad           Your Life as a Comfort Woman
+            Unclassified
+    17.91x  6,500,000  vs   363,000 median   Hypothetically         What It's Like to Be a Black Market Surgeon
+            The Question
+    17.29x    242,000  vs    14,000 median   TheEmpirePOV           What It's Like to be Every Level of WW1 Trench Soldi
+            The Question
+    16.67x     30,000  vs     1,800 median   Beariosity             POV: Your Life As a Young Bride (in Medieval India)
+            Unclassified
+    16.00x  1,000,000  vs    62,500 median   POVrank                Your Life as Every Rank in Pablo Escobar's Medellín 
+            Unclassified
+    14.82x     11,000  vs       742 median   POV History Files      Your Life at Every Rank in the U.S. Marine Corps Dur
+            Unclassified
+    14.82x    926,000  vs    62,500 median   POVrank                Your Life as Every Rank in North Korea's Army
+            Unclassified
+    13.97x    419,000  vs    30,000 median   The Badd Lad           Your Life as a Playboy Bunny
+            Unclassified
+    13.48x     10,000  vs       742 median   POV History Files      Your Life at Every Rank in the U.S. Civil War (POV H
+            Unclassified
+    13.48x     10,000  vs       742 median   POV History Files      Your Life at Every Rank in the U.S. Navy During WW2 
+            Unclassified
+    13.37x  4,600,000  vs   344,000 median   Lost Legacy            Your Life as a Concubine
+            Unclassified
+    12.98x    292,000  vs    22,500 median   stick figurist         Why It Sucks to Be a Gay Ancient Human
+            The Question
+
+  formulas among the outliers
+    96x  Unclassified
+    40x  The Question
+     1x  The List
+

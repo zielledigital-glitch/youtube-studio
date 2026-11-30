@@ -1,0 +1,16 @@
+{
+ "niche": "SCI expanded (N03 + new channels)",
+ "format": "SCI",
+ "language": "en",
+ "profiles": "SCI_profiles.json",
+ "money": "SCI_money.json",
+ "trends": "../../2026-11-30-full/raw/trends_en.json",
+ "trend_term": "science explained",
+ "channels_from_relevance_search": 10,
+ "judgment": {
+  "advertiser_tier": "medium",
+  "production_difficulty": 3,
+  "policy_risk": "low",
+  "notes": "tier: adult general science. difficulty 3: custom 2D illustration with limited animation. risk low: original scripts, educational."
+ }
+}

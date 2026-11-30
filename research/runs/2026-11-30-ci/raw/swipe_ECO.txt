@@ -1,0 +1,64 @@
+
+  566 videos across 17 channels, outliers at 3.0x or better
+
+    270.00x  8,100,000  vs    30,000 median   Zenn                   What Did Ancient Humans Do at Night?
+            The Question
+    232.78x    196,000  vs       842 median   The Finance Note       How Private Equity Actually Makes Money (The Full Br
+            The Question
+    194.70x    371,000  vs     1,905 median   Mogulnomics            How Credit Card Companies Make Money From You (Even 
+            The Question
+    176.67x  5,300,000  vs    30,000 median   Zenn                   The Calhoun Effect
+            Unclassified
+    108.67x    652,000  vs     6,000 median   The Business Vault     How Five-Star Hotels Make Money | The Business Behin
+            The Question
+    95.46x     62,000  vs       649 median   Time In Minutes        The ENTIRE History of Money in 13 Minutes
+            The Clock
+    91.12x     20,000  vs       219 median   The History Room       The Strange 5,000-Year History of Money Explained in
+            The Clock
+    76.71x    280,000  vs     3,650 median   Explained Like You´re  Democrats Won Congress  Here’s What They Can and Can
+            Unclassified
+    74.07x  2,000,000  vs    27,000 median   Martik Finance         Index Funds vs Mutual Funds vs Hedge Funds vs ETFs E
+            The Comparison
+    73.41x    323,000  vs     4,400 median   Bille Finance          The Japanese Art of Getting Rich on an Ordinary Sala
+            Unclassified
+    64.71x  1,100,000  vs    17,000 median   PENNY                  Who Does America Owe $40 Trillion? (Explained Like Y
+            Unclassified
+    60.00x  1,800,000  vs    30,000 median   Zenn                   Why You Can't Remember Being a Baby
+            The Question
+    57.50x    253,000  vs     4,400 median   Bille Finance          Your Life at Every Level of Credit Score (300 to 850
+            Unclassified
+    49.55x    218,000  vs     4,400 median   Bille Finance          A Day in the Life of a Quiet Millionaire
+            Unclassified
+    33.42x    122,000  vs     3,650 median   Explained Like You´re  The Housing Market Crisis Is 2008 Happening Again… o
+            Unclassified
+    33.21x  4,600,000  vs   138,500 median   HinExp                 Why Toyota Killed Its Own Best-Selling Car | The QUA
+            The Question
+    30.43x    913,000  vs    30,000 median   Zenn                   What Did Ancient Humans Actually Eat?
+            The Question
+    27.87x    836,000  vs    30,000 median   Zenn                   What If WE Are The Aliens?
+            The Question
+    27.13x    814,000  vs    30,000 median   Zenn                   Why Hasn't Anyone Raised the Titanic?
+            The Question
+    26.15x  5,100,000  vs   195,000 median   LITTLE BIT BETTER      HARVARD Negotiator:  How To Get What You Want Every 
+            Unclassified
+    25.21x     92,000  vs     3,650 median   Explained Like You´re  Trump and the Midterms What Happens to Your Money — 
+            Unclassified
+    23.59x  4,600,000  vs   195,000 median   LITTLE BIT BETTER      Once You Understand Economics, You Can't Be MANIPULA
+            Unclassified
+    23.29x     85,000  vs     3,650 median   Explained Like You´re  Why the 2026 Midterms Could Shake the Global Economy
+            The Question
+    23.26x    628,000  vs    27,000 median   Martik Finance         Macroeconomics Made Simple (Understand the Economy i
+            The Impossible Claim
+    21.82x     24,000  vs     1,100 median   ChronoShift            The Evolution of Money | 5000 Years
+            Unclassified
+
+  formulas among the outliers
+    59x  Unclassified
+    43x  The Question
+     6x  The Comparison
+     6x  The Impossible Claim
+     4x  The Clock
+     3x  The Direct Address
+     1x  The Warning
+     1x  The List
+

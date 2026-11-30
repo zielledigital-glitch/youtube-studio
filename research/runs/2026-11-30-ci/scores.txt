@@ -1,0 +1,43 @@
+
+  SCI expanded (N03 + new channels)  [SCI]
+    VERDICT PROMISING  opportunity 86 🟢  - signal on several channels but a gate is not met: demand 47<50
+      demand             47 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       68 🟡
+      production_ease    60 🟡
+    channels 14, median of medians 25750, 3x-outlier channels 13, small growing 4, 1M+ channels 2, fading 3, trend rising
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Animated Chemistry : reach 7.87 > 3x sample median, left out of Openness
+
+  ECO expanded (N22 + new channels)  [ECO]
+    VERDICT PROMISING  opportunity 77 🟢  - signal on several channels but a gate is not met: demand 35<50
+      demand             35 🔴
+      breakout          100 🟢
+      openness           86 🟢
+      money_signal       90 🟢
+      production_ease    80 🟢
+    channels 16, median of medians 11500, 3x-outlier channels 15, small growing 2, 1M+ channels 2, fading 5, trend flat
+    openness: TubeLab formula 100, median-reach 86 (lower one used)
+    excluded: Jet Crumbs: reach 10.41 > 3x sample median, left out of Openness
+    excluded: PENNY: reach 8.59 > 3x sample median, left out of Openness
+    excluded: The Finance Note : reach 18.88 > 3x sample median, left out of Openness
+
+  POV expanded (N32 + new channels)  [POV]
+    VERDICT PROMISING  opportunity 76 🟢  - signal on several channels but a gate is not met: demand 49<50
+      demand             49 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       66 🟡
+      production_ease    60 🟡
+    channels 23, median of medians 30000, 3x-outlier channels 22, small growing 8, 1M+ channels 0, fading 8, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: In Their Shoes: reach 23.28 > 3x sample median, left out of Openness
+    excluded: You Are History: reach 12.72 > 3x sample median, left out of Openness
+    excluded: Ink Story: reach 47.32 > 3x sample median, left out of Openness
+    excluded: Born in Lore: reach 21.84 > 3x sample median, left out of Openness
+    excluded: TheEmpirePOV: reach 13.9 > 3x sample median, left out of Openness
+    excluded: The Basic Ages: reach 67.5 > 3x sample median, left out of Openness
+
+  Bands: 🟢 71+  🟡 50-70  🔴 <50. Money is a visible-signal score, not revenue.
+
