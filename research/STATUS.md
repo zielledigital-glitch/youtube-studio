@@ -1,4 +1,4 @@
-# Status · 2026-11-30 (full run done)
+# Status · 2026-11-30 (stage 3 done)
 
 ## Phase
 Full research run done (2026-11-30, `research/runs/2026-11-30-full/`). **No niche chosen, no channel
@@ -35,6 +35,14 @@ and no videos yet.** The user decides the niche; wait for them before any produc
   rules (`POLICY.md`). Expanded re-score: all three PROMISING (demand gate under 50 once small new
   channels are added). 9 channel concepts x 10 ideas in `RELATORIO-CI.md`; no concept chosen.
 
+- Stage 3 (2026-11-30, `research/runs/2026-11-30-stories/`): the user's five favorite concepts (One Shift,
+  Fork in History, psychological horror, twist endings, fictional mysteries) + 30 new concepts. Long-form:
+  FORK (survival what-if) VALIDATED 79, HORROR VALIDATED 76, MYST/SHIFT PROMISING 76, TWIST PROMISING 51.
+  Shorts: horror and fork CROWDED, none validated. Ranking of 42 concepts (judgment) in `ranking.md`.
+  Suggested to test first (not decided): Fork in History/Wrong Century, Night Shift Logs, Rules of the Place
+  or The Last Archivist. Official rules on fictional violence and kids in `POLICY-HORROR.md`.
+- PR #1 (first run + CI) merged into main on 2026-11-30.
+
 ## Open
 - Three verdicts sit exactly on the fading gate (history maps 6/12, EN what-if 6/12, ES what-if 4/7).
 - PT/ES discovery was smaller than EN (35 and 15 queries vs 68); several PT niches have under 5 channels.
@@ -46,7 +54,8 @@ and no videos yet.** The user decides the niche; wait for them before any produc
 
 ## Next action (only when the user asks)
 1. `bash scripts/setup.sh`
-2. User compares the 9 concepts in `research/runs/2026-11-30-ci/RELATORIO-CI.md` and picks one, or asks for a follow-up:
+2. User compares the 42 concepts in `research/runs/2026-11-30-stories/RELATORIO-HISTORIAS.md` and picks one, or asks for a follow-up
+   (suggested: one script + a 60-second technical pilot per finalist with the free tools, still without a channel), or:
    equal-size PT/ES discovery, comment reads on top outliers, or a free-tier production test
    (Wan 2.2 / Kokoro / Remotion) before choosing.
 No channel creation or video production yet.

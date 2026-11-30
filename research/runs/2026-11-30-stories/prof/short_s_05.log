@@ -1,0 +1,63 @@
+  yt-dlp failed on https://www.youtube.com/channel/UCpgrEMx8diLrw7YNQ6r3uUw/shorts: ERROR: [youtube:tab] UCpgrEMx8diLrw7YNQ6r3uUw: This channel does not have a shorts tab
+  could not read UCpgrEMx8diLrw7YNQ6r3uUw
+
+  TimeWarp Cities  @timewarpcities  (yt-dlp public channel page (shorts tab))
+    subs      65300  median       3550  reach 0.05  cv 0.32  momentum None
+    age None mo  first None  newest None  long videos 2  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  Noite Animada   @NoiteAnimada  (yt-dlp public channel page (shorts tab))
+    subs      12400  median       1500  reach 0.13  cv 0.51  momentum 1.2
+    age None mo  first None  newest None  long videos 30  >=8min share None
+    outliers 2x: 1  3x: 0  small & growing: False
+       2.15x       4,200  Boruz's hunt #anime #otakus #viral #shorts #short
+
+  Horror Shorts Party  @HorrorShortsParty  (yt-dlp public channel page (shorts tab))
+    subs    1710000  median      37000  reach 0.02  cv 0.48  momentum 0.74
+    age None mo  first None  newest None  long videos 60  >=8min share None
+    outliers 2x: 1  3x: 1  small & growing: False
+       3.42x     137,000  WENDYS 🍟🍔 #shorts
+
+  Arandano 13 (Animado)  @Arandanito13  (yt-dlp public channel page (shorts tab))
+    subs     153000  median       6600  reach 0.12  cv 2.08  momentum 3.05
+    age None mo  first None  newest None  long videos 21  >=8min share None
+    outliers 2x: 3  3x: 2  small & growing: False
+      13.79x     193,000  La historia turbia de Sid #animaciones #toystory #arandano13
+       3.90x      24,000  El señor BAGRE #historiasanimadas #arandano13 #burgerking #a
+       2.17x      26,000  Me pasó algo horrible al subirme a este #Uber #animaciones #
+
+  SSG Animations  @SSGAnimations  (yt-dlp public channel page (shorts tab))
+    subs     194000  median       2300  reach 0.01  cv 0.27  momentum None
+    age None mo  first None  newest None  long videos 7  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  wisdom Tales animated  @WisdomTalesAnimated  (yt-dlp public channel page (shorts tab))
+    subs       1030  median        232  reach 0.42  cv 0.9  momentum None
+    age None mo  first None  newest None  long videos 3  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  Serial Clips  @SerialClipsz  (yt-dlp public channel page (shorts tab))
+    subs      61400  median       7050  reach 0.36  cv 2.56  momentum 0.46
+    age None mo  first None  newest None  long videos 60  >=8min share None
+    outliers 2x: 12  3x: 7  small & growing: False  [FADING]
+      24.89x     112,000  DeenTheGreat was SHOCKED after N3on revealed the HIGHEST PAI
+      21.78x     403,000  Mikki Mase EXPOSES what N3on is REALLY LIKE off stream😳👀 #mi
+       7.12x     185,000  Brawadis EXPLAINS to N3on the REALITY of being a TOP NBA fan
+
+  MomentoCreepy  @momentocreepy  (yt-dlp public channel page (shorts tab))
+    subs     288000  median      72000  reach 1.96  cv 2.38  momentum 0.7
+    age None mo  first None  newest None  long videos 31  >=8min share None
+    outliers 2x: 7  3x: 6  small & growing: False
+      107.32x   6,600,000  Algo le OCURRE a la LUNA, está CONVIRTIENDO a las PERSONAS ⚠
+      39.13x   3,600,000  SIREN HEAD VS EL CHAVO DEL 8 #shorts #sirenhead
+      37.84x   2,100,000  ¿La Chilindrina tuvo un HIJO con el Chavo del 8? La Chilindr
+
+  Galactic Highway  @galactichighway3000  (yt-dlp public channel page (shorts tab))
+    subs     100000  median       3000  reach 0.06  cv 1.2  momentum None
+    age None mo  first None  newest None  long videos 19  >=8min share None
+    outliers 2x: 1  3x: 1  small & growing: False
+       4.88x       7,800  WWZ SURVIVAL ? #wwz #zombie #scary #lore #galactichighway
+  yt-dlp failed on https://www.youtube.com/channel/UCzuJO7GGin316HqfMBw-aRA/shorts: ERROR: [youtube:tab] UCzuJO7GGin316HqfMBw-aRA: This channel does not have a shorts tab
+  could not read UCzuJO7GGin316HqfMBw-aRA
+
+  9 profiles -> prof/short_s_05.json

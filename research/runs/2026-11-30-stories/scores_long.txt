@@ -1,0 +1,76 @@
+
+  FORK [long]  [FORK]
+    VERDICT VALIDATED  opportunity 79 🟢  - 16 distinct channels with 3x outliers, 5 small channels growing
+      demand             62 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       64 🟡
+      production_ease    60 🟡
+    channels 17, median of medians 74000, 3x-outlier channels 16, small growing 5, 1M+ channels 0, fading 6, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Your Other Life: reach 28.14 > 3x sample median, left out of Openness
+    excluded: DoodleSurvivals: reach 23.01 > 3x sample median, left out of Openness
+
+  HORROR [long]  [HORROR]
+    VERDICT VALIDATED  opportunity 76 🟢  - 20 distinct channels with 3x outliers, 8 small channels growing
+      demand             67 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       42 🔴
+      production_ease    60 🟡
+    channels 24, median of medians 102750, 3x-outlier channels 20, small growing 8, 1M+ channels 4, fading 1, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: The Noctuary: reach 16.52 > 3x sample median, left out of Openness
+    excluded: Father Time: reach 235.6 > 3x sample median, left out of Openness
+    excluded: StickBait: reach 24.34 > 3x sample median, left out of Openness
+    excluded: Kairox: reach 6.75 > 3x sample median, left out of Openness
+    excluded: Lullorin: reach 9.19 > 3x sample median, left out of Openness
+
+  MYST [long]  [MYST]
+    VERDICT PROMISING  opportunity 76 🟢  - signal on several channels but a gate is not met: channels 7<8
+      demand             67 🟡
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       42 🔴
+      production_ease    60 🟡
+    channels 7, median of medians 99000, 3x-outlier channels 5, small growing 3, 1M+ channels 2, fading 1, trend not checked
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Chase Liminal: reach 45.62 > 3x sample median, left out of Openness
+
+  SHIFT [long]  [SHIFT]
+    VERDICT PROMISING  opportunity 76 🟢  - signal on several channels but a gate is not met: demand 45<50
+      demand             45 🔴
+      breakout          100 🟢
+      openness          100 🟢
+      money_signal       69 🟡
+      production_ease    60 🟡
+    channels 14, median of medians 22250, 3x-outlier channels 13, small growing 4, 1M+ channels 1, fading 4, trend flat
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+    excluded: Ancient Life: reach 6.17 > 3x sample median, left out of Openness
+    excluded: Ink Explainer: reach 7.87 > 3x sample median, left out of Openness
+    excluded: Grim Ledger: reach 23.01 > 3x sample median, left out of Openness
+
+  TWIST [long]  [TWIST]
+    VERDICT PROMISING  opportunity 51 🟡  - signal on several channels but a gate is not met: channels 7<8, small growing 1<2, opportunity 51<60, demand 13<50, openness 38<50
+      demand             13 🔴
+      breakout           95 🟢
+      openness           38 🔴
+      money_signal       41 🔴
+      production_ease    80 🟢
+    channels 7, median of medians 2400, 3x-outlier channels 5, small growing 1, 1M+ channels 1, fading 0, trend not checked
+    openness: TubeLab formula 38, median-reach 69 (lower one used)
+    excluded: wisdom Tales animated: reach 7.97 > 3x sample median, left out of Openness
+    excluded: TerraFury Legends: reach 7.49 > 3x sample median, left out of Openness
+
+  HFY [long]  [HFY]
+    VERDICT INSUFFICIENT DATA  opportunity 63 🟡  - only 4 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             31 🔴
+      breakout           80 🟢
+      openness          100 🟢
+      money_signal       35 🔴
+      production_ease    80 🟢
+    channels 4, median of medians 8475, 3x-outlier channels 4, small growing 1, 1M+ channels 0, fading 1, trend not checked
+    openness: TubeLab formula 100, median-reach 100 (lower one used)
+
+  Bands: 🟢 71+  🟡 50-70  🔴 <50. Money is a visible-signal score, not revenue.
+

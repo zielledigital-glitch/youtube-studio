@@ -1,0 +1,1416 @@
+[
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Gue Punya Cerita",
+  "channel_id": "UCkRNRz9ifB2A04zTb6Y9LYg",
+  "handle": "@GuePunyaCerita",
+  "url": "https://www.youtube.com/channel/UCkRNRz9ifB2A04zTb6Y9LYg",
+  "videos_sampled": 60,
+  "median_views": 26000,
+  "average_views": 29171,
+  "cv": 0.62,
+  "max_views": 130000,
+  "subscribers": 2110000,
+  "reach_avg_views_per_sub": 0.01,
+  "reach_median_views_per_sub": 0.01,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.91,
+  "outliers": [
+   {
+    "id": "FehIgs2ypxc",
+    "title": "Is being poor really cruel enough to destroy someone's life?😰#TrueLifeAnimation #SadStory",
+    "views": 130000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FehIgs2ypxc",
+    "neighbour_ratio": 6.05
+   },
+   {
+    "id": "d9oZBBWKays",
+    "title": "Lo berani coba? Mending tonton dulu deh😏 #KayadariGunungKawi #Karma #Pesugihan #GuePunyaCerita",
+    "views": 47000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=d9oZBBWKays",
+    "neighbour_ratio": 2.47
+   },
+   {
+    "id": "sywPednrgGk",
+    "title": "The plot twist caused so much drama in the whole friend group😱#TrueStoryAnimation #Clip #Meme #Su...",
+    "views": 45000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sywPednrgGk",
+    "neighbour_ratio": 2.31
+   },
+   {
+    "id": "_h01UujLxLQ",
+    "title": "UDAH MOKONDO KETAWAN BERDUAAN DI KOS??! #Animasi #Drama #SkandalPercintaan #Kampus",
+    "views": 54000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_h01UujLxLQ",
+    "neighbour_ratio": 2.3
+   },
+   {
+    "id": "_iaqBBm68VM",
+    "title": "STRESSED ABOUT MY THESIS TITLE, BUT THEN SOMETHING UNEXPECTED HAPPENED #Animation #Drama #College...",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_iaqBBm68VM",
+    "neighbour_ratio": 2.06
+   },
+   {
+    "id": "V3zdBXqDRFM",
+    "title": "Suddenly held.... #ChokedByARandomPerson #MyStory #OjolLifeDrama",
+    "views": 70000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=V3zdBXqDRFM",
+    "neighbour_ratio": 2.0
+   }
+  ],
+  "videos": [
+   {
+    "id": "cXOxMFetHq8",
+    "title": "when your hand starts bleeding on Mount Gede 👹 #TrueStoryAnimation #MountainClimbingHorror",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=cXOxMFetHq8"
+   },
+   {
+    "id": "tpdERt4aSeU",
+    "title": "Planned a girls' time with my bestie but it turned into... find out in the video on Youtube Membe...",
+    "views": 15000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tpdERt4aSeU"
+   },
+   {
+    "id": "GocR2Urxc2A",
+    "title": "When breaking the rules on Mount Gede?! 😱👻 #TrueStoryAnimation #HikingHorror",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GocR2Urxc2A"
+   },
+   {
+    "id": "U9tQyNRIcCw",
+    "title": "I wonder what they're up to? Take a guess in the comments 🙄 #storytelling #animation #mystory",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=U9tQyNRIcCw"
+   },
+   {
+    "id": "wgBwSFErjLs",
+    "title": "What does it feel like to lose your parents over and over again? #TrueStoryAnimation #SadStory",
+    "views": 20000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wgBwSFErjLs"
+   },
+   {
+    "id": "DamQOWp8y7I",
+    "title": "Trials before the wedding are so tough :\") #TrueLifeAnimation #SadStory",
+    "views": 20000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DamQOWp8y7I"
+   },
+   {
+    "id": "g11JtAcWMwM",
+    "title": "| My Story | SEASON 4",
+    "views": 15000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=g11JtAcWMwM"
+   },
+   {
+    "id": "zkjXk4EXUNQ",
+    "title": "Isn't it sad to have a mother who's never there / being motherless? #TrueLifeAnimation #SadStory",
+    "views": 34000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zkjXk4EXUNQ"
+   },
+   {
+    "id": "ZFM2_RviJZY",
+    "title": "Life without a mother / what is it like being motherless?😔 #TrueStoryAnimation #SadStory #Family",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZFM2_RviJZY"
+   },
+   {
+    "id": "sywPednrgGk",
+    "title": "The plot twist caused so much drama in the whole friend group😱#TrueStoryAnimation #Clip #Meme #Su...",
+    "views": 45000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sywPednrgGk"
+   },
+   {
+    "id": "1eL5qbAmiuU",
+    "title": "| I Have A Story | SEASON 4",
+    "views": 17000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1eL5qbAmiuU"
+   },
+   {
+    "id": "X4NX7GC9-PY",
+    "title": "Watch the full 'PLAYBOY FLIGHT ATTENDANT SCANDAL' #MyStory #AviationScandal",
+    "views": 8100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=X4NX7GC9-PY"
+   },
+   {
+    "id": "sXVmNEHWzSk",
+    "title": "Broke and a playboy too. Then he pulls a plot-twist drama!😢 #FlightScandal #Animation",
+    "views": 15000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sXVmNEHWzSk"
+   },
+   {
+    "id": "fi0weIAI0X0",
+    "title": "Having a friend who loves playing the victim and starting drama! 😡 🔥#TrueLifeAnimation",
+    "views": 21000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fi0weIAI0X0"
+   },
+   {
+    "id": "O4rXwcEjgKo",
+    "title": "Have a friend like this? 😏#TrueStoryAnimation #Clip",
+    "views": 30000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=O4rXwcEjgKo"
+   },
+   {
+    "id": "FehIgs2ypxc",
+    "title": "Is being poor really cruel enough to destroy someone's life?😰#TrueLifeAnimation #SadStory",
+    "views": 130000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FehIgs2ypxc"
+   },
+   {
+    "id": "VhdA2qxcSYM",
+    "title": "Is working for an influencer actually worth it, man? #TrueStoryAnimation #WorkDrama #Scandal",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VhdA2qxcSYM"
+   },
+   {
+    "id": "C4V9DR9OZbs",
+    "title": "Ever felt like a burden or treated like an outcast by life? #Animation #SadStory",
+    "views": 41000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=C4V9DR9OZbs"
+   },
+   {
+    "id": "7mt3DkObib8",
+    "title": "Is it nice working for an influencer? #TrueLifeAnimation #Drama #Office #Editor",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7mt3DkObib8"
+   },
+   {
+    "id": "0gecaPhpBfs",
+    "title": "baby boy in control?!😳 #TrueLifeAnimation #Sugarbaby #RomanceScandalDrama",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0gecaPhpBfs"
+   },
+   {
+    "id": "7PkG-O4b8Hs",
+    "title": "What are the conditions??🥴 Try to guess & find the answer #Animation #ScandalDrama #Auntie'sMistr...",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7PkG-O4b8Hs"
+   },
+   {
+    "id": "V3zdBXqDRFM",
+    "title": "Suddenly held.... #ChokedByARandomPerson #MyStory #OjolLifeDrama",
+    "views": 70000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=V3zdBXqDRFM"
+   },
+   {
+    "id": "iEK4xS3Jbto",
+    "title": "Gimana rasanya ketika waifu / husbando kalian jadi nyata, Sob? 😏  #WibuFallinginLove #Romance",
+    "views": 60000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iEK4xS3Jbto"
+   },
+   {
+    "id": "PY_tcBInXek",
+    "title": "MODUS LICIK PENUMPANG OJOL BIKIN TRAUMA TERNYATA ADA MAKSUD PLOTTWIST?! #Animasi #DramaMisterius",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PY_tcBInXek"
+   },
+   {
+    "id": "Kcq0nHbjBWU",
+    "title": "In another life, I will make you STAY 😭, The final love that ends in heartbreak 💔🥀 #sad #story #r...",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Kcq0nHbjBWU"
+   },
+   {
+    "id": "6E0MZVzuW70",
+    "title": "MY CRUSH DIED IN HER DORM FROM SOMETHING UNEXPECTED?! #Animation #MysteryDrama",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=6E0MZVzuW70"
+   },
+   {
+    "id": "rbPHeNC4DZE",
+    "title": "Who’s Your Waifu / Husbando? Want It to Be Real Like This Story? #TrueStoryAnimation #RomanceAnim...",
+    "views": 26000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=rbPHeNC4DZE"
+   },
+   {
+    "id": "P9zPqcuTmJg",
+    "title": "Who else is like this?😏 #MyStory #SocialMediaStandardGirl #TrueStoryAnimation",
+    "views": 38000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=P9zPqcuTmJg"
+   },
+   {
+    "id": "rOTaupXmB0U",
+    "title": "siapa nih yang make standar Tiktok juga?? #CewekStandarTiktok #Animasi #DramaCinta",
+    "views": 27000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=rOTaupXmB0U"
+   },
+   {
+    "id": "SRxFJwvOtS4",
+    "title": "Stop cosplaying every single day #HalloweenHorrorAnimation #HauntedOldRailroadHouse #SragiSugarFa...",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=SRxFJwvOtS4"
+   },
+   {
+    "id": "LyNGTByYVm8",
+    "title": "pls STOP THE WEDDING! #MyStory #TrueStoryAnimation #RedFlagObsessiveGuy",
+    "views": 43000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LyNGTByYVm8"
+   },
+   {
+    "id": "ny9CMKEpTIA",
+    "title": "RUMAHKUK BEKAS REL KERETA PENINGGALAN BELANDA YANG ANGKER! #GuePunyaCerita #HorrorMystery",
+    "views": 21000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ny9CMKEpTIA"
+   },
+   {
+    "id": "XmtSMpviPOA",
+    "title": "ABUSIVE TOXIC BOYFRIEND ENDS UP IN COURT?! #MyStory #Animation",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XmtSMpviPOA"
+   },
+   {
+    "id": "kFiO7rJIUHw",
+    "title": "Ketagihan Pinjol Demi Crypto bikin keluarga gue hancur! 😭 #KelilitPinjolDemiCrypto #Animasi",
+    "views": 31000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kFiO7rJIUHw"
+   },
+   {
+    "id": "a0H58z3oGNo",
+    "title": "My sister's dark secret that tore our family apart 💸 #mystory #truestory #drama",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=a0H58z3oGNo"
+   },
+   {
+    "id": "cyIpy4U1fd4",
+    "title": "Send it to your friend who is confused, \"What are we?\" #IHaveAStory #HTS3Years",
+    "views": 26000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=cyIpy4U1fd4"
+   },
+   {
+    "id": "aYDtJY4itDE",
+    "title": "For those who say they don't want a relationship but just want a situationship 😌 #MyStory #Meme",
+    "views": 31000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aYDtJY4itDE"
+   },
+   {
+    "id": "3xBxohKdTgI",
+    "title": "This is the definition of an overly possessive boyfriend... 🚩 #MyStory #Relatable #3YearSituation...",
+    "views": 20000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=3xBxohKdTgI"
+   },
+   {
+    "id": "D8yuGs1SKig",
+    "title": "Apa malah tim yang udah gajian terus order kopi? 😋 Absen kalian tim yang mana! 🙋‍♂️",
+    "views": 18000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=D8yuGs1SKig"
+   },
+   {
+    "id": "GOyIQqVkWOA",
+    "title": "POV: Growing Up in a Broken Home but Trying to Rise Above It #MyStory",
+    "views": 31000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GOyIQqVkWOA"
+   },
+   {
+    "id": "m-o-U99iouM",
+    "title": "\"anak broken home pasti susah!\" Emang iya? tonton gue sematin! #GuePunyaCerita #AmbisiDemiValidasi",
+    "views": 34000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=m-o-U99iouM"
+   },
+   {
+    "id": "xa0LQpgRXqg",
+    "title": "Being made viral by the entire class despite being the victim of slander?? #RealStoryAnimation #V...",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xa0LQpgRXqg"
+   },
+   {
+    "id": "zNkXu2Pbsns",
+    "title": "WENT VIRAL ACROSS THE WHOLE SCHOOL! Watch the full story at the link I pinned #Animation #Drama",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zNkXu2Pbsns"
+   },
+   {
+    "id": "wTPZ9OQVvYc",
+    "title": "Who is the DIVA?😏 Tonton fullnya di link gue sematin #AnimasiKisahNyata #NgelabrakPelakorMokondo",
+    "views": 27000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wTPZ9OQVvYc"
+   },
+   {
+    "id": "_h01UujLxLQ",
+    "title": "UDAH MOKONDO KETAWAN BERDUAAN DI KOS??! #Animasi #Drama #SkandalPercintaan #Kampus",
+    "views": 54000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_h01UujLxLQ"
+   },
+   {
+    "id": "julM4F8ZyfM",
+    "title": "relate gak? Tonton di link gue sematin! #GuePunyaCerita #sadstory #kisahinspiratif",
+    "views": 17000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=julM4F8ZyfM"
+   },
+   {
+    "id": "Ey3BKi4RQI4",
+    "title": "So Irritating #IndonesianTrueStoryAnimation #RomanceDramaScandal #TheOtherWoman My Story | SEASON 4",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ey3BKi4RQI4"
+   },
+   {
+    "id": "oHmW9wPmXgw",
+    "title": "Siapa GPC Holic juga?😋 Absen suka eps apa! #guepunyacerita #trend #animasi #bangKibo #seanoprymeme",
+    "views": 41000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=oHmW9wPmXgw"
+   },
+   {
+    "id": "UXAWtbDSnOc",
+    "title": "PELAKOR JANDA REBUT RUMAH IMPIANKU?? #GuePunyaCerita #Drama #Romance #Animasi",
+    "views": 15000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=UXAWtbDSnOc"
+   },
+   {
+    "id": "39gETQ1LO-Y",
+    "title": "Who else is annoyed at the person from yesterday’s story? #mystory #drama #boardingschool #friend...",
+    "views": 20000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=39gETQ1LO-Y"
+   },
+   {
+    "id": "1lSMvMX2YYs",
+    "title": "DIRACUNIN IBU SENDIRI?! #GuePunyaCerita #Drama #Keluarga #Bully",
+    "views": 17000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1lSMvMX2YYs"
+   },
+   {
+    "id": "TFmL-AeyNdA",
+    "title": "DID YOU DO ALL THAT IN THE MATTRESS WITHOUT ME KNOWING?! #FriendsInTheBlanket #IHaveAStory",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TFmL-AeyNdA"
+   },
+   {
+    "id": "d9oZBBWKays",
+    "title": "Lo berani coba? Mending tonton dulu deh😏 #KayadariGunungKawi #Karma #Pesugihan #GuePunyaCerita",
+    "views": 47000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=d9oZBBWKays"
+   },
+   {
+    "id": "4CxnBWOq7-8",
+    "title": "Kalo Part 1 capai 500k Views dan Likes 20K bakal gue Up Part 2 secepatnya! 😆🔥 #GuePunyaCerita",
+    "views": 18000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4CxnBWOq7-8"
+   },
+   {
+    "id": "yeszi4hmdEY",
+    "title": "WAS I THE ONLY ONE OUT OF THE LOOP THIS WHOLE TIME?!?! #Animation #Drama #Scandal #School #Friend...",
+    "views": 34000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yeszi4hmdEY"
+   },
+   {
+    "id": "WhxRguibAsk",
+    "title": "Berjuang demi skripsi bikin gila! share rintangan lo dong! #Animasi #Wisuda #CeritaMahasiswaTerbaik",
+    "views": 8200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WhxRguibAsk"
+   },
+   {
+    "id": "_iaqBBm68VM",
+    "title": "STRESSED ABOUT MY THESIS TITLE, BUT THEN SOMETHING UNEXPECTED HAPPENED #Animation #Drama #College...",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_iaqBBm68VM"
+   },
+   {
+    "id": "2zYI5fxkqUU",
+    "title": "Pernah gak lo diisengin hantu? Share cerita lo dong di komen! 👇 #GuePunyaCerita #Horror #Mystery",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2zYI5fxkqUU"
+   },
+   {
+    "id": "mSurwuBOh34",
+    "title": "Sering bandingin pasangan sama orang lain? Hati-hati! #relationship #animasi #curhat #romance #toxic",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=mSurwuBOh34"
+   },
+   {
+    "id": "kb2ejd8u-HM",
+    "title": "Baddest b* emang pejuang rupiah yang tahan banting sih #GuePunyaCerita #adellaaintinla",
+    "views": 13000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kb2ejd8u-HM"
+   }
+  ],
+  "age_months": 86.9,
+  "outliers_2x": 6,
+  "outliers_3x": 1,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20190907",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Aura tales",
+  "channel_id": "UClYSN4MoB3DCdL3K4p_Skgg",
+  "handle": "@Auratales-k4e",
+  "url": "https://www.youtube.com/channel/UClYSN4MoB3DCdL3K4p_Skgg",
+  "videos_sampled": 31,
+  "median_views": 377,
+  "average_views": 670,
+  "cv": 1.02,
+  "max_views": 2500,
+  "subscribers": 273,
+  "reach_avg_views_per_sub": 2.46,
+  "reach_median_views_per_sub": 1.38,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.79,
+  "outliers": [
+   {
+    "id": "48BxkWEXjH0",
+    "title": "She KICKED Her Boyfriend Out Over a DREAM! 😂💀  #shorts #trending #funny #youtubeshorts",
+    "views": 2200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=48BxkWEXjH0",
+    "neighbour_ratio": 6.85
+   },
+   {
+    "id": "IYc3KAkR2Fo",
+    "title": "I Brought My New Boyfriend… Mom Brought My EX! 😂😱 #shorts #trending #youtubeshorts #funny",
+    "views": 1800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=IYc3KAkR2Fo",
+    "neighbour_ratio": 6.5
+   },
+   {
+    "id": "8u28ChXN16k",
+    "title": "She Insulted His Mom… Then Discovered Her MILLIONAIRE Secret! 😱 #shorts #funny #trending",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8u28ChXN16k",
+    "neighbour_ratio": 4.87
+   },
+   {
+    "id": "DQC6UF35VaQ",
+    "title": "She Stole Her Sister’s Husband… Then Lost EVERYTHING! 💔😱 #shorts #familydrama #betrayal #trending",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DQC6UF35VaQ",
+    "neighbour_ratio": 4.13
+   },
+   {
+    "id": "VfZCuT2ZS7k",
+    "title": "Two Girls Claimed to Be His Girlfriend..😱😂His Mom Made It WORSE!Funny Story #shorts #funny #trending",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VfZCuT2ZS7k",
+    "neighbour_ratio": 3.72
+   },
+   {
+    "id": "SMnccgOvyY0",
+    "title": "She Was Ashamed of Her Mom… Until the Lawyer Arrived! 😱 #shorts #plotttwist #trending #family",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=SMnccgOvyY0",
+    "neighbour_ratio": 3.44
+   },
+   {
+    "id": "-DFKg8NmPRA",
+    "title": "She Slapped Her Boyfriend's Secret Love..Then Discovered the SHOCKING Truth!😱 #shorts #trending",
+    "views": 672,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-DFKg8NmPRA",
+    "neighbour_ratio": 3.16
+   },
+   {
+    "id": "2ByrFkKANAA",
+    "title": "My Own Sister Stole My Ring 💍😱 | FINAL PART | Aura Tales #shorts #youtubeshorts #familydrama",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2ByrFkKANAA",
+    "neighbour_ratio": 3.15
+   }
+  ],
+  "videos": [
+   {
+    "id": "yjg6IZd0_qk",
+    "title": "Mom Invited My EX to My Birthday Party! 😂💀 | Funny Family Drama #shorts #trending #youtubeshorts",
+    "views": 28,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yjg6IZd0_qk"
+   },
+   {
+    "id": "EdCoqwCoI-E",
+    "title": "She KICKED Him Out for SNORING! 😂💀 #shorts #trending #youtubeshorts #funny",
+    "views": 2500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=EdCoqwCoI-E"
+   },
+   {
+    "id": "xjvYGiINVXs",
+    "title": "She Said WHO?! 😱 Girlfriend Catches Her Boyfriend Talking in His Sleep! 😂 #shorts #trending #youtube",
+    "views": 570,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xjvYGiINVXs"
+   },
+   {
+    "id": "NJ-luP7eHJw",
+    "title": "His Mom EXPOSED His GOLD DIGGER Girlfriend! 😱😂 | African Couple Comedy #shorts #trending #youtube",
+    "views": 211,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=NJ-luP7eHJw"
+   },
+   {
+    "id": "OVmYBkqj61M",
+    "title": "She Dumped Her BROKE Boyfriend… Then Found Out He's a MILLIONAIRE!😱💰 #shorts #trending #youtubeshort",
+    "views": 508,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OVmYBkqj61M"
+   },
+   {
+    "id": "48BxkWEXjH0",
+    "title": "She KICKED Her Boyfriend Out Over a DREAM! 😂💀  #shorts #trending #funny #youtubeshorts",
+    "views": 2200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=48BxkWEXjH0"
+   },
+   {
+    "id": "jYaiu8hTzYA",
+    "title": "She Ate the ENTIRE Family Dinner! 😂 Her Boyfriend's Mom LOST IT! #shorts #trending #funny #food",
+    "views": 377,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jYaiu8hTzYA"
+   },
+   {
+    "id": "sWb5anGuKig",
+    "title": "His Girlfriend Is JEALOUS OF EVERY GIRL… EVEN CARTOONS! 😂 #shorts #trending #funny #viral",
+    "views": 32,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sWb5anGuKig"
+   },
+   {
+    "id": "w77470xGrJI",
+    "title": "His Girlfriend Made Him Choose Between Her and His PS5! 😂🎮 #shorts #trending #funny #youtube",
+    "views": 321,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=w77470xGrJI"
+   },
+   {
+    "id": "OpgYe36fXsQ",
+    "title": "My Boyfriend's Mom Was Secretly Dating My Dad?! 😂😱 | Funny Family Drama #shorts #trending #youtube",
+    "views": 52,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OpgYe36fXsQ"
+   },
+   {
+    "id": "8u28ChXN16k",
+    "title": "She Insulted His Mom… Then Discovered Her MILLIONAIRE Secret! 😱 #shorts #funny #trending",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8u28ChXN16k"
+   },
+   {
+    "id": "VfZCuT2ZS7k",
+    "title": "Two Girls Claimed to Be His Girlfriend..😱😂His Mom Made It WORSE!Funny Story #shorts #funny #trending",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VfZCuT2ZS7k"
+   },
+   {
+    "id": "XuTXEEV49UQ",
+    "title": "He Pretended to Be a MILLIONAIRE… Then His MOM Exposed Him! 😂💀 #shorts #trending #youtube #funny",
+    "views": 571,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XuTXEEV49UQ"
+   },
+   {
+    "id": "HpaPMqY4uMs",
+    "title": "Grandma Exposed EVERYONE'S Secrets! 😂😭 | Funniest Family Comedy #trending #viral #funny #shorts",
+    "views": 307,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HpaPMqY4uMs"
+   },
+   {
+    "id": "IYc3KAkR2Fo",
+    "title": "I Brought My New Boyfriend… Mom Brought My EX! 😂😱 #shorts #trending #youtubeshorts #funny",
+    "views": 1800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=IYc3KAkR2Fo"
+   },
+   {
+    "id": "oK3GhDRsk5g",
+    "title": "His Wife Exposed His Biggest Lie… His Girlfriend Walked Away! 😱 | Part 2 #shorts #trending #twist",
+    "views": 129,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=oK3GhDRsk5g"
+   },
+   {
+    "id": "-DFKg8NmPRA",
+    "title": "She Slapped Her Boyfriend's Secret Love..Then Discovered the SHOCKING Truth!😱 #shorts #trending",
+    "views": 672,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-DFKg8NmPRA"
+   },
+   {
+    "id": "vi0gOKyROBE",
+    "title": "Her Boyfriend Gifted Her a Necklace… Then His Wife Appeared! 😱 | Part 1 #shorts #trending #betrayal",
+    "views": 178,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vi0gOKyROBE"
+   },
+   {
+    "id": "tfVMqHrLFTs",
+    "title": "She Rejected Him… Now He's Marrying Her Best Friend! 😱💍 | Part 2 #shorts #trending #betraya #drama",
+    "views": 247,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tfVMqHrLFTs"
+   },
+   {
+    "id": "5Pn-hL2RQL8",
+    "title": "She Rejected Him for Being Poor… Then Her Best Friend Shocked Her! 💔 | Part 1 #shorts #emotiional",
+    "views": 29,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5Pn-hL2RQL8"
+   },
+   {
+    "id": "1ufnojjHb30",
+    "title": "She Was Ashamed of Her Poor Father… Until She Learned What He Sold for Her 💔 #shorts #emotional",
+    "views": 166,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1ufnojjHb30"
+   },
+   {
+    "id": "vHZU0q1eeW8",
+    "title": "She Humiliated the Poor Girl at Her Wedding… Then Regretted It! 😱 #shorts #revenge #betrayal #trend",
+    "views": 168,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vHZU0q1eeW8"
+   },
+   {
+    "id": "-mwMG5nyPyE",
+    "title": "She Was Framed for Stealing… But CCTV Exposed EVERYTHING! 😱 #shorts #justice #mystery",
+    "views": 46,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-mwMG5nyPyE"
+   },
+   {
+    "id": "gedmsccpGC4",
+    "title": "He Humiliated a Waitress… Then Discovered She Owned the Hotel! 😱🔥#short #mystery #PlotTwist",
+    "views": 413,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gedmsccpGC4"
+   },
+   {
+    "id": "DQC6UF35VaQ",
+    "title": "She Stole Her Sister’s Husband… Then Lost EVERYTHING! 💔😱 #shorts #familydrama #betrayal #trending",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DQC6UF35VaQ"
+   },
+   {
+    "id": "SMnccgOvyY0",
+    "title": "She Was Ashamed of Her Mom… Until the Lawyer Arrived! 😱 #shorts #plotttwist #trending #family",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=SMnccgOvyY0"
+   },
+   {
+    "id": "2ByrFkKANAA",
+    "title": "My Own Sister Stole My Ring 💍😱 | FINAL PART | Aura Tales #shorts #youtubeshorts #familydrama",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2ByrFkKANAA"
+   },
+   {
+    "id": "ACLukoxJ9Xk",
+    "title": "My Fiancé Stole My Mother’s Letter😱… Then My Sister Revealed a Dark Secret | Part 2 #shorts#trending",
+    "views": 1200,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ACLukoxJ9Xk"
+   },
+   {
+    "id": "Fqw7Id6bYiQ",
+    "title": "My Own Sister Stole My Fiancé! 💔😱 | Part 1 #shorts#youtubeshorts#familydrama",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Fqw7Id6bYiQ"
+   },
+   {
+    "id": "HLw0j3zr-CQ",
+    "title": "His Mother Went Hungry So He Could Succeed 💔❤️ #shorts#trending#emotional",
+    "views": 58,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HLw0j3zr-CQ"
+   },
+   {
+    "id": "BWYnElsREbk",
+    "title": "He Was Ashamed of His Mom… Until He Discovered Her Secret 💔 #Shorts#emotionalstory",
+    "views": 114,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BWYnElsREbk"
+   }
+  ],
+  "age_months": 1.5,
+  "outliers_2x": 8,
+  "outliers_3x": 8,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": false,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20261016",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Gelo Stories",
+  "channel_id": "UCUayw3SkGYlGK_XosKVbtZg",
+  "handle": "@GeloStories98",
+  "url": "https://www.youtube.com/channel/UCUayw3SkGYlGK_XosKVbtZg",
+  "videos_sampled": 60,
+  "median_views": 42500,
+  "average_views": 86011,
+  "cv": 1.24,
+  "max_views": 521000,
+  "subscribers": 784000,
+  "reach_avg_views_per_sub": 0.11,
+  "reach_median_views_per_sub": 0.05,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.51,
+  "outliers": [
+   {
+    "id": "RGmsUcCLV3c",
+    "title": "Your House Is What You Hate Most!",
+    "views": 521000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RGmsUcCLV3c",
+    "neighbour_ratio": 15.79
+   },
+   {
+    "id": "J3rxCJoolUA",
+    "title": "IN THIS TOWN, THE FLOOR NEVER STOPS MOVING!!!",
+    "views": 457000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=J3rxCJoolUA",
+    "neighbour_ratio": 12.03
+   },
+   {
+    "id": "iBydzmxMn3E",
+    "title": "IF YOUR PET DIES, DON T BURY IT IN THE WOODS!!!",
+    "views": 353000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iBydzmxMn3E",
+    "neighbour_ratio": 9.05
+   },
+   {
+    "id": "1Fp4anqSLhI",
+    "title": "IF YOUR BABY BROTHER SAYS THAT S NOT MOM, BELIEVE HIM!!!",
+    "views": 349000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1Fp4anqSLhI",
+    "neighbour_ratio": 8.12
+   },
+   {
+    "id": "sjjvM8YA7qs",
+    "title": "IF YOUR GRANDMA DIES, DO NOT COOK HER RECIPE!!!",
+    "views": 182000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sjjvM8YA7qs",
+    "neighbour_ratio": 6.07
+   },
+   {
+    "id": "pEDuL25B4vQ",
+    "title": "Become A Tree!",
+    "views": 211000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pEDuL25B4vQ",
+    "neighbour_ratio": 5.28
+   },
+   {
+    "id": "eQEG6JOXN28",
+    "title": "IF YOU SNEAK OUT AT NIGHT, YOU COME BACK WITH A DIFFERENT FACE!!!",
+    "views": 322000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=eQEG6JOXN28",
+    "neighbour_ratio": 4.54
+   },
+   {
+    "id": "fp1jKR0TUWA",
+    "title": "NOBODY CAN HAVE SIBLINGS!!!",
+    "views": 151000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fp1jKR0TUWA",
+    "neighbour_ratio": 3.73
+   },
+   {
+    "id": "A1R8WmmMeWo",
+    "title": "In This Town, Everyone Is the Same… Except Me!!!",
+    "views": 105000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=A1R8WmmMeWo",
+    "neighbour_ratio": 3.18
+   },
+   {
+    "id": "92eqecWp4Zw",
+    "title": "BOOGERS ARE MADE OF GOLD!!!",
+    "views": 117000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=92eqecWp4Zw",
+    "neighbour_ratio": 3.04
+   },
+   {
+    "id": "o0si0ADrbag",
+    "title": "IF YOU GO A YEAR WITHOUT A GIRLFRIEND, YOU TURN INTO A STATUE!!!",
+    "views": 81000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=o0si0ADrbag",
+    "neighbour_ratio": 2.79
+   },
+   {
+    "id": "P9m9ivugZ60",
+    "title": "In This Town, Everyone Hunts Me… They Think I m the Monster!!!",
+    "views": 115000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=P9m9ivugZ60",
+    "neighbour_ratio": 2.71
+   },
+   {
+    "id": "vQEzDN46bAo",
+    "title": "If Your Mom Says Your Full Name, Do Not Answer!!!",
+    "views": 127000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vQEzDN46bAo",
+    "neighbour_ratio": 2.35
+   },
+   {
+    "id": "Y0jti5OKLHw",
+    "title": "In This Town They Hunt the New Guy… and the New Guy Is Me!!!",
+    "views": 125000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y0jti5OKLHw",
+    "neighbour_ratio": 2.31
+   },
+   {
+    "id": "G3sfDIE4bdQ",
+    "title": "IF YOU CRY AT A FUNERAL, THE DEAD FOLLOW YOU HOME!!!",
+    "views": 86000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=G3sfDIE4bdQ",
+    "neighbour_ratio": 2.15
+   },
+   {
+    "id": "V09F66Yvobk",
+    "title": "NOBODY HERE HAS A BELLY BUTTON!!!",
+    "views": 84000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=V09F66Yvobk",
+    "neighbour_ratio": 2.07
+   }
+  ],
+  "videos": [
+   {
+    "id": "du2UXK84aVk",
+    "title": "In This World, You´re Born Knowing Your Last Words!!!",
+    "views": 979,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=du2UXK84aVk"
+   },
+   {
+    "id": "FEynuRexCx0",
+    "title": "In This Town, the Forest Moves One Step Closer Every Night!!!",
+    "views": 1000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FEynuRexCx0"
+   },
+   {
+    "id": "oBSEz9-em5E",
+    "title": "In Every Basement, Someone Is Hiding!!!",
+    "views": 3700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=oBSEz9-em5E"
+   },
+   {
+    "id": "vYo0LeBsg84",
+    "title": "Half the World Is in Color and Half in Black and White!!!",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vYo0LeBsg84"
+   },
+   {
+    "id": "lmhgALe9U_k",
+    "title": "Every Hour, You Have to Duck!!!",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lmhgALe9U_k"
+   },
+   {
+    "id": "zY0Vwxhc1Gg",
+    "title": "We Live Inside a Giant Spinning Top!!!",
+    "views": 34000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zY0Vwxhc1Gg"
+   },
+   {
+    "id": "WkTLO-vgP7M",
+    "title": "We Live on a Giant Ferris Wheel!!!",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WkTLO-vgP7M"
+   },
+   {
+    "id": "TCLpZc5j3F8",
+    "title": "The Kingdom of Truth and the Kingdom of Lies!!!",
+    "views": 51000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TCLpZc5j3F8"
+   },
+   {
+    "id": "A1R8WmmMeWo",
+    "title": "In This Town, Everyone Is the Same… Except Me!!!",
+    "views": 105000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=A1R8WmmMeWo"
+   },
+   {
+    "id": "P9m9ivugZ60",
+    "title": "In This Town, Everyone Hunts Me… They Think I m the Monster!!!",
+    "views": 115000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=P9m9ivugZ60"
+   },
+   {
+    "id": "skzKP5oMvtE",
+    "title": "If You Like Someone, Their Name Appears on Your Arm!!!",
+    "views": 29000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=skzKP5oMvtE"
+   },
+   {
+    "id": "_gVvlrypBf4",
+    "title": "If Nobody Wishes You Happy Birthday, You Disappear!!!",
+    "views": 26000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_gVvlrypBf4"
+   },
+   {
+    "id": "TT0RlbGIboc",
+    "title": "If Someone Breaks Your Heart, You Turn to Glass!!!",
+    "views": 61000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TT0RlbGIboc"
+   },
+   {
+    "id": "BwPsTpKUVmY",
+    "title": "If You Cry in Secret, You Get a White Streak!!!",
+    "views": 55000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BwPsTpKUVmY"
+   },
+   {
+    "id": "fArDkU7ffc8",
+    "title": "Half the Town Is Dogs and Half Is Cats!!!",
+    "views": 68000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fArDkU7ffc8"
+   },
+   {
+    "id": "Y0jti5OKLHw",
+    "title": "In This Town They Hunt the New Guy… and the New Guy Is Me!!!",
+    "views": 125000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y0jti5OKLHw"
+   },
+   {
+    "id": "vQEzDN46bAo",
+    "title": "If Your Mom Says Your Full Name, Do Not Answer!!!",
+    "views": 127000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vQEzDN46bAo"
+   },
+   {
+    "id": "tDznuZgquDk",
+    "title": "If Your Dog Buries Something in the Yard, Do Not Dig It Up!!!",
+    "views": 53000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tDznuZgquDk"
+   },
+   {
+    "id": "-ycv-jPU_2A",
+    "title": "THE MAILMAN BRINGS LETTERS FROM THE FUTURE!!!",
+    "views": 28000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-ycv-jPU_2A"
+   },
+   {
+    "id": "gfpml6Kj-u0",
+    "title": "IN THIS WORLD, YOU CAN BLOCK ANYONE!!!",
+    "views": 44000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gfpml6Kj-u0"
+   },
+   {
+    "id": "J3rxCJoolUA",
+    "title": "IN THIS TOWN, THE FLOOR NEVER STOPS MOVING!!!",
+    "views": 457000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=J3rxCJoolUA"
+   },
+   {
+    "id": "xgNGMS6JZW4",
+    "title": "IN THIS TOWN, EVERY STREET IS A SEASON!!!",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xgNGMS6JZW4"
+   },
+   {
+    "id": "sjjvM8YA7qs",
+    "title": "IF YOUR GRANDMA DIES, DO NOT COOK HER RECIPE!!!",
+    "views": 182000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sjjvM8YA7qs"
+   },
+   {
+    "id": "VXiNWfLUI3E",
+    "title": "IF YOUR BED IS WARM WHEN YOU LIE DOWN, DO NOT LIE DOWN!!!",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VXiNWfLUI3E"
+   },
+   {
+    "id": "zBeFwtL_N7w",
+    "title": "IF YOU LOVE SOMEONE AND NEVER TELL THEM, YOU STOP AGING!!!",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zBeFwtL_N7w"
+   },
+   {
+    "id": "i8w-umAMTmE",
+    "title": "AT BIRTH, YOUR MOM DECIDES HOW MUCH YOU ARE WORTH!!!",
+    "views": 26000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=i8w-umAMTmE"
+   },
+   {
+    "id": "o0si0ADrbag",
+    "title": "IF YOU GO A YEAR WITHOUT A GIRLFRIEND, YOU TURN INTO A STATUE!!!",
+    "views": 81000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=o0si0ADrbag"
+   },
+   {
+    "id": "kJe6Wq3K9rQ",
+    "title": "Don’t Follow The Shadows!",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kJe6Wq3K9rQ"
+   },
+   {
+    "id": "CgXgh6q8_dg",
+    "title": "Your Saver Is Your Owner",
+    "views": 13000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CgXgh6q8_dg"
+   },
+   {
+    "id": "RGmsUcCLV3c",
+    "title": "Your House Is What You Hate Most!",
+    "views": 521000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RGmsUcCLV3c"
+   },
+   {
+    "id": "_KlXmNR1v-8",
+    "title": "Every Room Is A Year!",
+    "views": 64000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_KlXmNR1v-8"
+   },
+   {
+    "id": "0GZwqRgsvas",
+    "title": "Don’t Sleep",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0GZwqRgsvas"
+   },
+   {
+    "id": "VmOFloob4z0",
+    "title": "Jump Every 9 Seconds!",
+    "views": 57000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VmOFloob4z0"
+   },
+   {
+    "id": "pEDuL25B4vQ",
+    "title": "Become A Tree!",
+    "views": 211000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pEDuL25B4vQ"
+   },
+   {
+    "id": "jPW3c7I3I5Y",
+    "title": "NEVER LET GO OF THE ROPE!!!",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jPW3c7I3I5Y"
+   },
+   {
+    "id": "qWOo6xnH1bM",
+    "title": "IF YOUR SISTER ASKS YOU TO COVER FOR HER, SAY NO!!!",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qWOo6xnH1bM"
+   },
+   {
+    "id": "G3sfDIE4bdQ",
+    "title": "IF YOU CRY AT A FUNERAL, THE DEAD FOLLOW YOU HOME!!!",
+    "views": 86000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=G3sfDIE4bdQ"
+   },
+   {
+    "id": "V2h9ZTTX6nc",
+    "title": "EVERY TIME YOU HELP SOMEONE, YOU LEVEL UP!!!",
+    "views": 44000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=V2h9ZTTX6nc"
+   },
+   {
+    "id": "zZORUcddtlM",
+    "title": "EVERY FOOD I TRY GIVES ME A POWER!!!",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zZORUcddtlM"
+   },
+   {
+    "id": "92eqecWp4Zw",
+    "title": "BOOGERS ARE MADE OF GOLD!!!",
+    "views": 117000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=92eqecWp4Zw"
+   },
+   {
+    "id": "V09F66Yvobk",
+    "title": "NOBODY HERE HAS A BELLY BUTTON!!!",
+    "views": 84000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=V09F66Yvobk"
+   },
+   {
+    "id": "yvOcK4xA-Oo",
+    "title": "NOBODY CAN STOP SWIMMING!!!",
+    "views": 34000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yvOcK4xA-Oo"
+   },
+   {
+    "id": "fp1jKR0TUWA",
+    "title": "NOBODY CAN HAVE SIBLINGS!!!",
+    "views": 151000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fp1jKR0TUWA"
+   },
+   {
+    "id": "yLjXSNaeddw",
+    "title": "NEVER CUT YOUR THREAD!!!",
+    "views": 41000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yLjXSNaeddw"
+   },
+   {
+    "id": "bMBA4EQPaiw",
+    "title": "IN THIS TOWN, WE LIVE ON TOP OF A GIANT SNAIL!!!",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bMBA4EQPaiw"
+   },
+   {
+    "id": "dk2RdfvwJzE",
+    "title": "IF YOU TELL ON SOMEONE, YOU GET THEIR HOUSE!!!",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dk2RdfvwJzE"
+   },
+   {
+    "id": "-t74I4ayEFo",
+    "title": "IF YOU MAKE FUN OF SOMEONE, IT HAPPENS TO YOU!!!",
+    "views": 34000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-t74I4ayEFo"
+   },
+   {
+    "id": "GH3rsuXuJJc",
+    "title": "EVERY HIT MAKES ME IMMUNE!!!",
+    "views": 48000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GH3rsuXuJJc"
+   },
+   {
+    "id": "tbWxokkPmGU",
+    "title": "YOUR ARROW POINTS TO YOUR BEST FRIEND!!!",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tbWxokkPmGU"
+   },
+   {
+    "id": "4770ddjcR3M",
+    "title": "NOBODY SITS IN THE LAST DESK!!!",
+    "views": 38000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4770ddjcR3M"
+   },
+   {
+    "id": "iBydzmxMn3E",
+    "title": "IF YOUR PET DIES, DON T BURY IT IN THE WOODS!!!",
+    "views": 353000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iBydzmxMn3E"
+   },
+   {
+    "id": "1Fp4anqSLhI",
+    "title": "IF YOUR BABY BROTHER SAYS THAT S NOT MOM, BELIEVE HIM!!!",
+    "views": 349000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1Fp4anqSLhI"
+   },
+   {
+    "id": "8d-H2oHpUEM",
+    "title": "IF SOMEONE WHISTLES AT YOU AT NIGHT, DON T WHISTLE BACK!!!",
+    "views": 38000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8d-H2oHpUEM"
+   },
+   {
+    "id": "18TSA23__Ec",
+    "title": "IF A GIFT SHOWS UP AT YOUR DOOR, DON T OPEN IT!!!",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=18TSA23__Ec"
+   },
+   {
+    "id": "y2lzrXm2YMk",
+    "title": "EVERY HOUSE HAS A SUPERPOWER!!!",
+    "views": 124000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=y2lzrXm2YMk"
+   },
+   {
+    "id": "okmwwrygGVE",
+    "title": "EVERY HOUSE HAS A NIGHT FAMILY!!!",
+    "views": 96000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=okmwwrygGVE"
+   },
+   {
+    "id": "5SxJt-x6H_4",
+    "title": "IF YOU OWE, YOU WEAR A CHAIN!!!",
+    "views": 71000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5SxJt-x6H_4"
+   },
+   {
+    "id": "eQEG6JOXN28",
+    "title": "IF YOU SNEAK OUT AT NIGHT, YOU COME BACK WITH A DIFFERENT FACE!!!",
+    "views": 322000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=eQEG6JOXN28"
+   },
+   {
+    "id": "ew_tB2sGQpQ",
+    "title": "NOBODY HAS A HEART!!!",
+    "views": 135000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ew_tB2sGQpQ"
+   },
+   {
+    "id": "GxsZ2AcnaBw",
+    "title": "ONE NIGHT A YEAR, THE DEAD COME BACK FOR DINNER!!!",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GxsZ2AcnaBw"
+   }
+  ],
+  "age_months": 0.8,
+  "outliers_2x": 16,
+  "outliers_3x": 10,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20261105",
+  "total_long_videos": null
+ }
+]

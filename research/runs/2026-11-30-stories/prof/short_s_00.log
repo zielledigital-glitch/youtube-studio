@@ -1,0 +1,44 @@
+  yt-dlp failed on https://www.youtube.com/channel/UC-ndYpmLqD0H5Iz9PMYokyg/shorts: ERROR: [youtube:tab] UC-ndYpmLqD0H5Iz9PMYokyg: This channel does not have a shorts tab
+  could not read UC-ndYpmLqD0H5Iz9PMYokyg
+
+  Survive History  @survivehistory  (yt-dlp public channel page (shorts tab))
+    subs     416000  median     121000  reach 1.1  cv 1.89  momentum 0.69
+    age None mo  first None  newest None  long videos 60  >=8min share None
+    outliers 2x: 20  3x: 15  small & growing: False
+      27.51x   3,700,000  British Redcoats Weren't Dressed For the American Frontier
+      23.88x   1,600,000  German Razor Wire in WW1 Was Nasty Stuff
+      17.65x     918,000  You Wouldn't Want to be Wounded in an Ancient Greek Hoplite 
+
+  Grim Ledger  @grimledgerfilms  (yt-dlp public channel page (shorts tab))
+    subs       2920  median       1200  reach 0.37  cv 0.28  momentum 0.95
+    age None mo  first None  newest None  long videos 41  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+  yt-dlp failed on https://www.youtube.com/channel/UC10wjSicTht1rum3NF0H9WA/shorts: ERROR: [youtube:tab] UC10wjSicTht1rum3NF0H9WA: This channel does not have a shorts tab
+  could not read UC10wjSicTht1rum3NF0H9WA
+
+  StickBait  @StickbaitTV  (yt-dlp public channel page (shorts tab))
+    subs       9620  median      38000  reach 3.95  cv 0.0  momentum None
+    age None mo  first None  newest None  long videos 1  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: True
+  yt-dlp failed on https://www.youtube.com/channel/UC2NRf0-PH8IiMq5uA5FHJnA/shorts: ERROR: [youtube:tab] UC2NRf0-PH8IiMq5uA5FHJnA: This channel does not have a shorts tab
+  could not read UC2NRf0-PH8IiMq5uA5FHJnA
+
+  Thriller Teller  @thrillerteller  (yt-dlp public channel page (shorts tab))
+    subs     408000  median       5100  reach 0.01  cv 0.0  momentum None
+    age None mo  first None  newest None  long videos 1  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  POVThruTime  @POVThruTime  (yt-dlp public channel page (shorts tab))
+    subs       1620  median        571  reach 0.35  cv 0.92  momentum None
+    age None mo  first None  newest None  long videos 2  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+  yt-dlp failed on https://www.youtube.com/channel/UC5-QA1F8Ar95bWwjMJWJpqw/shorts: ERROR: [youtube:tab] UC5-QA1F8Ar95bWwjMJWJpqw: This channel does not have a shorts tab
+  could not read UC5-QA1F8Ar95bWwjMJWJpqw
+  yt-dlp failed on https://www.youtube.com/channel/UC714PX-D_8k8UuN2q7fVU1Q/shorts: ERROR: [youtube:tab] UC714PX-D_8k8UuN2q7fVU1Q: This channel does not have a shorts tab
+  could not read UC714PX-D_8k8UuN2q7fVU1Q
+  yt-dlp failed on https://www.youtube.com/channel/UC8tUCr95Xao79PrLFTZydNA/shorts: ERROR: [youtube:tab] UC8tUCr95Xao79PrLFTZydNA: This channel does not have a shorts tab
+  could not read UC8tUCr95Xao79PrLFTZydNA
+  yt-dlp failed on https://www.youtube.com/channel/UCAK60HDfAWOdFLiF2jFkSwg/shorts: ERROR: [youtube:tab] UCAK60HDfAWOdFLiF2jFkSwg: This channel does not have a shorts tab
+  could not read UCAK60HDfAWOdFLiF2jFkSwg
+
+  5 profiles -> prof/short_s_00.json

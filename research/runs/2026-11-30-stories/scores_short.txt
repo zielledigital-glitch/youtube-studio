@@ -1,0 +1,69 @@
+
+  MYST [short]  [MYST]
+    VERDICT PROMISING  opportunity 60 🟡  - signal on several channels but a gate is not met: channels 6<8, small growing 1<2, demand 48<50
+      demand             48 🔴
+      breakout          100 🟢
+      openness           55 🟡
+      money_signal       32 🔴
+      production_ease    60 🟡
+    channels 6, median of medians 28000, 3x-outlier channels 6, small growing 1, 1M+ channels 2, fading 3, trend not checked
+    openness: TubeLab formula 55, median-reach 69 (lower one used)
+    excluded: Chase Liminal: reach 10.22 > 3x sample median, left out of Openness
+    excluded: Custki: reach 3.16 > 3x sample median, left out of Openness
+
+  HORROR [short]  [HORROR]
+    VERDICT CROWDED  opportunity 47 🔴  - openness 6, no small channel breaking in
+      demand             34 🔴
+      breakout          100 🟢
+      openness            6 🔴
+      money_signal       32 🔴
+      production_ease    60 🟡
+    channels 10, median of medians 10300, 3x-outlier channels 7, small growing 0, 1M+ channels 3, fading 0, trend flat
+    openness: TubeLab formula 6, median-reach 12 (lower one used)
+    excluded: Foxymations: reach 1.05 > 3x sample median, left out of Openness
+    excluded: MomentoCreepy: reach 1.96 > 3x sample median, left out of Openness
+
+  FORK [short]  [FORK]
+    VERDICT CROWDED  opportunity 42 🔴  - openness 12, no small channel breaking in
+      demand             16 🔴
+      breakout           75 🟢
+      openness           12 🔴
+      money_signal       54 🟡
+      production_ease    60 🟡
+    channels 5, median of medians 3000, 3x-outlier channels 5, small growing 0, 1M+ channels 0, fading 1, trend flat
+    openness: TubeLab formula 15, median-reach 12 (lower one used)
+    excluded: Survive History: reach 1.1 > 3x sample median, left out of Openness
+    excluded: K12: reach 1.43 > 3x sample median, left out of Openness
+
+  TWIST [short]  [TWIST]
+    VERDICT INSUFFICIENT DATA  opportunity 38 🔴  - only 3 on-topic channels profiled; need 5 to score, 8 to validate
+      demand             47 🔴
+      breakout           45 🔴
+      openness            3 🔴
+      money_signal       31 🔴
+      production_ease    80 🟢
+    channels 3, median of medians 26000, 3x-outlier channels 3, small growing 0, 1M+ channels 1, fading 0, trend not checked
+    openness: TubeLab formula 5, median-reach 3 (lower one used)
+
+  SHIFT [short]  [SHIFT]
+    VERDICT INSUFFICIENT DATA  opportunity 25 🔴  - only 2 on-topic channels profiled; need 5 to score, 8 to validate
+      demand              0 🔴
+      breakout           15 🔴
+      openness           19 🔴
+      money_signal       59 🟡
+      production_ease    60 🟡
+    channels 2, median of medians 670, 3x-outlier channels 1, small growing 0, 1M+ channels 0, fading 0, trend flat
+    openness: TubeLab formula 20, median-reach 19 (lower one used)
+
+  HFY [short]  [HFY]
+    VERDICT INSUFFICIENT DATA  opportunity 24 🔴  - only 0 on-topic channels profiled; need 5 to score, 8 to validate
+      demand           None n/a
+      breakout            0 🔴
+      openness         None n/a
+      money_signal       25 🔴
+      production_ease    80 🟢
+    channels 0, median of medians None, 3x-outlier channels 0, small growing 0, 1M+ channels 0, fading 0, trend not checked
+    openness: TubeLab formula None, median-reach None (lower one used)
+
+  Bands: 🟢 71+  🟡 50-70  🔴 <50. Money is a visible-signal score, not revenue.
+

@@ -1,0 +1,2877 @@
+[
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Blue Ryai",
+  "channel_id": "UCf36nsZu2yQ-iDO8cv0GCoQ",
+  "handle": "@blueryai",
+  "url": "https://www.youtube.com/channel/UCf36nsZu2yQ-iDO8cv0GCoQ",
+  "videos_sampled": 60,
+  "median_views": 25000,
+  "average_views": 29443,
+  "cv": 0.55,
+  "max_views": 92000,
+  "subscribers": 563000,
+  "reach_avg_views_per_sub": 0.05,
+  "reach_median_views_per_sub": 0.04,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.81,
+  "outliers": [
+   {
+    "id": "86R5zgfB2W0",
+    "title": "This Has To Be AI..",
+    "views": 92000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=86R5zgfB2W0",
+    "neighbour_ratio": 3.35
+   },
+   {
+    "id": "JccGF5m4F2E",
+    "title": "I Found My Sister In Japan..",
+    "views": 67000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JccGF5m4F2E",
+    "neighbour_ratio": 2.63
+   },
+   {
+    "id": "379UWdaKYpM",
+    "title": "My Cameramans Getting Fired..",
+    "views": 68000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=379UWdaKYpM",
+    "neighbour_ratio": 2.52
+   },
+   {
+    "id": "Zwg8BuXCqu0",
+    "title": "I Got Roasted By A Robot..",
+    "views": 57000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Zwg8BuXCqu0",
+    "neighbour_ratio": 2.24
+   },
+   {
+    "id": "CRkZFalnq1I",
+    "title": "I Hosted A Roblox Talent Show..",
+    "views": 54000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CRkZFalnq1I",
+    "neighbour_ratio": 2.16
+   },
+   {
+    "id": "ZRswXBJ6I8M",
+    "title": "This A Real Talent..",
+    "views": 37000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZRswXBJ6I8M",
+    "neighbour_ratio": 2.11
+   },
+   {
+    "id": "DuMsty3Be2E",
+    "title": "GO HOME 🤣🤣",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DuMsty3Be2E",
+    "neighbour_ratio": 2.0
+   }
+  ],
+  "videos": [
+   {
+    "id": "e9ammd-snsQ",
+    "title": "When you think you’re the MC",
+    "views": 71000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=e9ammd-snsQ"
+   },
+   {
+    "id": "vzU_bDM7P0w",
+    "title": "Liminal Space Story Mode COOKED ME",
+    "views": 52000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vzU_bDM7P0w"
+   },
+   {
+    "id": "oSssl4DhK9I",
+    "title": "AI Is Getting Too Advanced",
+    "views": 29000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=oSssl4DhK9I"
+   },
+   {
+    "id": "uUvmzHRKvWg",
+    "title": "WTF Going On In The Ivory Coast..",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uUvmzHRKvWg"
+   },
+   {
+    "id": "r8q4YipKWwE",
+    "title": "NOT MY COMMUNITY..",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=r8q4YipKWwE"
+   },
+   {
+    "id": "T3kDRzMW2SI",
+    "title": "My Community Hates Me..",
+    "views": 20000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=T3kDRzMW2SI"
+   },
+   {
+    "id": "b966pLKiqMg",
+    "title": "I AM NOT PULLING UP..",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=b966pLKiqMg"
+   },
+   {
+    "id": "KIfGaJv6s-M",
+    "title": "IT WAS A VIRUS..",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KIfGaJv6s-M"
+   },
+   {
+    "id": "0kjdPE7gbIU",
+    "title": "Exposing Zex..",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0kjdPE7gbIU"
+   },
+   {
+    "id": "nNtMH2TzeR0",
+    "title": "Why Did He Do That.. 😂😂",
+    "views": 17000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nNtMH2TzeR0"
+   },
+   {
+    "id": "TL8ByxUpuME",
+    "title": "The Truth About Teachers..",
+    "views": 18000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TL8ByxUpuME"
+   },
+   {
+    "id": "hc9I_V394BQ",
+    "title": "I Asked My Viewer For Their Darkest Confessions..",
+    "views": 11000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=hc9I_V394BQ"
+   },
+   {
+    "id": "ZRswXBJ6I8M",
+    "title": "This A Real Talent..",
+    "views": 37000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZRswXBJ6I8M"
+   },
+   {
+    "id": "DuMsty3Be2E",
+    "title": "GO HOME 🤣🤣",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DuMsty3Be2E"
+   },
+   {
+    "id": "Zh0v1JgLHWQ",
+    "title": "They Got Me..",
+    "views": 8800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Zh0v1JgLHWQ"
+   },
+   {
+    "id": "379UWdaKYpM",
+    "title": "My Cameramans Getting Fired..",
+    "views": 68000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=379UWdaKYpM"
+   },
+   {
+    "id": "uyzPRDIAL3o",
+    "title": "I'm Never Taking IG Pics Again..",
+    "views": 15000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uyzPRDIAL3o"
+   },
+   {
+    "id": "4RHemhbJDvU",
+    "title": "Taking Brotherly Love Too Far.. 😂😂",
+    "views": 31000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4RHemhbJDvU"
+   },
+   {
+    "id": "PoF2mZVW5ts",
+    "title": "I Tried A Japanese Hot Dog..",
+    "views": 38000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PoF2mZVW5ts"
+   },
+   {
+    "id": "f62TyyttQWU",
+    "title": "I Messed Up..",
+    "views": 31000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=f62TyyttQWU"
+   },
+   {
+    "id": "zYPC70qLPwI",
+    "title": "I Gotta Read More Books..",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zYPC70qLPwI"
+   },
+   {
+    "id": "SB85SL2dIZ0",
+    "title": "I Tries Sea Urchin..",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=SB85SL2dIZ0"
+   },
+   {
+    "id": "vYTmLmz7z8U",
+    "title": "I'm Never Eating Ice Cream Again..",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vYTmLmz7z8U"
+   },
+   {
+    "id": "wzrPQRVqa-8",
+    "title": "VItaly Is Back..",
+    "views": 28000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wzrPQRVqa-8"
+   },
+   {
+    "id": "EcLIfnGdVFk",
+    "title": "We F***'ed Up In Japan..",
+    "views": 13000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=EcLIfnGdVFk"
+   },
+   {
+    "id": "ovFdCbSPm8Q",
+    "title": "My Take On Tokyo & Gooner Culture..",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ovFdCbSPm8Q"
+   },
+   {
+    "id": "ODXDo3SVoOU",
+    "title": "Ryai Tries Teaching Human Anatomy..",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ODXDo3SVoOU"
+   },
+   {
+    "id": "zVo5uq7KPzk",
+    "title": "Welcome To Japan..",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zVo5uq7KPzk"
+   },
+   {
+    "id": "h_7v3DeX_Js",
+    "title": "We Commited A Crime In Japan..",
+    "views": 24000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=h_7v3DeX_Js"
+   },
+   {
+    "id": "tb8GK1JvFn8",
+    "title": "The Truth About Japanese 711's",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tb8GK1JvFn8"
+   },
+   {
+    "id": "Zwg8BuXCqu0",
+    "title": "I Got Roasted By A Robot..",
+    "views": 57000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Zwg8BuXCqu0"
+   },
+   {
+    "id": "JccGF5m4F2E",
+    "title": "I Found My Sister In Japan..",
+    "views": 67000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JccGF5m4F2E"
+   },
+   {
+    "id": "loDTZo0I2fY",
+    "title": "Never Eating Japanese Food Again..",
+    "views": 26000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=loDTZo0I2fY"
+   },
+   {
+    "id": "m1QKqCGhlSs",
+    "title": "My Gaydar..",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=m1QKqCGhlSs"
+   },
+   {
+    "id": "86R5zgfB2W0",
+    "title": "This Has To Be AI..",
+    "views": 92000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=86R5zgfB2W0"
+   },
+   {
+    "id": "Bux_dKTfBto",
+    "title": "The Worst Fake Accent I've Ever Heard..",
+    "views": 16000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Bux_dKTfBto"
+   },
+   {
+    "id": "mCv_B47KywE",
+    "title": "Some Things Just Aren't Meant For Stream..",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=mCv_B47KywE"
+   },
+   {
+    "id": "PE4SuBChzP4",
+    "title": "Time To Stream On PurpleTv..",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PE4SuBChzP4"
+   },
+   {
+    "id": "8ABWRTO5cCA",
+    "title": "The Worst Haircut I've Seen So Far In 2026..",
+    "views": 13000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8ABWRTO5cCA"
+   },
+   {
+    "id": "Qu8f5PjVFzA",
+    "title": "My Viewer Sent The Worst Edit Ever..",
+    "views": 29000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Qu8f5PjVFzA"
+   },
+   {
+    "id": "0vmBj-fgGvQ",
+    "title": "People Like This Need To Be Locked Up..",
+    "views": 28000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0vmBj-fgGvQ"
+   },
+   {
+    "id": "9MzjsZwsfyU",
+    "title": "I Made A Big Mistake..",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9MzjsZwsfyU"
+   },
+   {
+    "id": "WcYaAHkgPUY",
+    "title": "IG Comments Are Still At It..",
+    "views": 29000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WcYaAHkgPUY"
+   },
+   {
+    "id": "84EG3smedjI",
+    "title": "The Feds Are Coming..",
+    "views": 24000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=84EG3smedjI"
+   },
+   {
+    "id": "3aFudjh95oU",
+    "title": "W Frank..",
+    "views": 20000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=3aFudjh95oU"
+   },
+   {
+    "id": "lYeiqgTdLV0",
+    "title": "I Got Hit By A Bus..",
+    "views": 21000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lYeiqgTdLV0"
+   },
+   {
+    "id": "v88gAFLg3AA",
+    "title": "The Only Way To Eat a Bannana..",
+    "views": 8800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=v88gAFLg3AA"
+   },
+   {
+    "id": "iDmjcSo7pEk",
+    "title": "Storytime With Ryai..",
+    "views": 18000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iDmjcSo7pEk"
+   },
+   {
+    "id": "BlDUPj-P8OU",
+    "title": "What's Wrong With Society..",
+    "views": 39000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BlDUPj-P8OU"
+   },
+   {
+    "id": "kj141Ja7e-c",
+    "title": "They Made It To 2026..",
+    "views": 37000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kj141Ja7e-c"
+   },
+   {
+    "id": "ta63nRqJ-3E",
+    "title": "I Ruined A Civilization..",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ta63nRqJ-3E"
+   },
+   {
+    "id": "pgM8hpIiK70",
+    "title": "God Forbid I Want To Save Money..",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pgM8hpIiK70"
+   },
+   {
+    "id": "GmLJs1kLPLg",
+    "title": "I Tried Becoming An Actor..",
+    "views": 16000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GmLJs1kLPLg"
+   },
+   {
+    "id": "n5HrDeRGevI",
+    "title": "I Hate IG Reels..",
+    "views": 42000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=n5HrDeRGevI"
+   },
+   {
+    "id": "4lCoXAVsRsA",
+    "title": "All That For A Soda..",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4lCoXAVsRsA"
+   },
+   {
+    "id": "CRkZFalnq1I",
+    "title": "I Hosted A Roblox Talent Show..",
+    "views": 54000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CRkZFalnq1I"
+   },
+   {
+    "id": "kyQ8q0FZcwY",
+    "title": "The Worst Would You Rather I've Ever Gotten..",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kyQ8q0FZcwY"
+   },
+   {
+    "id": "VbTuw0Lp304",
+    "title": "Bro Needs A New PC..😂😂",
+    "views": 33000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VbTuw0Lp304"
+   },
+   {
+    "id": "luUawnbEU1U",
+    "title": "DO NOT FREE HIM 😭😭",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=luUawnbEU1U"
+   },
+   {
+    "id": "o2iWGXCNJg8",
+    "title": "The Worst Way To Start 2026",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=o2iWGXCNJg8"
+   }
+  ],
+  "age_months": 65.5,
+  "outliers_2x": 7,
+  "outliers_3x": 1,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20210619",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Dr Bob",
+  "channel_id": "UCEm_0Cv-bdGNSDiG55QJ0Yw",
+  "handle": "@Dr_Bob",
+  "url": "https://www.youtube.com/channel/UCEm_0Cv-bdGNSDiG55QJ0Yw",
+  "videos_sampled": 60,
+  "median_views": 319000,
+  "average_views": 1464716,
+  "cv": 1.81,
+  "max_views": 12000000,
+  "subscribers": 1990000,
+  "reach_avg_views_per_sub": 0.74,
+  "reach_median_views_per_sub": 0.16,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.2,
+  "outliers": [
+   {
+    "id": "dLnldzO2oqs",
+    "title": "What Does SCP-056 Do Alone While in Containment?",
+    "views": 12000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dLnldzO2oqs",
+    "neighbour_ratio": 33.38
+   },
+   {
+    "id": "GZr-uyDustY",
+    "title": "SCP-001 The Prototype vs SCP-096 The Shy Guy",
+    "views": 8000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GZr-uyDustY",
+    "neighbour_ratio": 11.89
+   },
+   {
+    "id": "0CIgt5hdtLU",
+    "title": "SCP-1550 Militarized Pet Attacks",
+    "views": 12000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0CIgt5hdtLU",
+    "neighbour_ratio": 10.11
+   },
+   {
+    "id": "nmu9jpefhEc",
+    "title": "SCP-867 Meets a Lumberjack",
+    "views": 2400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nmu9jpefhEc",
+    "neighbour_ratio": 8.38
+   },
+   {
+    "id": "KcWphIWa-Ns",
+    "title": "SCP 150 The Kill Stealing Parasite",
+    "views": 4600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KcWphIWa-Ns",
+    "neighbour_ratio": 6.66
+   },
+   {
+    "id": "bVcGTXemcqw",
+    "title": "This is What SCP-007 Does While Alone in Containment",
+    "views": 1700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bVcGTXemcqw",
+    "neighbour_ratio": 5.44
+   },
+   {
+    "id": "n2K3alSdFx8",
+    "title": "SCP-5201 The Manananggal Feeds While You Sleep",
+    "views": 1400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=n2K3alSdFx8",
+    "neighbour_ratio": 4.11
+   },
+   {
+    "id": "Tdm3fEseY98",
+    "title": "SCP-096 RAMPAGE! - Dr Bob Calms Him Down",
+    "views": 1100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Tdm3fEseY98",
+    "neighbour_ratio": 3.46
+   },
+   {
+    "id": "mXIjmouKHRc",
+    "title": "SCP-015-IT The Boogeyman Still Feeds",
+    "views": 7300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=mXIjmouKHRc",
+    "neighbour_ratio": 2.86
+   },
+   {
+    "id": "y0n0qvesaMQ",
+    "title": "Shy Guy vs The Gate Guardian - SCP 096 and SCP 001 meet",
+    "views": 6700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=y0n0qvesaMQ",
+    "neighbour_ratio": 2.63
+   },
+   {
+    "id": "lX63drArZY4",
+    "title": "SCP-054 Meets a Puppy!",
+    "views": 691000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lX63drArZY4",
+    "neighbour_ratio": 2.52
+   },
+   {
+    "id": "OA9tnnUElwo",
+    "title": "SCP-446 Strikes a Pose",
+    "views": 931000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OA9tnnUElwo",
+    "neighbour_ratio": 2.38
+   },
+   {
+    "id": "79iRNQBSFxI",
+    "title": "SCP-7386 - DR BOB Has A New Friend: Blug the Bug Killer",
+    "views": 264000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=79iRNQBSFxI",
+    "neighbour_ratio": 2.08
+   }
+  ],
+  "videos": [
+   {
+    "id": "bCGgId0GfiI",
+    "title": "SCP-3300 The Rain Invasion",
+    "views": 66000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bCGgId0GfiI"
+   },
+   {
+    "id": "wsiO8yHOki8",
+    "title": "The Dreams of the Ocean Brought on by SCP-4246",
+    "views": 71000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wsiO8yHOki8"
+   },
+   {
+    "id": "f7vw_kPftpI",
+    "title": "What came out of SCP-1983 Doorway to Nowhere",
+    "views": 59000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=f7vw_kPftpI"
+   },
+   {
+    "id": "LQsNS0znIJE",
+    "title": "Uncovering SCP-205 Shadow Lamps",
+    "views": 52000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LQsNS0znIJE"
+   },
+   {
+    "id": "CBaSrMX02Ro",
+    "title": "1914 Chicago Federal Reserve Heist (SCP-638)",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CBaSrMX02Ro"
+   },
+   {
+    "id": "yDCkfWWCq1c",
+    "title": "Intercepting The Appearance of SCP-1879 Indoor Salesman",
+    "views": 46000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yDCkfWWCq1c"
+   },
+   {
+    "id": "Ml7Fs1DoEAs",
+    "title": "Uncovering SCP-7840 U is for the Unstrung",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ml7Fs1DoEAs"
+   },
+   {
+    "id": "56NnD7EGJzA",
+    "title": "Sitting across from SCP-738",
+    "views": 45000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=56NnD7EGJzA"
+   },
+   {
+    "id": "uQ7IVS20_o4",
+    "title": "Encounter with SCP-6979",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uQ7IVS20_o4"
+   },
+   {
+    "id": "BoEN2VwC6EY",
+    "title": "SCP-781s Nightmarish Bus Ride",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BoEN2VwC6EY"
+   },
+   {
+    "id": "79iRNQBSFxI",
+    "title": "SCP-7386 - DR BOB Has A New Friend: Blug the Bug Killer",
+    "views": 264000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=79iRNQBSFxI"
+   },
+   {
+    "id": "Xr68dJGAU9M",
+    "title": "SCP-5021 - Dr Bob's Long Arm Stretch Catches A Killer",
+    "views": 314000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Xr68dJGAU9M"
+   },
+   {
+    "id": "UdMhfMzn80U",
+    "title": "SCP-5847 - DR BOB Makes A Sentient Sandwich!",
+    "views": 233000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=UdMhfMzn80U"
+   },
+   {
+    "id": "6DJwb-QJGOQ",
+    "title": "DR BOB Gets Bent! - SCP-463 - A Spoon That Bends People",
+    "views": 208000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=6DJwb-QJGOQ"
+   },
+   {
+    "id": "Ai5O8uDYejI",
+    "title": "SCP-885 - LIVING Vacuum And DR BOB Team Up!",
+    "views": 244000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ai5O8uDYejI"
+   },
+   {
+    "id": "tdyvw5sHV8Q",
+    "title": "SCP-4667 Becoming TEETH!",
+    "views": 217000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tdyvw5sHV8Q"
+   },
+   {
+    "id": "u0gH0Mx3Z1k",
+    "title": "Dr Bob ATTACKS SCP-705 - Militaristic Play-Doh",
+    "views": 418000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=u0gH0Mx3Z1k"
+   },
+   {
+    "id": "FLbL0uI5ct8",
+    "title": "SCP-3794 - Salsa Hammer Is More BRUTAL Than You Think!",
+    "views": 170000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FLbL0uI5ct8"
+   },
+   {
+    "id": "0XFvCHdwEa8",
+    "title": "SCP-611 - Parasitic Toothpick ATTACKS!",
+    "views": 204000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0XFvCHdwEa8"
+   },
+   {
+    "id": "RjpxN-JgjAI",
+    "title": "SCP-3063 Seals a DEADLY Deal!",
+    "views": 114000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RjpxN-JgjAI"
+   },
+   {
+    "id": "Tdm3fEseY98",
+    "title": "SCP-096 RAMPAGE! - Dr Bob Calms Him Down",
+    "views": 1100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Tdm3fEseY98"
+   },
+   {
+    "id": "OA9tnnUElwo",
+    "title": "SCP-446 Strikes a Pose",
+    "views": 931000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OA9tnnUElwo"
+   },
+   {
+    "id": "blkE9KcDkek",
+    "title": "SCP-1102 A Ghost Joins the Herd",
+    "views": 366000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=blkE9KcDkek"
+   },
+   {
+    "id": "n2K3alSdFx8",
+    "title": "SCP-5201 The Manananggal Feeds While You Sleep",
+    "views": 1400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=n2K3alSdFx8"
+   },
+   {
+    "id": "V4pze4kb5XE",
+    "title": "SCP-3583 - Taking a Ride on The Hellbus",
+    "views": 459000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=V4pze4kb5XE"
+   },
+   {
+    "id": "_KVxCc38kFI",
+    "title": "SCP-1692 Claims Another Soul!",
+    "views": 270000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_KVxCc38kFI"
+   },
+   {
+    "id": "YWHbIGp4yr4",
+    "title": "SCP-632 Turns Your Brain Into Spiders",
+    "views": 465000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YWHbIGp4yr4"
+   },
+   {
+    "id": "HDe4LM_jnN8",
+    "title": "SCP-2128 Incinerates a Liar!",
+    "views": 261000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HDe4LM_jnN8"
+   },
+   {
+    "id": "CBEAs3DjJKQ",
+    "title": "SCP-2846 Ruins Your Vacation!",
+    "views": 315000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CBEAs3DjJKQ"
+   },
+   {
+    "id": "anTADBBc1Kw",
+    "title": "SCP-526 \"Greets\" Hikers",
+    "views": 214000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=anTADBBc1Kw"
+   },
+   {
+    "id": "lX63drArZY4",
+    "title": "SCP-054 Meets a Puppy!",
+    "views": 691000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lX63drArZY4"
+   },
+   {
+    "id": "MEBB2x3fC1M",
+    "title": "SCP-5172 Harvests a Businessman",
+    "views": 297000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MEBB2x3fC1M"
+   },
+   {
+    "id": "cDMPgXYi17c",
+    "title": "SCP-4703 Releases the Lions",
+    "views": 245000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=cDMPgXYi17c"
+   },
+   {
+    "id": "nmu9jpefhEc",
+    "title": "SCP-867 Meets a Lumberjack",
+    "views": 2400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nmu9jpefhEc"
+   },
+   {
+    "id": "jqV65l_lTIk",
+    "title": "SCP-1432 Doll DVD Twists Your Mind!",
+    "views": 279000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jqV65l_lTIk"
+   },
+   {
+    "id": "XTcnM5bijhE",
+    "title": "SCP-526 Valhalla Gate Destroys Your Picnic!",
+    "views": 242000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XTcnM5bijhE"
+   },
+   {
+    "id": "lH5MoXjZfMo",
+    "title": "SCP-080 Night Terrors Become Real!",
+    "views": 396000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lH5MoXjZfMo"
+   },
+   {
+    "id": "srft6_SWx94",
+    "title": "SCP-513 Stalks it's Victims",
+    "views": 294000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=srft6_SWx94"
+   },
+   {
+    "id": "iSXMtBd8p6o",
+    "title": "SCP-747 Transforms You Into A Doll!",
+    "views": 211000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iSXMtBd8p6o"
+   },
+   {
+    "id": "bVcGTXemcqw",
+    "title": "This is What SCP-007 Does While Alone in Containment",
+    "views": 1700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bVcGTXemcqw"
+   },
+   {
+    "id": "dLnldzO2oqs",
+    "title": "What Does SCP-056 Do Alone While in Containment?",
+    "views": 12000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dLnldzO2oqs"
+   },
+   {
+    "id": "5Myz8RtJnyc",
+    "title": "SCP-693 Knotty Stalker Hates You",
+    "views": 323000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5Myz8RtJnyc"
+   },
+   {
+    "id": "59P_dUQilec",
+    "title": "SCP-280 Eyes in the Dark Attacks!",
+    "views": 302000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=59P_dUQilec"
+   },
+   {
+    "id": "0CIgt5hdtLU",
+    "title": "SCP-1550 Militarized Pet Attacks",
+    "views": 12000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0CIgt5hdtLU"
+   },
+   {
+    "id": "jnwYlnOuxLk",
+    "title": "Invisible Woman SCP-347 Attacks",
+    "views": 3300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jnwYlnOuxLk"
+   },
+   {
+    "id": "K5gheGmLQAo",
+    "title": "Rogue Satellite SCP-923 Triggers Your Rage",
+    "views": 673000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=K5gheGmLQAo"
+   },
+   {
+    "id": "mXIjmouKHRc",
+    "title": "SCP-015-IT The Boogeyman Still Feeds",
+    "views": 7300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=mXIjmouKHRc"
+   },
+   {
+    "id": "KxO7oYkub4g",
+    "title": "Man Eating Bus SCP 2086 Feeds",
+    "views": 449000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KxO7oYkub4g"
+   },
+   {
+    "id": "T-p9jr1a4qY",
+    "title": "SCP 4975 vs SCP 966",
+    "views": 2200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=T-p9jr1a4qY"
+   },
+   {
+    "id": "y0n0qvesaMQ",
+    "title": "Shy Guy vs The Gate Guardian - SCP 096 and SCP 001 meet",
+    "views": 6700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=y0n0qvesaMQ"
+   },
+   {
+    "id": "YrOuhHGye9M",
+    "title": "SCP 973 Smokey vs SCP 745 The Headlights",
+    "views": 5000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YrOuhHGye9M"
+   },
+   {
+    "id": "osg-i0EJuTg",
+    "title": "SCP-001 The Factory",
+    "views": 2900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=osg-i0EJuTg"
+   },
+   {
+    "id": "2UDqqfLDvrQ",
+    "title": "SCP-015-IT The Boogeyman Feeds",
+    "views": 3800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2UDqqfLDvrQ"
+   },
+   {
+    "id": "hX4Oz_V9FsY",
+    "title": "The Game Show of Death SCP 024",
+    "views": 655000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=hX4Oz_V9FsY"
+   },
+   {
+    "id": "vZf0-8t7GtE",
+    "title": "Navy Battleship Fights Giant Squid SCP 2846",
+    "views": 484000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vZf0-8t7GtE"
+   },
+   {
+    "id": "KcWphIWa-Ns",
+    "title": "SCP 150 The Kill Stealing Parasite",
+    "views": 4600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KcWphIWa-Ns"
+   },
+   {
+    "id": "GZr-uyDustY",
+    "title": "SCP-001 The Prototype vs SCP-096 The Shy Guy",
+    "views": 8000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GZr-uyDustY"
+   },
+   {
+    "id": "DZTDx2TdAxQ",
+    "title": "SCP 783 Origin of the Crooked Man",
+    "views": 691000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DZTDx2TdAxQ"
+   },
+   {
+    "id": "XnaUYKeXXoQ",
+    "title": "SCP-517 Grammie Knows",
+    "views": 607000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XnaUYKeXXoQ"
+   },
+   {
+    "id": "BR1nLpJ2vMI",
+    "title": "Happy Holidays and New Year from Dr Bob",
+    "views": 494000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=BR1nLpJ2vMI"
+   }
+  ],
+  "age_months": 74.0,
+  "outliers_2x": 13,
+  "outliers_3x": 8,
+  "single_hit": false,
+  "fading": true,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": false,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": true,
+   "single_hit": false
+  },
+  "first_upload": "20201001",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Chase Liminal",
+  "channel_id": "UCKOKtUXMTKpO9RlKfT7HwgA",
+  "handle": "@ChaseLiminal",
+  "url": "https://www.youtube.com/channel/UCKOKtUXMTKpO9RlKfT7HwgA",
+  "videos_sampled": 21,
+  "median_views": 31000,
+  "average_views": 192142,
+  "cv": 2.88,
+  "max_views": 2600000,
+  "subscribers": 18800,
+  "reach_avg_views_per_sub": 10.22,
+  "reach_median_views_per_sub": 1.65,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 2.88,
+  "outliers": [
+   {
+    "id": "nm9xxF1INUU",
+    "title": "Is this the Whispering Wyrm in the Poolrooms?",
+    "views": 2600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nm9xxF1INUU",
+    "neighbour_ratio": 62.65
+   },
+   {
+    "id": "I8kLtdkhAyg",
+    "title": "Snakes AND Whispering Wyrm in the Poolrooms?!",
+    "views": 569000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=I8kLtdkhAyg",
+    "neighbour_ratio": 12.64
+   }
+  ],
+  "videos": [
+   {
+    "id": "LbKuGeED1RY",
+    "title": "Entity chases me in Backrooms Kitty's House",
+    "views": 31000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LbKuGeED1RY"
+   },
+   {
+    "id": "9Y0SVrqbFVc",
+    "title": "Giant Smiler Monster chases me through Backrooms",
+    "views": 24000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9Y0SVrqbFVc"
+   },
+   {
+    "id": "wtQ8eBcD9PM",
+    "title": "Whispering Wyrm chases me in the Poolrooms",
+    "views": 350000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wtQ8eBcD9PM"
+   },
+   {
+    "id": "MkhtlMwQZpI",
+    "title": "Jump over the snake in the Poolrooms",
+    "views": 50000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MkhtlMwQZpI"
+   },
+   {
+    "id": "Ia-EYXj04gs",
+    "title": "Demon Statue in the Poolrooms. Its face is moving?",
+    "views": 45000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ia-EYXj04gs"
+   },
+   {
+    "id": "I8kLtdkhAyg",
+    "title": "Snakes AND Whispering Wyrm in the Poolrooms?!",
+    "views": 569000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=I8kLtdkhAyg"
+   },
+   {
+    "id": "_DYEIwfzxCU",
+    "title": "Who is this entity in the Poolrooms?",
+    "views": 67000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_DYEIwfzxCU"
+   },
+   {
+    "id": "d2dkjwGgWIc",
+    "title": "Sea Eater Monster Caught on Camera #thalassophobia #horror  #animation",
+    "views": 43000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=d2dkjwGgWIc"
+   },
+   {
+    "id": "nm9xxF1INUU",
+    "title": "Is this the Whispering Wyrm in the Poolrooms?",
+    "views": 2600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=nm9xxF1INUU"
+   },
+   {
+    "id": "FuaZleGa5O8",
+    "title": "Jörmungandr Sinks Cruise Ship #thalassophobia  #cgi  #leviathan  #horror",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FuaZleGa5O8"
+   },
+   {
+    "id": "LJ6cU3SigNs",
+    "title": "The Pink Hallway #horror #liminalspace",
+    "views": 31000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=LJ6cU3SigNs"
+   },
+   {
+    "id": "d6nZHYd9mE4",
+    "title": "Have you ever wondered what might be under the water?",
+    "views": 34000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=d6nZHYd9mE4"
+   },
+   {
+    "id": "FToJFkqkstY",
+    "title": "the end of the #poolrooms",
+    "views": 24000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FToJFkqkstY"
+   },
+   {
+    "id": "waiU8egZ7ww",
+    "title": "You wake up here. How do you survive?",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=waiU8egZ7ww"
+   },
+   {
+    "id": "QCpgZRbVqUs",
+    "title": "it's almost over... #foundfootage #liminalspace #backrooms",
+    "views": 17000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=QCpgZRbVqUs"
+   },
+   {
+    "id": "dObC8pRbaE4",
+    "title": "It's getting dark now... #backrooms",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dObC8pRbaE4"
+   },
+   {
+    "id": "Ic8uNDNq1XM",
+    "title": "I hope she looks like her pictures... #foundfootage #liminalspace #shorts",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ic8uNDNq1XM"
+   },
+   {
+    "id": "lVX1yqDoVVo",
+    "title": "this footage isn't normal...  #foundfootage #liminalspace #poolrooms #shorts",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lVX1yqDoVVo"
+   },
+   {
+    "id": "_Ds7NTX3Eo4",
+    "title": "4pm in the poolrooms #shorts #liminalspace",
+    "views": 16000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_Ds7NTX3Eo4"
+   },
+   {
+    "id": "qpkyy2lqzSY",
+    "title": "the water is warm #shorts #liminalspace",
+    "views": 16000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qpkyy2lqzSY"
+   },
+   {
+    "id": "J7INQLyEAqw",
+    "title": "Everyone Left Early...",
+    "views": 19000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=J7INQLyEAqw"
+   }
+  ],
+  "age_months": 8.0,
+  "outliers_2x": 2,
+  "outliers_3x": 2,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": true,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": true,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20260402",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Serial Clips",
+  "channel_id": "UCvtNDLt-jhGCmZMN7b6BP-w",
+  "handle": "@SerialClipsz",
+  "url": "https://www.youtube.com/channel/UCvtNDLt-jhGCmZMN7b6BP-w",
+  "videos_sampled": 60,
+  "median_views": 7050,
+  "average_views": 22222,
+  "cv": 2.56,
+  "max_views": 403000,
+  "subscribers": 61400,
+  "reach_avg_views_per_sub": 0.36,
+  "reach_median_views_per_sub": 0.11,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.46,
+  "outliers": [
+   {
+    "id": "JsMxwF4MYOs",
+    "title": "DeenTheGreat was SHOCKED after N3on revealed the HIGHEST PAID streamers😳👀 #deenthegreat #n3on",
+    "views": 112000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JsMxwF4MYOs",
+    "neighbour_ratio": 24.89
+   },
+   {
+    "id": "Byh8p-3dyWU",
+    "title": "Mikki Mase EXPOSES what N3on is REALLY LIKE off stream😳👀 #mikkimase #n3on",
+    "views": 403000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Byh8p-3dyWU",
+    "neighbour_ratio": 21.78
+   },
+   {
+    "id": "r4JQpNWT2oI",
+    "title": "Brawadis EXPLAINS to N3on the REALITY of being a TOP NBA fan😭👀 #brawadis #nba #n3on",
+    "views": 185000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=r4JQpNWT2oI",
+    "neighbour_ratio": 7.12
+   },
+   {
+    "id": "Fkgl44Q0IQ4",
+    "title": "No way N3on’s OLD security QUIT and took a $200K per MONTH offer from Adin Ross😭💔 #adinross #n3on",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Fkgl44Q0IQ4",
+    "neighbour_ratio": 6.5
+   },
+   {
+    "id": "RC70vl7hljE",
+    "title": "Adin Ross admitted he REGRETS not SIGNING Kai and Speed😳💔 #adinross #kaicenat #n3on #ishowspeed",
+    "views": 13000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RC70vl7hljE",
+    "neighbour_ratio": 4.48
+   },
+   {
+    "id": "uG0Y4iGo3ho",
+    "title": "Mookie Betts WALKED OFF stream after realizing how WEIRD N3on and Adin are😭 #mookiebetts #mlb #n3on",
+    "views": 29000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uG0Y4iGo3ho",
+    "neighbour_ratio": 4.23
+   },
+   {
+    "id": "fweiOACZaDY",
+    "title": "N3on took McKinley to buy EVERYTHING for her NEWBORN after Jack Doherty LEFT🥺💔 #jackdoherty #n3on",
+    "views": 11000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fweiOACZaDY",
+    "neighbour_ratio": 3.14
+   },
+   {
+    "id": "lgKda9LHGNg",
+    "title": "Lalo CRASHED OUT after N3on BROKE his $40,000 ART SCULPTURE😳👀 #lalo #n3on",
+    "views": 48000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lgKda9LHGNg",
+    "neighbour_ratio": 2.59
+   },
+   {
+    "id": "yB9V2Q87oak",
+    "title": "The SCARY moment N3on got in SERIOUS TROUBLE for filming the WRONG person…😳👀 #scary #n3on",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yB9V2Q87oak",
+    "neighbour_ratio": 2.35
+   },
+   {
+    "id": "kCaoqXsvGRM",
+    "title": "Logan and Hake Paul were EMBARRASSED by N3on and Adin Ross😭👀 #loganpaul #jakepaul #n3on",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kCaoqXsvGRM",
+    "neighbour_ratio": 2.33
+   },
+   {
+    "id": "AwxuvauZ_90",
+    "title": "Faze Rug was genuinely SHOCKED after realizing N3on drives a $6,000 Toyota😳💔 #fazerug #n3on",
+    "views": 9100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AwxuvauZ_90",
+    "neighbour_ratio": 2.09
+   },
+   {
+    "id": "iwwk9A5y1WY",
+    "title": "N3on REFUSED to eat after his food TOUCHED PORK in Brazil😭💔 #muslim #n3on",
+    "views": 7100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iwwk9A5y1WY",
+    "neighbour_ratio": 2.09
+   }
+  ],
+  "videos": [
+   {
+    "id": "_iKir_9Qs1c",
+    "title": "Camilla Araujo accidentally LEAKED that she’s DATING N3on on stream😭❤️‍🩹 #camillaaraujo #n3on",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_iKir_9Qs1c"
+   },
+   {
+    "id": "isfMHAsS_1c",
+    "title": "N3on did NOT expect Howie Mandel’s “germaphobia” to be THIS SERIOUS😳💔 #howiemandel #n3on",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=isfMHAsS_1c"
+   },
+   {
+    "id": "bbjgodmzm0Y",
+    "title": "N3on felt BAD after seeing how SERIOUS Jake Paul’s CTE is after Anthony Joshua😔💔 #jakepaul #n3on",
+    "views": 7000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bbjgodmzm0Y"
+   },
+   {
+    "id": "DOdJPOBCdBs",
+    "title": "Mark Wahlberg almost LEFT STREAM after N3on mentioned In-N-Out😳👀 #markwahlberg #n3on",
+    "views": 1500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DOdJPOBCdBs"
+   },
+   {
+    "id": "Jsu7MRAaB1Y",
+    "title": "N3on DIDN’T realize he was TALKING to the OWNER of SKECHERS😭👀 #n3on",
+    "views": 2100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Jsu7MRAaB1Y"
+   },
+   {
+    "id": "Z8fuZ9tiYn8",
+    "title": "This cowboy got HUMBLED after he tried to “LIL BRO” N3on😳👀 #humbled #n3on",
+    "views": 4100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Z8fuZ9tiYn8"
+   },
+   {
+    "id": "vJr2rTkaXxs",
+    "title": "N3on was DISGUSTED by the way Austin McBroom was EATING Indian food😭👀 #austinmcbroom #n3on",
+    "views": 1700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=vJr2rTkaXxs"
+   },
+   {
+    "id": "AY6L_2jA8DY",
+    "title": "License tells N3on he will SHOW his FACE when he gets an F1 CONTRACT😳❤️‍🩹 #f1 #n3on",
+    "views": 3100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AY6L_2jA8DY"
+   },
+   {
+    "id": "Phhd6FlJCPU",
+    "title": "Iggy Azalea REVEALS once she makes $50 MILLION she will DISAPPEAR😳👀 #iggyazalea #n3on",
+    "views": 1400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Phhd6FlJCPU"
+   },
+   {
+    "id": "-EmDpVIGpSo",
+    "title": "Mark Wahlberg’s SON just LANDED N3on a MOVIE ROLE😳🔥 #markwahlberg #n3on",
+    "views": 2700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-EmDpVIGpSo"
+   },
+   {
+    "id": "0OXV7tFfVcc",
+    "title": "Ashton Hall was SHOCKED after realizing N3on spends $10K a MONTH on UNDERWEAR😳👀 #ashtonhall #n3on",
+    "views": 3800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0OXV7tFfVcc"
+   },
+   {
+    "id": "RC70vl7hljE",
+    "title": "Adin Ross admitted he REGRETS not SIGNING Kai and Speed😳💔 #adinross #kaicenat #n3on #ishowspeed",
+    "views": 13000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RC70vl7hljE"
+   },
+   {
+    "id": "ZTNmbNYXkQ8",
+    "title": "N3on PANICKED after Camilla Araujo EXPOSED him for “DIPP1NG”😳👀 #camillaaraujo #n3on",
+    "views": 2100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZTNmbNYXkQ8"
+   },
+   {
+    "id": "yGTE8qaNkUc",
+    "title": "N3on and Adin couldn’t believe 6ix9ine got CHEATED on😭👀 #6ix9ine #adinross #n3on",
+    "views": 7700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yGTE8qaNkUc"
+   },
+   {
+    "id": "7BNcqEI1dp4",
+    "title": "N3on COULDN’T stop LAUGHING after his barber FARTED in South Korea😭💔 #southkorea #n3on",
+    "views": 2400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7BNcqEI1dp4"
+   },
+   {
+    "id": "AwxuvauZ_90",
+    "title": "Faze Rug was genuinely SHOCKED after realizing N3on drives a $6,000 Toyota😳💔 #fazerug #n3on",
+    "views": 9100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AwxuvauZ_90"
+   },
+   {
+    "id": "ro7NabvC-N0",
+    "title": "N3on got BRUTALLY HUMBLED by FunnyMike’s AMEX Black Card😳👀 #funnymike #n3on",
+    "views": 8000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ro7NabvC-N0"
+   },
+   {
+    "id": "kCaoqXsvGRM",
+    "title": "Logan and Hake Paul were EMBARRASSED by N3on and Adin Ross😭👀 #loganpaul #jakepaul #n3on",
+    "views": 10000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kCaoqXsvGRM"
+   },
+   {
+    "id": "S9LACdz_73k",
+    "title": "Fans are SUSPECTING N3on’s family might be BILLIONAIRES after THIS😳💰 #rich #n3on",
+    "views": 4900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=S9LACdz_73k"
+   },
+   {
+    "id": "fAr5YByVpHM",
+    "title": "TJR couldn’t believe N3on made this EXCUSE during their 1v1😭👀 #tjr #n3on",
+    "views": 3600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fAr5YByVpHM"
+   },
+   {
+    "id": "Gxdn_bcZ2L4",
+    "title": "N3on just LOST $15M of CRYPTO after his LAPTOP got SOAKED😳💔 #n3on",
+    "views": 2100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Gxdn_bcZ2L4"
+   },
+   {
+    "id": "fweiOACZaDY",
+    "title": "N3on took McKinley to buy EVERYTHING for her NEWBORN after Jack Doherty LEFT🥺💔 #jackdoherty #n3on",
+    "views": 11000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fweiOACZaDY"
+   },
+   {
+    "id": "8VfBX0tjJSc",
+    "title": "N3on did NOT expect Tota to be this UNGRATEFUL for $2,000😳💔 #tota #n3on",
+    "views": 3700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8VfBX0tjJSc"
+   },
+   {
+    "id": "1xKT3jta-Tk",
+    "title": "N3on got SCARED when Adin and the Paul Brothers had the SAME LAWYER😭🇮🇱 #adinross #loganpaul #n3on",
+    "views": 3400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1xKT3jta-Tk"
+   },
+   {
+    "id": "X_8YgqlqEpg",
+    "title": "No way N3on DISRESPECTED Lalo like this on his WEDDING day😭👀 #mexican #lalo #n3on",
+    "views": 2100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=X_8YgqlqEpg"
+   },
+   {
+    "id": "8RSMiAMblNI",
+    "title": "N3on did NOT realize WHO he just PUT on camera😳💔 #wwe #n3on",
+    "views": 2000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8RSMiAMblNI"
+   },
+   {
+    "id": "04hBXtR9T9Y",
+    "title": "N3on felt HORRIBLE for Howie Mandel after seeing how TRAUMATIZED he is🥺💔 #howiemandel #n3on",
+    "views": 3400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=04hBXtR9T9Y"
+   },
+   {
+    "id": "1S1KIvlr6L0",
+    "title": "N3on did NOT expect this from Yera and Benjy😭❤️‍🩹 #benjychavez #yera #n3on",
+    "views": 2700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1S1KIvlr6L0"
+   },
+   {
+    "id": "iwwk9A5y1WY",
+    "title": "N3on REFUSED to eat after his food TOUCHED PORK in Brazil😭💔 #muslim #n3on",
+    "views": 7100,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iwwk9A5y1WY"
+   },
+   {
+    "id": "JhfJxvpY_II",
+    "title": "CMac got EMOTIONAL after finding out he’s having a BABY🥺❤️‍🩹 #cripmac #n3on",
+    "views": 5900,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JhfJxvpY_II"
+   },
+   {
+    "id": "NDXAKEMYMyw",
+    "title": "Crystal thought it was OVER after N3on’s driver hit a SPEED BUMP😭👀 #crystalizaguirre #n3on",
+    "views": 3600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=NDXAKEMYMyw"
+   },
+   {
+    "id": "Fkgl44Q0IQ4",
+    "title": "No way N3on’s OLD security QUIT and took a $200K per MONTH offer from Adin Ross😭💔 #adinross #n3on",
+    "views": 40000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Fkgl44Q0IQ4"
+   },
+   {
+    "id": "1UYKbMwC3hE",
+    "title": "Iggy Azalea was DISAPPOINTED in N3on during their COOKING stream😭👀 #iggyazalea #n3on",
+    "views": 2500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1UYKbMwC3hE"
+   },
+   {
+    "id": "FJGeHVOH7FE",
+    "title": "Tota HUMBLED N3on with his Brazilian Jiu-Jitsu SKILLS😭👀 #tota #n3on",
+    "views": 8700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FJGeHVOH7FE"
+   },
+   {
+    "id": "uG0Y4iGo3ho",
+    "title": "Mookie Betts WALKED OFF stream after realizing how WEIRD N3on and Adin are😭 #mookiebetts #mlb #n3on",
+    "views": 29000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uG0Y4iGo3ho"
+   },
+   {
+    "id": "AKGR29IbGqA",
+    "title": "This 9-5 worker CALLED OUT N3on for being UNGRATEFUL😳💔 #nfl #n3on",
+    "views": 6400,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AKGR29IbGqA"
+   },
+   {
+    "id": "599rQf9NAT4",
+    "title": "Jay Cinco COULDN’T BELIEVE how ZESTY N3on’s DANCE MOVES are😭👀 #jaycinco #n3on",
+    "views": 7300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=599rQf9NAT4"
+   },
+   {
+    "id": "F0t12T5jIf0",
+    "title": "N3on ENDED stream in Brazil after finding out he got MARKED😳👀 #brazil #n3on",
+    "views": 4500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=F0t12T5jIf0"
+   },
+   {
+    "id": "lgKda9LHGNg",
+    "title": "Lalo CRASHED OUT after N3on BROKE his $40,000 ART SCULPTURE😳👀 #lalo #n3on",
+    "views": 48000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=lgKda9LHGNg"
+   },
+   {
+    "id": "Byh8p-3dyWU",
+    "title": "Mikki Mase EXPOSES what N3on is REALLY LIKE off stream😳👀 #mikkimase #n3on",
+    "views": 403000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Byh8p-3dyWU"
+   },
+   {
+    "id": "tXF6iGqBeuI",
+    "title": "N3on was IN SHOCK after meeting his FAVORITE childhood ACTOR😭❤️‍🩹 #diaryofawimpykid #n3on",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=tXF6iGqBeuI"
+   },
+   {
+    "id": "ZA37usBVBS8",
+    "title": "KSI was VISIBLY UPSET after N3on BROUGHT UP the 4th of July😳👀 #ksi #n3on",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ZA37usBVBS8"
+   },
+   {
+    "id": "4DT9JIrwCq0",
+    "title": "N3on’s security REVEALS he was OFFERED $30K to EXPOSE him😳👀 #bodyguard #n3on",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=4DT9JIrwCq0"
+   },
+   {
+    "id": "7gGhP6t5fV0",
+    "title": "N3on FIRED his coach after he KNOCKED OFF his GLASSES during training😭👀 #boxing #n3on",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7gGhP6t5fV0"
+   },
+   {
+    "id": "GwBdnH7KP08",
+    "title": "Summyah was SHOCKED after N3on tried FLIRTING with her😭💔 #summyah #n3on",
+    "views": 6600,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=GwBdnH7KP08"
+   },
+   {
+    "id": "r4JQpNWT2oI",
+    "title": "Brawadis EXPLAINS to N3on the REALITY of being a TOP NBA fan😭👀 #brawadis #nba #n3on",
+    "views": 185000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=r4JQpNWT2oI"
+   },
+   {
+    "id": "1WOlaPM8o4o",
+    "title": "N3on realized C Mac is ACTUALLY SMART despite DROPPING OUT in 5th Grade😭❤️‍🩹 #cripmac #n3on",
+    "views": 32000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=1WOlaPM8o4o"
+   },
+   {
+    "id": "51eZlCTigY8",
+    "title": "N3on’s bodyguard had to STOP him from getting SCAMMED in Mexico😭🇲🇽 #mexico #n3on",
+    "views": 30000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=51eZlCTigY8"
+   },
+   {
+    "id": "WEa4w9z6_8s",
+    "title": "N3on HUMBLED this girl after she tried to SHAME him for being BROKE😳👀 #humbled #n3on",
+    "views": 28000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=WEa4w9z6_8s"
+   },
+   {
+    "id": "6OS20RCghIc",
+    "title": "Fousey nearly CRASHED OUT after realizing N3on CAN’T do a push-up😭👀 #fousey #n3on",
+    "views": 20000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=6OS20RCghIc"
+   },
+   {
+    "id": "zIIA8g-k9Fs",
+    "title": "N3on was SPEECHLESS after hearing what his Korean GIRLFRIEND wants as a GIFT😭💔 #n3on",
+    "views": 27000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zIIA8g-k9Fs"
+   },
+   {
+    "id": "6-0sicNbVJY",
+    "title": "N3on couldn’t believe Iggy Azalea went OFF on Playboi Carti😳👀 #playboicarti #iggyazalea #n3on",
+    "views": 35000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=6-0sicNbVJY"
+   },
+   {
+    "id": "dZ_NBQ-b9bQ",
+    "title": "N3on was SHOCKED after Gustavo Rocque told a CRAZY Kanye West STORY😳👀 #kanyewest #n3on",
+    "views": 3800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=dZ_NBQ-b9bQ"
+   },
+   {
+    "id": "yB9V2Q87oak",
+    "title": "The SCARY moment N3on got in SERIOUS TROUBLE for filming the WRONG person…😳👀 #scary #n3on",
+    "views": 22000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=yB9V2Q87oak"
+   },
+   {
+    "id": "2sJH--NvxzA",
+    "title": "The moment Iggy Azalea EXPOSED a SECRET of Monaco😳👀 #iggyazalea #n3on",
+    "views": 11000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=2sJH--NvxzA"
+   },
+   {
+    "id": "Y7UrtmvEuDQ",
+    "title": "N3on runs the SLOWEST 40-yard dash time EVER recorded😭👀 #n3on",
+    "views": 7700,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y7UrtmvEuDQ"
+   },
+   {
+    "id": "zRdwztwdeZE",
+    "title": "K-Pop Star Jennie Kim FELL IN LOVE with N3on after seeing he’s FAMOUS😭❤️‍🩹 #jenniekim #n3on",
+    "views": 364,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zRdwztwdeZE"
+   },
+   {
+    "id": "8aPhU-HTg64",
+    "title": "The moment N3on KNEW his NEW SECURITY was ELITE😭👀 #security #n3on",
+    "views": 1800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8aPhU-HTg64"
+   },
+   {
+    "id": "pcYbj59i89M",
+    "title": "N3on couldn’t believe how BRIGHT it was at 10pm in Germany😭👀 #germany #n3on",
+    "views": 4500,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=pcYbj59i89M"
+   },
+   {
+    "id": "JsMxwF4MYOs",
+    "title": "DeenTheGreat was SHOCKED after N3on revealed the HIGHEST PAID streamers😳👀 #deenthegreat #n3on",
+    "views": 112000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=JsMxwF4MYOs"
+   }
+  ],
+  "age_months": 8.6,
+  "outliers_2x": 12,
+  "outliers_3x": 7,
+  "single_hit": false,
+  "fading": true,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": true,
+   "single_hit": false
+  },
+  "first_upload": "20260315",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Custki",
+  "channel_id": "UCieWWOnmFlS6HGIz9vz0fOg",
+  "handle": "@Custki",
+  "url": "https://www.youtube.com/channel/UCieWWOnmFlS6HGIz9vz0fOg",
+  "videos_sampled": 60,
+  "median_views": 2950000,
+  "average_views": 3765833,
+  "cv": 0.73,
+  "max_views": 11000000,
+  "subscribers": 1190000,
+  "reach_avg_views_per_sub": 3.16,
+  "reach_median_views_per_sub": 2.48,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.44,
+  "outliers": [
+   {
+    "id": "0HwWCeM0vKQ",
+    "title": "DON'T BE MADE OF PAPER 😭",
+    "views": 7200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0HwWCeM0vKQ",
+    "neighbour_ratio": 3.35
+   },
+   {
+    "id": "iJDP81jhCyE",
+    "title": "MONTANA COMPLETE PT",
+    "views": 8300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iJDP81jhCyE",
+    "neighbour_ratio": 3.07
+   },
+   {
+    "id": "fiQxaFQJP4U",
+    "title": "I'M NOT MADE OF STEEL 😰",
+    "views": 11000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fiQxaFQJP4U",
+    "neighbour_ratio": 2.75
+   },
+   {
+    "id": "Y8ynczGRFnk",
+    "title": "DON'T BE A ZOMBIE 😭",
+    "views": 11000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y8ynczGRFnk",
+    "neighbour_ratio": 2.75
+   },
+   {
+    "id": "joxjKepa9gw",
+    "title": "FULL CAPYBARA PT",
+    "views": 9400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=joxjKepa9gw",
+    "neighbour_ratio": 2.65
+   },
+   {
+    "id": "NP2tm746wsQ",
+    "title": "FULL CHEST PT",
+    "views": 9000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=NP2tm746wsQ",
+    "neighbour_ratio": 2.57
+   },
+   {
+    "id": "5ozMWcT3Txs",
+    "title": "THE COMPLETE GIFT PT",
+    "views": 6900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5ozMWcT3Txs",
+    "neighbour_ratio": 2.56
+   },
+   {
+    "id": "xxAHJSZZVEg",
+    "title": "WATCH OUT FOR YOUR LEVEL 😨",
+    "views": 9000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xxAHJSZZVEg",
+    "neighbour_ratio": 2.25
+   },
+   {
+    "id": "owtu7OPTl-c",
+    "title": "THE ONLY ONE FULL PT",
+    "views": 7200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=owtu7OPTl-c",
+    "neighbour_ratio": 2.22
+   },
+   {
+    "id": "5kkGodfFwrQ",
+    "title": "COMPLETE VILLAIN PT",
+    "views": 6500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5kkGodfFwrQ",
+    "neighbour_ratio": 2.2
+   },
+   {
+    "id": "xt0AZQzYjJM",
+    "title": "HELLO Hello EN MAX QUALITY",
+    "views": 7200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xt0AZQzYjJM",
+    "neighbour_ratio": 2.18
+   },
+   {
+    "id": "jAwrBDC_yVU",
+    "title": "DON'T FLOAT AWAY HERE 😭",
+    "views": 2800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jAwrBDC_yVU",
+    "neighbour_ratio": 2.0
+   }
+  ],
+  "videos": [
+   {
+    "id": "AIHDH6esIuA",
+    "title": "MY CRUSH IS A DEMON 😭",
+    "views": 14000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AIHDH6esIuA"
+   },
+   {
+    "id": "kA2wXa8RY_Y",
+    "title": "DON'T GO INTO THE FOREST 😭",
+    "views": 221000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=kA2wXa8RY_Y"
+   },
+   {
+    "id": "OAuz1smqCVc",
+    "title": "THE COMPLETE CATFISH PT",
+    "views": 349000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=OAuz1smqCVc"
+   },
+   {
+    "id": "AV2X5YBsD5Y",
+    "title": "DON'T LOOK INTO MY EYES 😭",
+    "views": 1300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=AV2X5YBsD5Y"
+   },
+   {
+    "id": "bWhXOS1LMt0",
+    "title": "MY CRUSH IS THE NERDY GIRL 😱",
+    "views": 2100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bWhXOS1LMt0"
+   },
+   {
+    "id": "N4f4xX9acC8",
+    "title": "SPEND AS MUCH AS YOU CAN 🤑",
+    "views": 768000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=N4f4xX9acC8"
+   },
+   {
+    "id": "jAwrBDC_yVU",
+    "title": "DON'T FLOAT AWAY HERE 😭",
+    "views": 2800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=jAwrBDC_yVU"
+   },
+   {
+    "id": "d9R5dfhjqKk",
+    "title": "NEVER CLIMB THE STAIRS 😭",
+    "views": 1500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=d9R5dfhjqKk"
+   },
+   {
+    "id": "K415YKAY8sE",
+    "title": "DON'T TOUCH THE GLASS 😭",
+    "views": 963000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=K415YKAY8sE"
+   },
+   {
+    "id": "qC-cVSpCR3o",
+    "title": "THE LINE COMPLETE",
+    "views": 2500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=qC-cVSpCR3o"
+   },
+   {
+    "id": "v45bicO8k9c",
+    "title": "FULL CONTRACT EN",
+    "views": 519000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=v45bicO8k9c"
+   },
+   {
+    "id": "z7FmXxuR75c",
+    "title": "FULL HALF EN",
+    "views": 1800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=z7FmXxuR75c"
+   },
+   {
+    "id": "0HwWCeM0vKQ",
+    "title": "DON'T BE MADE OF PAPER 😭",
+    "views": 7200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=0HwWCeM0vKQ"
+   },
+   {
+    "id": "Ml4NtnCnjPk",
+    "title": "DON'T SLEEP HERE 😭",
+    "views": 1500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ml4NtnCnjPk"
+   },
+   {
+    "id": "VSSheMsNd3I",
+    "title": "BEWARE OF THE RAIN 😭",
+    "views": 3800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=VSSheMsNd3I"
+   },
+   {
+    "id": "5cNtRp6ZUfQ",
+    "title": "MY CRUSH IS A SLEEPWALKER 😭",
+    "views": 2500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5cNtRp6ZUfQ"
+   },
+   {
+    "id": "gXTM_Mp9B58",
+    "title": "BEWARE OF THE TINY ONES 😭",
+    "views": 2500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gXTM_Mp9B58"
+   },
+   {
+    "id": "bHDzl8xMVqM",
+    "title": "NÃO DORMIR TE DEIXA RICO 😱",
+    "views": 2700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bHDzl8xMVqM"
+   },
+   {
+    "id": "RBTeaCjTLeU",
+    "title": "THREADS FULL EPISODE",
+    "views": 3600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RBTeaCjTLeU"
+   },
+   {
+    "id": "5kkGodfFwrQ",
+    "title": "COMPLETE VILLAIN PT",
+    "views": 6500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5kkGodfFwrQ"
+   },
+   {
+    "id": "S4MW0EP-MMo",
+    "title": "DON'T LOOK AT HER SECRET 😭",
+    "views": 3200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=S4MW0EP-MMo"
+   },
+   {
+    "id": "MYmJlT9bVRc",
+    "title": "COMPLETE PARTY PT",
+    "views": 1400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MYmJlT9bVRc"
+   },
+   {
+    "id": "rfoFSPKZA-M",
+    "title": "PRESIDENT COMPLETE PT",
+    "views": 1300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=rfoFSPKZA-M"
+   },
+   {
+    "id": "owtu7OPTl-c",
+    "title": "THE ONLY ONE FULL PT",
+    "views": 7200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=owtu7OPTl-c"
+   },
+   {
+    "id": "gI1tKnbqHzs",
+    "title": "THE GODS COMPLETE PT",
+    "views": 4600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=gI1tKnbqHzs"
+   },
+   {
+    "id": "Sd1PDox21TI",
+    "title": "THE BUTTON COMPLETE EN",
+    "views": 3300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Sd1PDox21TI"
+   },
+   {
+    "id": "5ozMWcT3Txs",
+    "title": "THE COMPLETE GIFT PT",
+    "views": 6900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5ozMWcT3Txs"
+   },
+   {
+    "id": "UzzW-O-20rk",
+    "title": "FULL SPEECH EN",
+    "views": 2600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=UzzW-O-20rk"
+   },
+   {
+    "id": "n96U1KLt4Gk",
+    "title": "DO NOT ENTER THE BUNKER 😭",
+    "views": 1200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=n96U1KLt4Gk"
+   },
+   {
+    "id": "egj19owJxp4",
+    "title": "COMPLETE PAUSE",
+    "views": 1600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=egj19owJxp4"
+   },
+   {
+    "id": "-xXIx6mTm2E",
+    "title": "DO NOT TOUCH THE SWITCH 😭",
+    "views": 5800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-xXIx6mTm2E"
+   },
+   {
+    "id": "9j97eAr5cDw",
+    "title": "FULL MOVIE PT",
+    "views": 2800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=9j97eAr5cDw"
+   },
+   {
+    "id": "iJDP81jhCyE",
+    "title": "MONTANA COMPLETE PT",
+    "views": 8300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iJDP81jhCyE"
+   },
+   {
+    "id": "CmFzCl7LrD8",
+    "title": "THE WEAPONS OF THE GODS 😱",
+    "views": 6000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CmFzCl7LrD8"
+   },
+   {
+    "id": "c9phQhUtr8k",
+    "title": "TOTAL FORGETFULNESS",
+    "views": 1800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=c9phQhUtr8k"
+   },
+   {
+    "id": "NP2tm746wsQ",
+    "title": "FULL CHEST PT",
+    "views": 9000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=NP2tm746wsQ"
+   },
+   {
+    "id": "T2Zy4baUWhE",
+    "title": "I REPLACED MY CRUSH 😱",
+    "views": 955000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=T2Zy4baUWhE"
+   },
+   {
+    "id": "999mYM1y9co",
+    "title": "THE COMPLETE HOLE EN",
+    "views": 4100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=999mYM1y9co"
+   },
+   {
+    "id": "8apFavHdSFM",
+    "title": "POWERS COMPLETE PT",
+    "views": 6500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8apFavHdSFM"
+   },
+   {
+    "id": "_XUvj4Lxh8k",
+    "title": "BEWARE OF THE RICH 🤑",
+    "views": 2900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=_XUvj4Lxh8k"
+   },
+   {
+    "id": "bV2JUurH3Ps",
+    "title": "EMPTY HEAD",
+    "views": 2400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bV2JUurH3Ps"
+   },
+   {
+    "id": "6YEILQFfAeU",
+    "title": "I'M NOT A PILOT 😭",
+    "views": 4500000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=6YEILQFfAeU"
+   },
+   {
+    "id": "joxjKepa9gw",
+    "title": "FULL CAPYBARA PT",
+    "views": 9400000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=joxjKepa9gw"
+   },
+   {
+    "id": "TyackuRG5ks",
+    "title": "FULL WAR PT",
+    "views": 3000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TyackuRG5ks"
+   },
+   {
+    "id": "3YK6o3wHHvU",
+    "title": "FULL BITE EN",
+    "views": 1000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=3YK6o3wHHvU"
+   },
+   {
+    "id": "7QT20AA2D2Y",
+    "title": "ZETA COMPLETE EN",
+    "views": 2800000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=7QT20AA2D2Y"
+   },
+   {
+    "id": "CATylBZYJvI",
+    "title": "WATCH OUT FOR YOUR PET 😭",
+    "views": 4700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CATylBZYJvI"
+   },
+   {
+    "id": "xxAHJSZZVEg",
+    "title": "WATCH OUT FOR YOUR LEVEL 😨",
+    "views": 9000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xxAHJSZZVEg"
+   },
+   {
+    "id": "eLJLPxDsZgY",
+    "title": "DON'T LOOK AT HIS FACE 😭",
+    "views": 3100000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=eLJLPxDsZgY"
+   },
+   {
+    "id": "fiQxaFQJP4U",
+    "title": "I'M NOT MADE OF STEEL 😰",
+    "views": 11000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fiQxaFQJP4U"
+   },
+   {
+    "id": "Y8ynczGRFnk",
+    "title": "DON'T BE A ZOMBIE 😭",
+    "views": 11000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y8ynczGRFnk"
+   },
+   {
+    "id": "x9ZWFWRHFX4",
+    "title": "DON'T HAVE GOLD HERE 🤑",
+    "views": 4700000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=x9ZWFWRHFX4"
+   },
+   {
+    "id": "zB_VIsQlEXg",
+    "title": "I'M STUCK IN THE SAME BODY AS THE GIRL I HATE! 😭",
+    "views": 3300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zB_VIsQlEXg"
+   },
+   {
+    "id": "DyHg8fe0JGM",
+    "title": "55 The girl who ignores me is my number one fan MAX QUALITY",
+    "views": 6600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DyHg8fe0JGM"
+   },
+   {
+    "id": "5FCzKbH331Y",
+    "title": "60 Every time my crush says no, the day restarts MAX QUALITY",
+    "views": 1600000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5FCzKbH331Y"
+   },
+   {
+    "id": "T0ogCc1QW1U",
+    "title": "70 My crush hired me to find her secret admirer MAX QUALITY",
+    "views": 861000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=T0ogCc1QW1U"
+   },
+   {
+    "id": "Ai5tOH0KsZI",
+    "title": "48 Everything I write to my crush comes true MAX QUALITY",
+    "views": 3000000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ai5tOH0KsZI"
+   },
+   {
+    "id": "xt0AZQzYjJM",
+    "title": "HELLO Hello EN MAX QUALITY",
+    "views": 7200000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=xt0AZQzYjJM"
+   },
+   {
+    "id": "F_m66drSoqI",
+    "title": "DO NOT LIVE ON THIS ISLAND 😭",
+    "views": 4300000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=F_m66drSoqI"
+   },
+   {
+    "id": "oxH1ZJc1iag",
+    "title": "DON'T FALL 😭",
+    "views": 5900000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=oxH1ZJc1iag"
+   }
+  ],
+  "age_months": 0.8,
+  "outliers_2x": 12,
+  "outliers_3x": 2,
+  "single_hit": false,
+  "fading": true,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": true,
+   "single_hit": false
+  },
+  "first_upload": "20261107",
+  "total_long_videos": null
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Jade Cris Beltrán",
+  "channel_id": "UCD44ppc-atJSLwcxgpPdy0w",
+  "handle": "@JadeCrisBeltrán",
+  "url": "https://www.youtube.com/channel/UCD44ppc-atJSLwcxgpPdy0w",
+  "videos_sampled": 50,
+  "median_views": 248,
+  "average_views": 3527,
+  "cv": 4.12,
+  "max_views": 99000,
+  "subscribers": 2770,
+  "reach_avg_views_per_sub": 1.27,
+  "reach_median_views_per_sub": 0.09,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "momentum_new10_vs_prev10": 0.95,
+  "outliers": [
+   {
+    "id": "-9rj0fYPDnI",
+    "title": "La Elegida de los Dioses: El Destino de Inísel | Audiolibro de Fantasía - Deorum Consilia",
+    "views": 99000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-9rj0fYPDnI",
+    "neighbour_ratio": 307.93
+   },
+   {
+    "id": "fKnwRMmqDMU",
+    "title": "Secrets of an Ancestral Lineage: Liana's Inheritance | Fantasy Audiobook - Deorum Consilia",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fKnwRMmqDMU",
+    "neighbour_ratio": 102.67
+   },
+   {
+    "id": "i80z5b_ak90",
+    "title": "The Interview | Evelina (Part 1) | Deorum Consilia Anime #characteroftheweek #anime",
+    "views": 348,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=i80z5b_ak90",
+    "neighbour_ratio": 6.0
+   },
+   {
+    "id": "Y6cK-vsXUpE",
+    "title": "Rezos de Erial - Fantasía Épica | Deorum Consilia (Designios de Dioses) #music #musical #guitar",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y6cK-vsXUpE",
+    "neighbour_ratio": 5.24
+   },
+   {
+    "id": "wU-iXytKSBY",
+    "title": "Epic Animated Fantasy Saga - Deorum Consilia (Gods' Designs) [Volume 2]",
+    "views": 969,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wU-iXytKSBY",
+    "neighbour_ratio": 4.88
+   },
+   {
+    "id": "bKJ0n26c0xo",
+    "title": "Inísel - La Hija del los dioses | Fantasía Épica - Deorum Consilia (Designios de Dioses) [Canción]",
+    "views": 1800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bKJ0n26c0xo",
+    "neighbour_ratio": 3.74
+   },
+   {
+    "id": "DRo_tkLfY68",
+    "title": "La Entrevista | Aric (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 225,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DRo_tkLfY68",
+    "neighbour_ratio": 3.54
+   },
+   {
+    "id": "FJFPnCQ0_Pg",
+    "title": "Reinos en Guerra | Audiolibro de Fantasía - Deorum Consilia #fantasia #audiobook  #DeorumConsilia",
+    "views": 658,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FJFPnCQ0_Pg",
+    "neighbour_ratio": 3.02
+   },
+   {
+    "id": "aOzzs4mLRsE",
+    "title": "Anime Comic Ya Disponible #deorumconsilia #anime #manga #comics #aventura",
+    "views": 661,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aOzzs4mLRsE",
+    "neighbour_ratio": 2.64
+   },
+   {
+    "id": "niVPsa80l1g",
+    "title": "La Entrevista | Tahiro (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 467,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=niVPsa80l1g",
+    "neighbour_ratio": 2.28
+   },
+   {
+    "id": "Ne24U16mVCw",
+    "title": "Hija del Fuego | Audiolibro de Fantasía - Deorum Consilia #story #fantasy #audiobook #DeorumConsilia",
+    "views": 594,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ne24U16mVCw",
+    "neighbour_ratio": 2.23
+   },
+   {
+    "id": "M2qjLwOZaPI",
+    "title": "Los Combates del Valor | Audiolibro de Fantasía - Deorum Consilia #fantasia #DeorumConsilia",
+    "views": 613,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=M2qjLwOZaPI",
+    "neighbour_ratio": 2.02
+   }
+  ],
+  "videos": [
+   {
+    "id": "aDpsGYmKfcY",
+    "title": "Under the Rules of Helvaris | LGBT Romance and Mystery (Animated Story)",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aDpsGYmKfcY"
+   },
+   {
+    "id": "l6KmTMc_ewo",
+    "title": "DEORUM CONSILIA | Halloween Special 2026 👻🦇#halloween",
+    "views": 168,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=l6KmTMc_ewo"
+   },
+   {
+    "id": "D6D0yMia0AA",
+    "title": "Bajo las reglas de Helvaris | Romance LGBT y misterio (Historia animada)",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=D6D0yMia0AA"
+   },
+   {
+    "id": "uz22onSbIrQ",
+    "title": "La Entrevista | Eldric (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 46,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=uz22onSbIrQ"
+   },
+   {
+    "id": "-3NXQupc7eo",
+    "title": "La Entrevista | Tharok (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 43,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-3NXQupc7eo"
+   },
+   {
+    "id": "rXwarLeF5Ck",
+    "title": "The Interview | Mara (Part 1) | Deorum Consilia Anime #characteroftheweek #anime",
+    "views": 56,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=rXwarLeF5Ck"
+   },
+   {
+    "id": "DRo_tkLfY68",
+    "title": "La Entrevista | Aric (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 225,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=DRo_tkLfY68"
+   },
+   {
+    "id": "i80z5b_ak90",
+    "title": "The Interview | Evelina (Part 1) | Deorum Consilia Anime #characteroftheweek #anime",
+    "views": 348,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=i80z5b_ak90"
+   },
+   {
+    "id": "HVqEyvIUHaQ",
+    "title": "La Entrevista | Alaric (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 47,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=HVqEyvIUHaQ"
+   },
+   {
+    "id": "D-eDi4kUu4k",
+    "title": "La Entrevista | Dalia (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 132,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=D-eDi4kUu4k"
+   },
+   {
+    "id": "-S7TMDOwRTs",
+    "title": "The Interview | Zaidan (Part 1) | Deorum Consilia Anime #thepersonajedelasemana #anime",
+    "views": 71,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-S7TMDOwRTs"
+   },
+   {
+    "id": "niVPsa80l1g",
+    "title": "La Entrevista | Tahiro (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 467,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=niVPsa80l1g"
+   },
+   {
+    "id": "MA630ozXLWg",
+    "title": "La Entrevista | Aedan (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 58,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MA630ozXLWg"
+   },
+   {
+    "id": "8q3305c2gy8",
+    "title": "La Entrevista | Eveline (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 185,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=8q3305c2gy8"
+   },
+   {
+    "id": "TnJLTqd3dOY",
+    "title": "La Entrevista | Elara (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 259,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=TnJLTqd3dOY"
+   },
+   {
+    "id": "XX2yd2CSKZ8",
+    "title": "La Entrevista | Kaelan (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 248,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XX2yd2CSKZ8"
+   },
+   {
+    "id": "MMX3_Newo18",
+    "title": "La Entrevista | Inísel (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 248,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=MMX3_Newo18"
+   },
+   {
+    "id": "g7nkrzu5ZwY",
+    "title": "La Entrevista | Lyanna (Parte 1) | Deorum Consilia Anime  #elpersonajedelasemana #anime",
+    "views": 130,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=g7nkrzu5ZwY"
+   },
+   {
+    "id": "mXf-47QxVTM",
+    "title": "Feliz Año Nuevo ✨",
+    "views": 51,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=mXf-47QxVTM"
+   },
+   {
+    "id": "6spmk1yt9Zk",
+    "title": "¡¡¡Feliz Navidad!!! 🎄 #music #navidad",
+    "views": 74,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=6spmk1yt9Zk"
+   },
+   {
+    "id": "Y6cK-vsXUpE",
+    "title": "Rezos de Erial - Fantasía Épica | Deorum Consilia (Designios de Dioses) #music #musical #guitar",
+    "views": 1300,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Y6cK-vsXUpE"
+   },
+   {
+    "id": "aOzzs4mLRsE",
+    "title": "Anime Comic Ya Disponible #deorumconsilia #anime #manga #comics #aventura",
+    "views": 661,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=aOzzs4mLRsE"
+   },
+   {
+    "id": "wU-iXytKSBY",
+    "title": "Epic Animated Fantasy Saga - Deorum Consilia (Gods' Designs) [Volume 2]",
+    "views": 969,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wU-iXytKSBY"
+   },
+   {
+    "id": "sqGBTi3efmk",
+    "title": "Tráiler Volumen 2 |  Saga Fantasía - Deorum Consilia (Designios de Dioses) #fantasy #deorumconsilia",
+    "views": 145,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=sqGBTi3efmk"
+   },
+   {
+    "id": "fpqkhKpYy9o",
+    "title": "Lyanna - Jaula Dorada | Fantasía Épica - Deorum Consilia (Designios de Dioses) [Canción]",
+    "views": 505,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fpqkhKpYy9o"
+   },
+   {
+    "id": "bKJ0n26c0xo",
+    "title": "Inísel - La Hija del los dioses | Fantasía Épica - Deorum Consilia (Designios de Dioses) [Canción]",
+    "views": 1800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=bKJ0n26c0xo"
+   },
+   {
+    "id": "YEYJIiM-cvw",
+    "title": "Traición | Audiolibro de Fantasía - Deorum Consilia (Designios de Dioses) #fantasy #deorumconsilia",
+    "views": 252,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YEYJIiM-cvw"
+   },
+   {
+    "id": "RJTR6XXoVsw",
+    "title": "🔥 La Primera Noche: Un Destino Sellado | Audiolibro de Fantasía - Deorum Consilia",
+    "views": 59,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=RJTR6XXoVsw"
+   },
+   {
+    "id": "t9tj0smUAMc",
+    "title": "La lucha por la Libertad | Audiolibro de Fantasía - Deorum Consilia (Designios de Dioses) #short",
+    "views": 458,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=t9tj0smUAMc"
+   },
+   {
+    "id": "-9rj0fYPDnI",
+    "title": "La Elegida de los Dioses: El Destino de Inísel | Audiolibro de Fantasía - Deorum Consilia",
+    "views": 99000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=-9rj0fYPDnI"
+   },
+   {
+    "id": "iYuYbeybdtM",
+    "title": "Personajes Emblemáticos de Deorum Consilia | Fantasía Épica #audiolibro #fantasy",
+    "views": 391,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=iYuYbeybdtM"
+   },
+   {
+    "id": "fKnwRMmqDMU",
+    "title": "Secrets of an Ancestral Lineage: Liana's Inheritance | Fantasy Audiobook - Deorum Consilia",
+    "views": 25000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fKnwRMmqDMU"
+   },
+   {
+    "id": "M4wSu-feZXY",
+    "title": "Entre llamas y sombras | Capítulo 15 - Audiolibro de Fantasía, Deorum Consilia",
+    "views": 220,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=M4wSu-feZXY"
+   },
+   {
+    "id": "zSVVNSm_8Vg",
+    "title": "El Rugido del Fuego | Capítulo 29 - Audiolibro de Fantasía - Deorum Consilia (Designios de Dioses)",
+    "views": 235,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=zSVVNSm_8Vg"
+   },
+   {
+    "id": "CXxVPOVPypY",
+    "title": "Camino hacia la Boda Real | Audiolibro de Fantasía - Deorum Consilia #fantasy #story #deorumconsilia",
+    "views": 123,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=CXxVPOVPypY"
+   },
+   {
+    "id": "fi3hBAF0x8s",
+    "title": "El Eco del Miedo | Audiolibro de Fantasía - Deorum Consilia #story #fantasy #dragon #DeorumConsilia",
+    "views": 610,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fi3hBAF0x8s"
+   },
+   {
+    "id": "6rWStrbF-6A",
+    "title": "Aíma Mater | Audiolibro de Fantasía - Deorum Consilia #history #story #audiobook #DeorumConsilia",
+    "views": 125,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=6rWStrbF-6A"
+   },
+   {
+    "id": "frRF74PGefc",
+    "title": "Soundtrack, Luna Llena - Deorum Consilia. #music #DeorumConsilia #musica #song",
+    "views": 201,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=frRF74PGefc"
+   },
+   {
+    "id": "Ne24U16mVCw",
+    "title": "Hija del Fuego | Audiolibro de Fantasía - Deorum Consilia #story #fantasy #audiobook #DeorumConsilia",
+    "views": 594,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Ne24U16mVCw"
+   },
+   {
+    "id": "cN_wWwvfl4w",
+    "title": "Ciudad de Sunon | Audiolibro de Fantasía - Deorum Consilia #fantasy #audiobook #DeorumConsilia",
+    "views": 586,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=cN_wWwvfl4w"
+   },
+   {
+    "id": "Uq4dqV_LEpk",
+    "title": "Desafío en el Desierto - Audiolibro de Fantasía - Deorum Consilia #story #fantasy #DeorumConsilia",
+    "views": 562,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Uq4dqV_LEpk"
+   },
+   {
+    "id": "5zRHOeUwNkc",
+    "title": "Conspiración en las Sombras | Audiolibro de Fantasía - Deorum Consilia #fantasia #DeorumConsilia",
+    "views": 310,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=5zRHOeUwNkc"
+   },
+   {
+    "id": "KiibKm8UtlY",
+    "title": "Misterios en el Sótano | Audiolibro de Fantasía - Deorum Consilia #fantasia #DeorumConsilia",
+    "views": 297,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KiibKm8UtlY"
+   },
+   {
+    "id": "ooowFcQgldQ",
+    "title": "¡Nuevo capítulo de mi libro de fantasía!  #history #DeorumConsilia #audiobook #fantasia",
+    "views": 90,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=ooowFcQgldQ"
+   },
+   {
+    "id": "M2qjLwOZaPI",
+    "title": "Los Combates del Valor | Audiolibro de Fantasía - Deorum Consilia #fantasia #DeorumConsilia",
+    "views": 613,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=M2qjLwOZaPI"
+   },
+   {
+    "id": "Sn-K1yaS7Lo",
+    "title": "Mi Primer Amigo de Verdad | Audiolibro de Fantasía - Deorum Consilia #fantasia #DeorumConsilia",
+    "views": 346,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=Sn-K1yaS7Lo"
+   },
+   {
+    "id": "KFZMJaoLqL4",
+    "title": "Relaxing Music from the Fantasy Saga of Deorum Consilia. Música hermosa #music",
+    "views": 76,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=KFZMJaoLqL4"
+   },
+   {
+    "id": "FJFPnCQ0_Pg",
+    "title": "Reinos en Guerra | Audiolibro de Fantasía - Deorum Consilia #fantasia #audiobook  #DeorumConsilia",
+    "views": 658,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=FJFPnCQ0_Pg"
+   },
+   {
+    "id": "muEHCNMdiFI",
+    "title": "Sombras ESPECTRALES | Audiolibro de Fantasía - Deorum Consilia #fantasia  #DeorumConsilia",
+    "views": 218,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=muEHCNMdiFI"
+   },
+   {
+    "id": "PDltDD8M-j8",
+    "title": "El regalo del mar | Audiolibro de Fantasía - Deorum Consilia #DeorumConsilia #audiobook #fantasy",
+    "views": 137,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=PDltDD8M-j8"
+   }
+  ],
+  "age_months": 26.7,
+  "outliers_2x": 12,
+  "outliers_3x": 8,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": false,
+   "growing_or_reach": true,
+   "median_1k_plus": false,
+   "fading": false,
+   "single_hit": false
+  },
+  "first_upload": "20240909",
+  "total_long_videos": null
+ }
+]

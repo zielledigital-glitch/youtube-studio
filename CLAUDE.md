@@ -3,12 +3,14 @@
 Research workspace for choosing a niche for a **faceless animated YouTube channel** (3D,
 stories, curiosities, science, mysteries, visual explainers, or whatever the data shows).
 
-## Current phase: research tooling only
-- The research tool is built and tested. **Do not create a channel, write scripts or produce
-  videos** until the user explicitly starts that phase.
+## Current phase: research done, concept not chosen
+- Three research stages are done (see `research/STATUS.md`): full niche run, competitive intelligence on
+  three niches, and stage 3 on story/horror/mystery/immersive-history concepts with a 42-concept ranking.
+- **Do not create a channel, write production scripts or produce videos** until the user explicitly
+  starts that phase. The user has not chosen a concept.
 - Do not start a new research run unless the user asks for one.
-- Next step when the user asks: a full run of `youtube-niche-finder-free` with the complete seed list
-  (`.claude/skills/youtube-niche-finder-free/references/seed-queries.md`), not just the 3 test niches.
+- The user's current favorites (not final): One Shift, Fork in History, psychological horror, twist
+  endings, fictional mysteries. Keep the other niches and concepts in play.
 
 ## Start of every session
 1. `bash scripts/setup.sh` - installs or upgrades yt-dlp, pytrends and Pillow, then runs the gate
@@ -50,6 +52,7 @@ permissions, unless the user explicitly asks.
 | `reference/tubelab-research-skills/` | TubeLabHQ/youtube-research-skills (MIT), read-only source of the method |
 | `research/runs/YYYY-MM-DD/` | One folder per research run: raw data, profiles, scores, report |
 | `research/STATUS.md` | Checkpoint: what is done, what is open, next action |
+| `research/runs/*/POLICY*.md` | Official YouTube rules read (monetization, AI, inauthentic/reused, violence, kids) |
 | `templates/voice.md` | Voice profile template used by the yt-* skills |
 | `scripts/setup.sh` | Tool install / upgrade + tests |
 
@@ -59,5 +62,9 @@ permissions, unless the user explicitly asks.
 - Google Trends via pytrends often returns 429 from cloud IPs. Retry later or read
   trends.google.com by hand; never guess a direction.
 - TubeLab `get_channel` responses are ~75K characters and get saved to a file: parse, never echo.
+- yt-dlp search cannot isolate Shorts; Shorts are measured with `channel_profile.py --tab shorts` on
+  channels found by search.
+- Public RSS (`https://www.youtube.com/feeds/videos.xml?channel_id=...`) gives the last 15 upload dates
+  without the bot check; use it for cadence and as a date fallback.
 - Run `python3 .claude/skills/youtube-niche-finder-free/tests/test_gates.py` after editing
   `score_niche.py`. Every gate must PASS.

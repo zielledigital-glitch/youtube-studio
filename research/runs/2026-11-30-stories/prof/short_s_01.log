@@ -1,0 +1,63 @@
+
+  The Noctuary  @thenoctuaryfilms  (yt-dlp public channel page (shorts tab))
+    subs      43000  median      16500  reach 0.38  cv 0.33  momentum None
+    age None mo  first None  newest None  long videos 2  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+  yt-dlp failed on https://www.youtube.com/channel/UCC9TWrD2caWM1Xf1SptHlmw/shorts: ERROR: [youtube:tab] UCC9TWrD2caWM1Xf1SptHlmw: This channel does not have a shorts tab
+  could not read UCC9TWrD2caWM1Xf1SptHlmw
+
+  Mort  @MortHorror  (yt-dlp public channel page (shorts tab))
+    subs     553000  median      23500  reach 0.07  cv 0.9  momentum None
+    age None mo  first None  newest None  long videos 6  >=8min share None
+    outliers 2x: 1  3x: 0  small & growing: False
+       2.95x     112,000  Creepy HOME ALONE Horror Stories Animated
+
+  Jade Cris Beltrán  @JadeCrisBeltrán  (yt-dlp public channel page (shorts tab))
+    subs       2770  median        248  reach 1.27  cv 4.12  momentum 0.95
+    age None mo  first None  newest None  long videos 50  >=8min share None
+    outliers 2x: 12  3x: 8  small & growing: False
+      307.93x      99,000  La Elegida de los Dioses: El Destino de Inísel | Audiolibro 
+      102.67x      25,000  Secrets of an Ancestral Lineage: Liana's Inheritance | Fanta
+       6.00x         348  The Interview | Evelina (Part 1) | Deorum Consilia Anime #ch
+
+  Species | Documenting AGI  @AISpecies  (yt-dlp public channel page (shorts tab))
+    subs     475000  median      21500  reach 0.09  cv 1.47  momentum None
+    age None mo  first None  newest None  long videos 16  >=8min share None
+    outliers 2x: 3  3x: 2  small & growing: False
+      12.86x     270,000  Enslaved AI God Is The Only Good Future
+       3.38x      71,000  How could an AI, actually, take over the world? #agi #chatgp
+       2.33x      49,000  Why not just unplug a rogue AI?
+
+  Dr Bob  @Dr_Bob  (yt-dlp public channel page (shorts tab))
+    subs    1990000  median     319000  reach 0.74  cv 1.81  momentum 0.2
+    age None mo  first None  newest None  long videos 60  >=8min share None
+    outliers 2x: 13  3x: 8  small & growing: False  [FADING]
+      33.38x  12,000,000  What Does SCP-056 Do Alone While in Containment?
+      11.89x   8,000,000  SCP-001 The Prototype vs SCP-096 The Shy Guy
+      10.11x  12,000,000  SCP-1550 Militarized Pet Attacks
+
+  Joe Bartolozzi  @JoeBartolozzi  (yt-dlp public channel page (shorts tab))
+    subs    6370000  median    1900000  reach 0.28  cv 0.08  momentum None
+    age None mo  first None  newest None  long videos 3  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  Beanie Survives  @BeanieSurvives  (yt-dlp public channel page (shorts tab))
+    subs     114000  median      31000  reach 0.31  cv 0.53  momentum None
+    age None mo  first None  newest None  long videos 7  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+  yt-dlp failed on https://www.youtube.com/channel/UCGr3xDf5W2bh0l7o9BQB1oA/shorts: ERROR: [youtube:tab] UCGr3xDf5W2bh0l7o9BQB1oA: This channel does not have a shorts tab
+  could not read UCGr3xDf5W2bh0l7o9BQB1oA
+
+   Jeremy Bearimy  @JeremyBearimyTheory  (yt-dlp public channel page (shorts tab))
+    subs      68900  median      36000  reach 0.52  cv 0.06  momentum None
+    age None mo  first None  newest None  long videos 2  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  Chase Liminal  @ChaseLiminal  (yt-dlp public channel page (shorts tab))
+    subs      18800  median      31000  reach 10.22  cv 2.88  momentum 2.88
+    age None mo  first None  newest None  long videos 21  >=8min share None
+    outliers 2x: 2  3x: 2  small & growing: True
+      62.65x   2,600,000  Is this the Whispering Wyrm in the Poolrooms?
+      12.64x     569,000  Snakes AND Whispering Wyrm in the Poolrooms?!
+
+  9 profiles -> prof/short_s_01.json

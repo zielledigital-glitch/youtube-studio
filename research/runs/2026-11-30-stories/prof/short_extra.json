@@ -1,0 +1,130 @@
+[
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Mr. Creeps",
+  "channel_id": "UCbHgXazE2qRPwa2NJ8Vua4g",
+  "handle": "@MrCreeps",
+  "url": "https://www.youtube.com/channel/UCbHgXazE2qRPwa2NJ8Vua4g",
+  "videos_sampled": 6,
+  "median_views": 37000,
+  "average_views": 41166,
+  "cv": 0.64,
+  "max_views": 95000,
+  "subscribers": 1030000,
+  "reach_avg_views_per_sub": 0.04,
+  "reach_median_views_per_sub": 0.04,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "outliers": [
+   {
+    "id": "wr60zvmGJBw",
+    "title": "Don't Go To Walmart At Night... #shorts #horrorstories #creepypasta",
+    "views": 95000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wr60zvmGJBw",
+    "neighbour_ratio": 3.22
+   }
+  ],
+  "videos": [
+   {
+    "id": "eGvOaKQwKtE",
+    "title": "You must hide when it rains",
+    "views": 12000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=eGvOaKQwKtE"
+   },
+   {
+    "id": "rEYXr3eE7DI",
+    "title": "Tornado Sirens... #horrorstories #creepypasta",
+    "views": 38000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=rEYXr3eE7DI"
+   },
+   {
+    "id": "3yuUBycMPVs",
+    "title": "HELP ME",
+    "views": 43000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=3yuUBycMPVs"
+   },
+   {
+    "id": "fyvQxbll6oY",
+    "title": "The Truth About Disney... #shorts #horrorstories #creepypasta",
+    "views": 23000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=fyvQxbll6oY"
+   },
+   {
+    "id": "x4eWN3Nyxik",
+    "title": "The Legend Of The Russian Sleep Experiment #shorts #horrorstories #creepypasta",
+    "views": 36000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=x4eWN3Nyxik"
+   },
+   {
+    "id": "wr60zvmGJBw",
+    "title": "Don't Go To Walmart At Night... #shorts #horrorstories #creepypasta",
+    "views": 95000,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=wr60zvmGJBw"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 1,
+  "outliers_3x": 1,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": false,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  }
+ },
+ {
+  "source": "yt-dlp public channel page (shorts tab)",
+  "tab": "shorts",
+  "channel": "Starbreakers HFY",
+  "channel_id": "UC-q8FBnLgvuLB68nlvVJESg",
+  "handle": "@StarbreakersHFY",
+  "url": "https://www.youtube.com/channel/UC-q8FBnLgvuLB68nlvVJESg",
+  "videos_sampled": 1,
+  "median_views": 3800,
+  "average_views": 3800,
+  "cv": 0.0,
+  "max_views": 3800,
+  "subscribers": 14300,
+  "reach_avg_views_per_sub": 0.27,
+  "reach_median_views_per_sub": 0.27,
+  "median_duration_s": null,
+  "share_over_8min": null,
+  "outliers": [],
+  "videos": [
+   {
+    "id": "YMJxwUW-mls",
+    "title": "How a Single Human Outsmarted the Galaxy’s Most Advanced Warriors #hfy #sciencefiction",
+    "views": 3800,
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=YMJxwUW-mls"
+   }
+  ],
+  "age_months": null,
+  "outliers_2x": 0,
+  "outliers_3x": 0,
+  "single_hit": false,
+  "fading": false,
+  "small_growing": false,
+  "small_growing_why": {
+   "small": true,
+   "young_or_few_videos": true,
+   "growing_or_reach": false,
+   "median_1k_plus": true,
+   "fading": false,
+   "single_hit": false
+  }
+ }
+]

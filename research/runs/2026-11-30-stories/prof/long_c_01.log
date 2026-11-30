@@ -1,0 +1,52 @@
+
+  Basically Primitive  @Basically-Primitive  (yt-dlp public channel page (videos tab))
+    subs      58600  median      21500  reach 2.45  cv 2.16  momentum 0.18
+    age 6.7 mo  first 20260511  newest 20261129  long videos 105  >=8min share 1.0
+    outliers 2x: 17  3x: 12  small & growing: False  [FADING]
+      83.87x   1,300,000  Why Did Evolution Make Us Fear “Almost Humans”?
+      28.57x   1,200,000  Why Did Ancient Humans Evolve In Africa
+      27.37x   1,300,000  Why Did Evolution Keep ADHD?
+
+  Joe Bartolozzi  @JoeBartolozzi  (yt-dlp public channel page (videos tab))
+    subs    6370000  median    2300000  reach 0.4  cv 0.51  momentum 0.67
+    age 76.9 mo  first 20200706  newest 20261130  long videos 1304  >=8min share 1.0
+    outliers 2x: 6  3x: 1  small & growing: False
+       3.95x   8,100,000  How Bad Is The Most Dangerous U.S. City At Night?
+       2.26x   5,200,000  How Fast Could You Eat An Entire Grocery Store Of Food?
+       2.25x   5,400,000  How Fast You'd Die In Every Prehistoric Era
+
+  Survive History  @survivehistory  (yt-dlp public channel page (videos tab))
+    subs     416000  median     261000  reach 1.04  cv 1.02  momentum 1.01
+    age 37.5 mo  first 20231018  newest 20261109  long videos 25  >=8min share 1.0
+    outliers 2x: 4  3x: 1  small & growing: False
+       4.69x   2,200,000  Could You Survive as a Soldier in Napoleon's Army?
+       2.67x     545,000  Could You Survive the Battle of Waterloo?
+       2.64x     578,000  Napoleon’s Tactics in This Movie Would Get Everyone Killed
+  yt-dlp failed on https://www.youtube.com/watch?v=5CRd0FAOyPw: ERROR: [youtube] 5CRd0FAOyPw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+  yt-dlp failed on https://www.youtube.com/watch?v=OIIqm1TWm5g: ERROR: [youtube] OIIqm1TWm5g: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+
+  Paint Professor  @ThePaintProf  (yt-dlp public channel page (videos tab))
+    subs     209000  median      66000  reach 2.3  cv 2.34  momentum 1.51
+    age None mo  first None  newest None  long videos 41  >=8min share 0.95
+    outliers 2x: 11  3x: 9  small & growing: False
+      88.24x   3,000,000  POV: You're About To Experience Natural Selection
+      15.31x     245,000  Every Real-Life Buff That’s Actually a Debuff
+      13.77x     599,000  POV: You're About To Experience Evolution
+
+  POVThruTime  @POVThruTime  (yt-dlp public channel page (videos tab))
+    subs       1620  median       3200  reach 8.62  cv 2.54  momentum 0.91
+    age 3.8 mo  first 20260808  newest 20261015  long videos 24  >=8min share 1.0
+    outliers 2x: 7  3x: 6  small & growing: True
+      18.48x     170,000  POV: You Enlist The Day After 9/11
+       5.00x      70,000  POV: You Are a Soldier in Vietnam
+       4.64x       5,100  POV - You Enlist The Day After Watching Top Gun - 1986
+
+  Kit vs The End  @KitVsTheEnd  (yt-dlp public channel page (videos tab))
+    subs      17600  median      26000  reach 5.95  cv 2.93  momentum None
+    age 1.5 mo  first 20261014  newest 20261128  long videos 19  >=8min share 1.0
+    outliers 2x: 4  3x: 3  small & growing: True
+      45.16x   1,400,000  I Survived 100 Days On A Zombie Cruise Ship. The Final Day C
+       5.00x      50,000  Zombie Outbreak: Ep. 1 [Day 14/100] Surviving A Zombie Apoca
+       4.89x     132,000  Zombie Outbreak: Hundreds Of Zombies Pull The Anchor Of A Fl
+
+  6 profiles -> prof/long_c_01.json

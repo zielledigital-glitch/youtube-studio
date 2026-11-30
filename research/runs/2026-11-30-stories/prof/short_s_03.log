@@ -1,0 +1,45 @@
+  yt-dlp failed on https://www.youtube.com/channel/UCZsRpezCs5MchnCfd_RRLyw/shorts: ERROR: [youtube:tab] UCZsRpezCs5MchnCfd_RRLyw: This channel does not have a shorts tab
+  could not read UCZsRpezCs5MchnCfd_RRLyw
+
+  IMR Scary Tales  @IMRScaryTales  (yt-dlp public channel page (shorts tab))
+    subs    1250000  median      14000  reach 0.02  cv 1.0  momentum 1.49
+    age None mo  first None  newest None  long videos 39  >=8min share None
+    outliers 2x: 4  3x: 1  small & growing: False
+       3.56x      98,000  You know about Smurl Family?| IMR Scary Tales #terrifyingtal
+       2.58x      31,000  I fell for her seductive Pictures #scarystories  #terrifying
+       2.48x     123,000  The Nun in the Subway | IMR Scary Tales #thenun2 #scary #ani
+  yt-dlp failed on https://www.youtube.com/channel/UCZw9yuzRJV5itMb60or5bcg/shorts: ERROR: [youtube:tab] UCZw9yuzRJV5itMb60or5bcg: This channel does not have a shorts tab
+  could not read UCZw9yuzRJV5itMb60or5bcg
+  yt-dlp failed on https://www.youtube.com/channel/UC_7R-sfi7bi8dkzmSlBdUVw/shorts: ERROR: [youtube:tab] UC_7R-sfi7bi8dkzmSlBdUVw: This channel does not have a shorts tab
+  could not read UC_7R-sfi7bi8dkzmSlBdUVw
+  yt-dlp failed on https://www.youtube.com/channel/UC_FStSURaDad8-xo6jH1j4Q/shorts: ERROR: [youtube:tab] UC_FStSURaDad8-xo6jH1j4Q: This channel does not have a shorts tab
+  could not read UC_FStSURaDad8-xo6jH1j4Q
+  yt-dlp failed on https://www.youtube.com/channel/UC_JJJjiC7x9bd2w4BkVlQOA/shorts: ERROR: [youtube:tab] UC_JJJjiC7x9bd2w4BkVlQOA: This channel does not have a shorts tab
+  could not read UC_JJJjiC7x9bd2w4BkVlQOA
+  yt-dlp failed on https://www.youtube.com/channel/UC_tegnbcO_Qv-5AUZ-9k7QA/shorts: ERROR: [youtube:tab] UC_tegnbcO_Qv-5AUZ-9k7QA: This channel does not have a shorts tab
+  could not read UC_tegnbcO_Qv-5AUZ-9k7QA
+
+  INSOMNIO  @insomnio.paranormal  (yt-dlp public channel page (shorts tab))
+    subs     941000  median       5400  reach 0.01  cv 0.36  momentum 0.85
+    age None mo  first None  newest None  long videos 60  >=8min share None
+    outliers 2x: 3  3x: 0  small & growing: False
+       2.28x      14,000  The OXXO Stranger: A True Story 🕯️ #horror #urbanlegends #in
+       2.00x       8,800  My real encounter with a Tlahuelpuchi 👺 #legends #horror #me
+       2.00x      10,000  I discovered my mother's secret #paranormal #horror #huaypek
+
+  Foxymations  @foxymations3671  (yt-dlp public channel page (shorts tab))
+    subs     655000  median     442000  reach 1.05  cv 0.96  momentum 1.11
+    age None mo  first None  newest None  long videos 23  >=8min share None
+    outliers 2x: 3  3x: 1  small & growing: False
+       3.91x   3,000,000  Pipe swinging in the basement. #horror #animation #analoghor
+       2.88x   1,700,000  The Wolf.... #vhs #story #horror #edit #shorts
+       2.20x   1,400,000  The Wolf is back... #vhs #scary #horror
+  yt-dlp failed on https://www.youtube.com/channel/UCdvbGznFEcB7E3IS7Wo-F7A/shorts: ERROR: [youtube:tab] UCdvbGznFEcB7E3IS7Wo-F7A: This channel does not have a shorts tab
+  could not read UCdvbGznFEcB7E3IS7Wo-F7A
+
+  What If Effect  @What_If_Effect  (yt-dlp public channel page (shorts tab))
+    subs       5780  median       2300  reach 0.69  cv 0.91  momentum None
+    age None mo  first None  newest None  long videos 3  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  4 profiles -> prof/short_s_03.json

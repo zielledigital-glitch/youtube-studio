@@ -1,0 +1,280 @@
+[
+ {
+  "niche": "MYST [short]",
+  "format": "MYST",
+  "language": "mixed (mostly en)",
+  "verdict": "PROMISING",
+  "why": "signal on several channels but a gate is not met: channels 6<8, small growing 1<2, demand 48<50",
+  "opportunity": 60,
+  "scores": {
+   "demand": 48,
+   "breakout": 100,
+   "openness": 55,
+   "money_signal": 32,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 6,
+   "median_of_channel_medians": 28000,
+   "channels_with_3x_outlier": [
+    "Blue Ryai",
+    "Dr Bob",
+    "Chase Liminal",
+    "Serial Clips",
+    "Custki",
+    "Jade Cris Beltrán"
+   ],
+   "channels_with_2x_outlier": 6,
+   "small_growing": [
+    "Chase Liminal"
+   ],
+   "channels_over_1M_subs": 2,
+   "fading": [
+    "Dr Bob",
+    "Serial Clips",
+    "Custki"
+   ],
+   "openness_tubelab_formula": 55,
+   "openness_median_reach": 69,
+   "channels_from_relevance_search": 4,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "2/6",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: fiction entertainment. difficulty 3: 3D/2D environments (backrooms, liminal). risk medium: horror rules; reused-asset risk in liminal compilations."
+  },
+  "excluded": [
+   "Chase Liminal: reach 10.22 > 3x sample median, left out of Openness",
+   "Custki: reach 3.16 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "HORROR [short]",
+  "format": "HORROR",
+  "language": "mixed (mostly en)",
+  "verdict": "CROWDED",
+  "why": "openness 6, no small channel breaking in",
+  "opportunity": 47,
+  "scores": {
+   "demand": 34,
+   "breakout": 100,
+   "openness": 6,
+   "money_signal": 32,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 10,
+   "median_of_channel_medians": 10300,
+   "channels_with_3x_outlier": [
+    "Wansee Entertainment",
+    "IMR Scary Tales",
+    "Broccoli Animations",
+    "Horror Shorts Party",
+    "Foxymations",
+    "Arandano 13 (Animado)",
+    "MomentoCreepy"
+   ],
+   "channels_with_2x_outlier": 10,
+   "small_growing": [],
+   "channels_over_1M_subs": 3,
+   "fading": [],
+   "openness_tubelab_formula": 6,
+   "openness_median_reach": 12,
+   "channels_from_relevance_search": 16,
+   "tubelab_market_size_formula": 100,
+   "channels_showing_non_ad_income": "8/24",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: teen-skewing horror that some advertisers avoid (same call as the first run). difficulty 3: 2D character animation. risk medium: violence/shock rules, kid-appeal risk if the art looks childish."
+  },
+  "excluded": [
+   "Foxymations: reach 1.05 > 3x sample median, left out of Openness",
+   "MomentoCreepy: reach 1.96 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "FORK [short]",
+  "format": "FORK",
+  "language": "mixed (mostly en)",
+  "verdict": "CROWDED",
+  "why": "openness 12, no small channel breaking in",
+  "opportunity": 42,
+  "scores": {
+   "demand": 16,
+   "breakout": 75,
+   "openness": 12,
+   "money_signal": 54,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 5,
+   "median_of_channel_medians": 3000,
+   "channels_with_3x_outlier": [
+    "Survive History",
+    "K12",
+    "Wild Instinct",
+    "Species | Documenting AGI",
+    "Galactic Highway"
+   ],
+   "channels_with_2x_outlier": 5,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [
+    "K12"
+   ],
+   "openness_tubelab_formula": 15,
+   "openness_median_reach": 12,
+   "channels_from_relevance_search": 12,
+   "tubelab_market_size_formula": 91,
+   "channels_showing_non_ad_income": "3/17",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "medium",
+   "notes": "tier: adult history/survival. difficulty 3. risk medium: deaths and disasters must stay non-graphic (advertiser violence rules)."
+  },
+  "excluded": [
+   "Survive History: reach 1.1 > 3x sample median, left out of Openness",
+   "K12: reach 1.43 > 3x sample median, left out of Openness"
+  ],
+  "notes": []
+ },
+ {
+  "niche": "TWIST [short]",
+  "format": "TWIST",
+  "language": "mixed (mostly en)",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 3 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 38,
+  "scores": {
+   "demand": 47,
+   "breakout": 45,
+   "openness": 3,
+   "money_signal": 31,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 3,
+   "median_of_channel_medians": 26000,
+   "channels_with_3x_outlier": [
+    "Gue Punya Cerita",
+    "Aura tales",
+    "Gelo Stories"
+   ],
+   "channels_with_2x_outlier": 3,
+   "small_growing": [],
+   "channels_over_1M_subs": 1,
+   "fading": [],
+   "openness_tubelab_formula": 5,
+   "openness_median_reach": 3,
+   "channels_from_relevance_search": 5,
+   "tubelab_market_size_formula": 22,
+   "channels_showing_non_ad_income": "2/7",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 2,
+   "policy_risk": "medium",
+   "notes": "tier: fiction entertainment, no buying intent. difficulty 2: narration over stills. risk medium: comments on sampled channels flag AI narration and stories recycled across channels."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "SHIFT [short]",
+  "format": "SHIFT",
+  "language": "mixed (mostly en)",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 2 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 25,
+  "scores": {
+   "demand": 0,
+   "breakout": 15,
+   "openness": 19,
+   "money_signal": 59,
+   "production_ease": 60
+  },
+  "evidence": {
+   "channels_scored": 2,
+   "median_of_channel_medians": 670,
+   "channels_with_3x_outlier": [
+    "Brass & Blood"
+   ],
+   "channels_with_2x_outlier": 1,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": 20,
+   "openness_median_reach": 19,
+   "channels_from_relevance_search": 14,
+   "tubelab_market_size_formula": 1,
+   "channels_showing_non_ad_income": "6/14",
+   "median_share_videos_8min_plus": 0,
+   "trend": "flat"
+  },
+  "judgment": {
+   "advertiser_tier": "medium",
+   "production_difficulty": 3,
+   "policy_risk": "low",
+   "notes": "tier: adult history/general interest. difficulty 3: custom 2D or AI stills with consistent style. risk low: everyday work, educational framing."
+  },
+  "excluded": [],
+  "notes": []
+ },
+ {
+  "niche": "HFY [short]",
+  "format": "HFY",
+  "language": "mixed (mostly en)",
+  "verdict": "INSUFFICIENT DATA",
+  "why": "only 0 on-topic channels profiled; need 5 to score, 8 to validate",
+  "opportunity": 24,
+  "scores": {
+   "demand": null,
+   "breakout": 0,
+   "openness": null,
+   "money_signal": 25,
+   "production_ease": 80
+  },
+  "evidence": {
+   "channels_scored": 0,
+   "median_of_channel_medians": null,
+   "channels_with_3x_outlier": [],
+   "channels_with_2x_outlier": 0,
+   "small_growing": [],
+   "channels_over_1M_subs": 0,
+   "fading": [],
+   "openness_tubelab_formula": null,
+   "openness_median_reach": null,
+   "channels_from_relevance_search": 1,
+   "tubelab_market_size_formula": null,
+   "channels_showing_non_ad_income": "0/4",
+   "median_share_videos_8min_plus": 0,
+   "trend": "not checked"
+  },
+  "judgment": {
+   "advertiser_tier": "low",
+   "production_difficulty": 2,
+   "policy_risk": "high",
+   "notes": "tier: fiction entertainment. difficulty 2: one still + AI voice for 30-90 min. risk high: TubeLab comments on the sampled outlier say the stories are \"copied and recycled on different channels\" and criticise AI narration; this is the mass-produced pattern the inauthentic-content policy names."
+  },
+  "excluded": [],
+  "notes": []
+ }
+]

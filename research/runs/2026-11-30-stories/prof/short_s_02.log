@@ -1,0 +1,61 @@
+
+  Kit vs The End  @KitVsTheEnd  (yt-dlp public channel page (shorts tab))
+    subs      17600  median       1000  reach 0.07  cv 0.45  momentum None
+    age None mo  first None  newest None  long videos 9  >=8min share None
+    outliers 2x: 2  3x: 0  small & growing: False
+       2.55x       2,300  Zombie Outbreak: (Part 1) You Lock Your Door (Day 0/100) #zo
+       2.44x       2,200  Zombie Outbreak: (Part 2) The Voice On The Phone (Day 1/100)
+
+  Kris Archives  @krisarchives_analog  (yt-dlp public channel page (shorts tab))
+    subs      77500  median     160000  reach 2.01  cv 0.34  momentum None
+    age None mo  first None  newest None  long videos 3  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: True
+  yt-dlp failed on https://www.youtube.com/channel/UCRW15el9Xi8rdLAg9Wx8yuA/shorts: ERROR: [youtube:tab] UCRW15el9Xi8rdLAg9Wx8yuA: This channel does not have a shorts tab
+  could not read UCRW15el9Xi8rdLAg9Wx8yuA
+
+  Wansee Entertainment  @WanseeEntertainment  (yt-dlp public channel page (shorts tab))
+    subs    1840000  median      15000  reach 0.01  cv 1.26  momentum 0.86
+    age None mo  first None  newest None  long videos 25  >=8min share None
+    outliers 2x: 3  3x: 2  small & growing: False
+       6.26x     144,000  I gave her a ride, but she was.....
+       3.96x     111,000  a ghost falling into the water #shorts
+       2.86x      73,000  The Fortuneteller Horror Story Animated #shorts
+  yt-dlp failed on https://www.youtube.com/channel/UCUAy7-6tGMZz_Wy8SKeDTbg/shorts: ERROR: [youtube:tab] UCUAy7-6tGMZz_Wy8SKeDTbg: This channel does not have a shorts tab
+  could not read UCUAy7-6tGMZz_Wy8SKeDTbg
+
+  Gelo Stories  @GeloStories98  (yt-dlp public channel page (shorts tab))
+    subs     784000  median      42500  reach 0.11  cv 1.24  momentum 0.51
+    age None mo  first None  newest None  long videos 60  >=8min share None
+    outliers 2x: 16  3x: 10  small & growing: False
+      15.79x     521,000  Your House Is What You Hate Most!
+      12.03x     457,000  IN THIS TOWN, THE FLOOR NEVER STOPS MOVING!!!
+       9.05x     353,000  IF YOUR PET DIES, DON T BURY IT IN THE WOODS!!!
+
+  Wild Instinct  @Wild_Instinct-MVP  (yt-dlp public channel page (shorts tab))
+    subs       6900  median       1550  reach 0.34  cv 1.2  momentum 1.2
+    age None mo  first None  newest None  long videos 56  >=8min share None
+    outliers 2x: 7  3x: 4  small & growing: False
+      54.64x      10,000  The Biggest Problem With Zombie Islands! #Shorts #ZombieApoc
+       8.48x      15,000  Your Zombie Base Could Become a Coffin 💀 #ZombieSurvival #Ap
+       6.61x       7,100  The Safest Zombie Base Is Actually a Trap! #Shorts #Zombies 
+
+  MedievalMadness  @medievalmadnesss  (yt-dlp public channel page (shorts tab))
+    subs     509000  median      58000  reach 0.62  cv 2.23  momentum None
+    age None mo  first None  newest None  long videos 9  >=8min share None
+    outliers 2x: 2  3x: 1  small & growing: False  [ONE HIT CARRIES IT]
+      44.23x   2,300,000  Here's What 16 Generations of Inbreeding Looks Like...
+       2.10x     109,000  This Medieval Weapon Inflicted Deadly Damage...
+  yt-dlp failed on https://www.youtube.com/channel/UCXMvwFJxTp-fLF1k6qABrxg/shorts: ERROR: [youtube:tab] UCXMvwFJxTp-fLF1k6qABrxg: This channel does not have a shorts tab
+  could not read UCXMvwFJxTp-fLF1k6qABrxg
+
+  Worlds Before Us  @WorldsBeforeUsofficial  (yt-dlp public channel page (shorts tab))
+    subs      51200  median       2000  reach 0.04  cv 0.0  momentum None
+    age None mo  first None  newest None  long videos 1  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  Nobody Gets In  @NobodyGetsIn  (yt-dlp public channel page (shorts tab))
+    subs      74400  median      35000  reach 0.44  cv 0.09  momentum None
+    age None mo  first None  newest None  long videos 3  >=8min share None
+    outliers 2x: 0  3x: 0  small & growing: False
+
+  8 profiles -> prof/short_s_02.json
