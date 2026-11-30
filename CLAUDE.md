@@ -3,14 +3,20 @@
 Research workspace for choosing a niche for a **faceless animated YouTube channel** (3D,
 stories, curiosities, science, mysteries, visual explainers, or whatever the data shows).
 
-## Current phase: research done, concept not chosen
-- Three research stages are done (see `research/STATUS.md`): full niche run, competitive intelligence on
-  three niches, and stage 3 on story/horror/mystery/immersive-history concepts with a 42-concept ranking.
-- **Do not create a channel, write production scripts or produce videos** until the user explicitly
-  starts that phase. The user has not chosen a concept.
+## Current phase: niche and concept research DONE; next is studio infrastructure
+- Niche and concept research is finished (three stages, see `research/STATUS.md`): full niche run,
+  competitive intelligence on three niches, and stage 3 with a 42-concept ranking. All 42 concepts, all
+  video ideas, raw data, sources and reports stay in the repo and stay in play.
+- **Next stage:** build the technical and creative infrastructure of the AI animation studio (skills,
+  free tools, agents, pipeline, small neutral tests). It starts only when the user asks for it.
+- **Do not create a channel, publish anything or produce an official episode** until the user approves
+  a concept and a creative direction. The user has not chosen a concept.
 - Do not start a new research run unless the user asks for one.
-- The user's current favorites (not final): One Shift, Fork in History, psychological horror, twist
-  endings, fictional mysteries. Keep the other niches and concepts in play.
+- The user's current preferences (not final, other concepts stay in play): One Shift, Fork in History,
+  animated psychological horror, twist-ending stories, fictional mysteries, Night Shift Logs, Wrong Century,
+  Rules of the Place, The Last Archivist.
+- Never change scores in `research/runs/2026-11-30-stories/concepts_scores.tsv` or `ranking.md` to favor
+  these preferences. The ranking is a judgment score set before the preferences were recorded.
 
 ## Start of every session
 1. `bash scripts/setup.sh` - installs or upgrades yt-dlp, pytrends and Pillow, then runs the gate

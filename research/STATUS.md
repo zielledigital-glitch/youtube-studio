@@ -1,8 +1,14 @@
-# Status · 2026-11-30 (stage 3 done)
+# Status · 2026-11-30 (niche and concept research done)
 
 ## Phase
-Full research run done (2026-11-30, `research/runs/2026-11-30-full/`). **No niche chosen, no channel
-and no videos yet.** The user decides the niche; wait for them before any production work.
+**Niche and concept research is done** (three stages, all on 2026-11-30, merged into main).
+**Next stage: build the technical and creative infrastructure of the AI animation studio**, when the user
+asks. No concept chosen, no channel, no videos, nothing published.
+
+User's current preferences (recorded 2026-11-30, not final; the other 33 concepts stay in play):
+One Shift, Fork in History, animated psychological horror, twist-ending stories, fictional mysteries,
+Night Shift Logs, Wrong Century, Rules of the Place, The Last Archivist.
+The 42-concept scores in `research/runs/2026-11-30-stories/` were not changed to favor them.
 
 ## Done
 - Installed and read: Jakeschincariol/youtube-agent-skill (11 `yt-*` skills) and
@@ -42,6 +48,7 @@ and no videos yet.** The user decides the niche; wait for them before any produc
   Suggested to test first (not decided): Fork in History/Wrong Century, Night Shift Logs, Rules of the Place
   or The Last Archivist. Official rules on fictional violence and kids in `POLICY-HORROR.md`.
 - PR #1 (first run + CI) merged into main on 2026-11-30.
+- PR #2 (stage 3) merged into main on 2026-11-30.
 
 ## Open
 - Three verdicts sit exactly on the fading gate (history maps 6/12, EN what-if 6/12, ES what-if 4/7).
@@ -54,8 +61,7 @@ and no videos yet.** The user decides the niche; wait for them before any produc
 
 ## Next action (only when the user asks)
 1. `bash scripts/setup.sh`
-2. User compares the 42 concepts in `research/runs/2026-11-30-stories/RELATORIO-HISTORIAS.md` and picks one, or asks for a follow-up
-   (suggested: one script + a 60-second technical pilot per finalist with the free tools, still without a channel), or:
-   equal-size PT/ES discovery, comment reads on top outliers, or a free-tier production test
-   (Wan 2.2 / Kokoro / Remotion) before choosing.
-No channel creation or video production yet.
+2. Studio infrastructure stage: production skills (HyperFrames, Remotion, generative-media), free cloud
+   tools (Wan 2.2 on Kaggle/Colab/ZeroGPU, Kokoro, Faster Whisper, FFmpeg, Blender), a reusable agent team,
+   the production pipeline with checkpoints, and small neutral technical tests. No official episode.
+3. The user still picks a concept and approves a creative direction before any channel or episode.
