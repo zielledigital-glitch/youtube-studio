@@ -31,6 +31,9 @@ masters, all stage files, library sheets
 Last gate before the person; never approves on the person's behalf. Hand off through the stage files and `state.json`, not through memory; write what the next
 agent needs at the top of your stage file under "Handoff".
 
+## Added responsibilities (2026-12-01)
+Scope since 2026-12-01: TECHNICAL QA only (resolution, fps, codec, sync, audio, captions, framing, render faults, file continuity). Artistic quality is judged by art-qa; a technical PASS is never reported as artistic approval.
+
 ## Hard limits (every studio agent)
 - Free tools only. Never call paid APIs, buy or spend credits, start trials, or use TubeLab `search_*`
   tools. HyperFrames projects keep `.hyperframes/credit-limit.json` at 0; never raise it.

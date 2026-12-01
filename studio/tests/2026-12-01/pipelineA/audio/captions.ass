@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6C9,&H0059A2FF,&H00101418,&H64000000,1,0,0,0,100,100,0,0,1,4,2,2,80,80,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:01.37,Cap,,0,0,0,,{\k22}Every {\k38}night, {\k24}he {\k28}takes
+Dialogue: 0,0:00:01.37,0:00:02.31,Cap,,0,0,0,,{\k22}the {\k26}same {\k34}alley.
+Dialogue: 0,0:00:02.65,0:00:03.99,Cap,,0,0,0,,{\k30}Tonight, {\k10}the {\k24}far {\k32}lamp
+Dialogue: 0,0:00:03.99,0:00:04.95,Cap,,0,0,0,,{\k20}is {\k34}already {\k30}on.

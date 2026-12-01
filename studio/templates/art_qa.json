@@ -1,0 +1,12 @@
+{"clip": "path/to/master.mp4", "reviewer": "quality-assurance (art)", "date": "YYYY-MM-DD",
+ "scores": {
+  "character_design": {"score": null, "evidence": ""}, "anatomy": {"score": null, "evidence": ""},
+  "expressiveness": {"score": null, "evidence": ""}, "motion_naturalness": {"score": null, "evidence": ""},
+  "visual_consistency": {"score": null, "evidence": ""}, "set_quality": {"score": null, "evidence": ""},
+  "materials_textures": {"score": null, "evidence": ""}, "lighting": {"score": null, "evidence": ""},
+  "cinematic_direction": {"score": null, "evidence": ""}, "composition": {"score": null, "evidence": ""},
+  "physical_interaction": {"score": null, "evidence": ""}, "narrative_continuity": {"score": null, "evidence": ""},
+  "rhythm": {"score": null, "evidence": ""}, "visual_identity": {"score": null, "evidence": ""},
+  "immersion": {"score": null, "evidence": ""}, "professional_finish": {"score": null, "evidence": ""}},
+ "critical_defects": [],
+ "not_applicable": []}

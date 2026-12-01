@@ -1,2 +1,0 @@
-origin: calesthio/generative-media-skills@8c85352d5d75d4dcbe58480bd138e37b9742bab1 skills/providers/video-generation/video-generation-gateways
-installed_by: scripts/install_skills.sh

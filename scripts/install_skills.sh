@@ -54,7 +54,7 @@ remotion-video-composition threejs-scene-composition audio-mixing-mastering capt
 sound-design-foley music-supervision-scoring video-to-audio-foley 3d-asset-production anime-animation-production
 cinematic-trailer-production social-short-production documentary-montage-production alibaba-wan-video ltx-2-video
 tencent-hunyuanvideo kokoro-tts ace-step qwen3-tts resemble-chatterbox tencent-hunyuan3d black-forest-labs-flux
-video-generation-gateways image-generation-gateways"
+"
 for s in $GM_SKILLS; do
   src="$(find "$TMP/gm/skills" -type d -name "$s" | head -1)"
   [ -n "$src" ] || { echo "missing $s" >&2; exit 1; }

@@ -1,0 +1,200 @@
+{
+ "source": "yt-dlp --flat-playlist https://www.youtube.com/@zackdfilms/shorts (2026-12-01)",
+ "total_listed": 4262,
+ "method": "8 strata by list position (0=newest), top 3 by views each",
+ "sample": [
+  {
+   "pos": 215,
+   "stratum": 0,
+   "id": "0BZ1C83I2R4",
+   "title": "How Electrical Outlets Work 🤔",
+   "views": 79000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/0BZ1C83I2R4/oardefault.jpg"
+  },
+  {
+   "pos": 280,
+   "stratum": 0,
+   "id": "MSPVq-5sbCg",
+   "title": "Toucan Gets A Custom Artificial Beak 😌",
+   "views": 76000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/MSPVq-5sbCg/oardefault.jpg"
+  },
+  {
+   "pos": 257,
+   "stratum": 0,
+   "id": "CRGWDiIgMZ4",
+   "title": "How Cookiecutter Sharks Bite Whales 😨",
+   "views": 62000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/CRGWDiIgMZ4/oardefault.jpg"
+  },
+  {
+   "pos": 738,
+   "stratum": 1,
+   "id": "SGgYDfeHYXA",
+   "title": "Flying A Plane With No Pilot 😱",
+   "views": 73000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/SGgYDfeHYXA/oardefault.jpg"
+  },
+  {
+   "pos": 737,
+   "stratum": 1,
+   "id": "9h2K1ny5REg",
+   "title": "Catfish Tricks Another Fish Into Adoption 🤨",
+   "views": 62000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/9h2K1ny5REg/oardefault.jpg"
+  },
+  {
+   "pos": 756,
+   "stratum": 1,
+   "id": "7i6ok0llYUc",
+   "title": "The Simple Experiment About Happiness ☺️",
+   "views": 59000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/7i6ok0llYUc/oardefault.jpg"
+  },
+  {
+   "pos": 1385,
+   "stratum": 2,
+   "id": "F4s828fAnQw",
+   "title": "How These Energy Saving Stairs Work 😮",
+   "views": 73000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/F4s828fAnQw/oardefault.jpg"
+  },
+  {
+   "pos": 1289,
+   "stratum": 2,
+   "id": "mZ5NaDqTDs0",
+   "title": "What Happens When A Military Dog Breaks A Tooth 🤔",
+   "views": 62000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/mZ5NaDqTDs0/oardefault.jpg"
+  },
+  {
+   "pos": 1097,
+   "stratum": 2,
+   "id": "1vrlOzczzkA",
+   "title": "He Used Water Filled Tubes To Block A Flood 😮",
+   "views": 59000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/1vrlOzczzkA/oardefault.jpg"
+  },
+  {
+   "pos": 2047,
+   "stratum": 3,
+   "id": "nRkSG1M3zms",
+   "title": "How A Fly-Powered Plane Works 😨",
+   "views": 94000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/nRkSG1M3zms/oardefault.jpg"
+  },
+  {
+   "pos": 1959,
+   "stratum": 3,
+   "id": "iFCaw7dfyaI",
+   "title": "The Boy With The Empty Pot 😮",
+   "views": 91000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/iFCaw7dfyaI/oardefault.jpg"
+  },
+  {
+   "pos": 1891,
+   "stratum": 3,
+   "id": "7OvwC_oF8jE",
+   "title": "Can You Outrun Night Forever? 🤔",
+   "views": 86000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/7OvwC_oF8jE/oardefault.jpg"
+  },
+  {
+   "pos": 2263,
+   "stratum": 4,
+   "id": "GYZ1JGPDsa8",
+   "title": "An Island Of Toenail Clippings? 🤮",
+   "views": 140000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/GYZ1JGPDsa8/oardefault.jpg"
+  },
+  {
+   "pos": 2517,
+   "stratum": 4,
+   "id": "wUWuhmvibfs",
+   "title": "Why One Shooter Gets A Blank Round 😧",
+   "views": 139000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/wUWuhmvibfs/oardefault.jpg"
+  },
+  {
+   "pos": 2435,
+   "stratum": 4,
+   "id": "-EwfDoNcfMc",
+   "title": "The Indestructible Sword Paradox 🤯",
+   "views": 114000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/-EwfDoNcfMc/oardefault.jpg"
+  },
+  {
+   "pos": 3100,
+   "stratum": 5,
+   "id": "dOn3rgeW1Jg",
+   "title": "Tootsie Rolls Used In War? 🤨",
+   "views": 125000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/dOn3rgeW1Jg/oardefault.jpg"
+  },
+  {
+   "pos": 2718,
+   "stratum": 5,
+   "id": "tXfQ6cFf9Ek",
+   "title": "How Cheating Dice Work 🤔",
+   "views": 105000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/tXfQ6cFf9Ek/oardefault.jpg"
+  },
+  {
+   "pos": 2993,
+   "stratum": 5,
+   "id": "RLoZ9UimZ2c",
+   "title": "Tarantulas Keep Frogs As Pets? 😮",
+   "views": 98000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/RLoZ9UimZ2c/oardefault.jpg"
+  },
+  {
+   "pos": 3696,
+   "stratum": 6,
+   "id": "c5G_25dhoeU",
+   "title": "How Long Are Your Blood Vessels? 🤔",
+   "views": 158000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/c5G_25dhoeU/oardefault.jpg"
+  },
+  {
+   "pos": 3521,
+   "stratum": 6,
+   "id": "ciIAcD4eXsI",
+   "title": "Could Ancient Armor Stop Bullets? 🤔",
+   "views": 157000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/ciIAcD4eXsI/oardefault.jpg"
+  },
+  {
+   "pos": 3728,
+   "stratum": 6,
+   "id": "9xbEWoPQ2zE",
+   "title": "Bone Grafting Explained 🤔",
+   "views": 123000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/9xbEWoPQ2zE/oardefault.jpg"
+  },
+  {
+   "pos": 3747,
+   "stratum": 7,
+   "id": "ttuKeS5k4Uo",
+   "title": "How Stitches Work 😯",
+   "views": 255000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/ttuKeS5k4Uo/oardefault.jpg"
+  },
+  {
+   "pos": 3736,
+   "stratum": 7,
+   "id": "yGw0nhlUtkQ",
+   "title": "How Splinters Get Unstuck 😲",
+   "views": 217000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/yGw0nhlUtkQ/oardefault.jpg"
+  },
+  {
+   "pos": 4083,
+   "stratum": 7,
+   "id": "rRAmNz6G3Tk",
+   "title": "The Reason The McFlurry Spoon Looks Weird 😮",
+   "views": 167000000,
+   "thumbnail_url": "https://i.ytimg.com/vi/rRAmNz6G3Tk/oardefault.jpg"
+  }
+ ],
+ "note": "Individual thumbnails not stored (third-party images); a reduced contact sheet is kept for analysis only."
+}

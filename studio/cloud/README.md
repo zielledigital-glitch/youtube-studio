@@ -7,6 +7,7 @@ person's own account. Status: **UNTESTED** until the person completes `studio/do
 | File | What | Where |
 |---|---|---|
 | `wan2gp_free_gpu.ipynb` | Wan 2.2 TI2V-5B / I2V and other WanGP models; web UI via Gradio share link, or headless `--process` | Kaggle (GPU T4x2/P100) or Colab (T4) |
+| `blender_gpu_render.ipynb` | Cycles GPU render of packed .blend shots (Pipeline A speed fix) | Kaggle or Colab |
 | `wan2gp_jobs/` | Exported WanGP job JSON/ZIP files, versioned so a shot can be regenerated | repo |
 
 Rules: no tokens inside notebooks; record every run (date, GPU, model, settings, seconds, quota used)

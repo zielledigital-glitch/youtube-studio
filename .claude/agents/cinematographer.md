@@ -32,6 +32,9 @@ updated `04_storyboard.yaml`, notes in `05_visual_direction.md`
 Partners with storyboard-artist and animation-director. Hand off through the stage files and `state.json`, not through memory; write what the next
 agent needs at the top of your stage file under "Handoff".
 
+## Added responsibilities (2026-12-01)
+Lighting design per scene from the style formula (key/fill/rim/practicals with colour temperatures), lens per shot, depth of field, camera paths for 16:9 and separately for 9:16; reviews stills before any long render.
+
 ## Hard limits (every studio agent)
 - Free tools only. Never call paid APIs, buy or spend credits, start trials, or use TubeLab `search_*`
   tools. HyperFrames projects keep `.hyperframes/credit-limit.json` at 0; never raise it.

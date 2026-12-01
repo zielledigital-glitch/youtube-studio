@@ -1,4 +1,21 @@
-# Tool matrix (checked 2026-11-30)
+# Tool matrix (checked 2026-11-30, updated 2026-12-01)
+
+**2026-12-01 update.** Pipeline A (3D) tools added and tested; see
+`studio/reports/2026-12-01/04_TOOLS_RESEARCH.md` for the full candidate list (rigging, mocap, image-to-3D,
+video models, licences) and `05_PIPELINES.md` for the comparison.
+
+| Tool | Licence | Status 2026-12-01 | Measured |
+|---|---|---|---|
+| MPFB 2.0.18 (Blender extension) | GPL-3 code (tool, not shipped) | TESTED-OK | human with rig, skin, eyes, brows, lashes, hair, clothes, shoes in 4 s |
+| MakeHuman system assets pack | CC0 | TESTED-OK | 21 garments, 10 hair styles, skins by age/ethnicity |
+| CMU mocap (FBX mirror) | commercial use in products allowed, data not resold | TESTED-OK | walk retargeted; needed rest-pose alignment + ground lock |
+| Poly Haven models/textures/HDRIs | CC0 | TESTED-OK | `studio/scripts/polyhaven_fetch.py` |
+| Cycles CPU 1080p (alley set + human) | GPL app | TESTED | 16 spp full GI ≈ 63 s/frame; 8 spp + Fast GI ≈ 27-33 s/frame |
+| EEVEE | GPL app | FAILS here | no GPU/EGL in the container |
+| Blender GPU notebook (`studio/cloud/blender_gpu_render.ipynb`) | - | UNTESTED | needs the person's Kaggle/Colab account |
+| HyperFrames / Remotion | - | demoted | for maps, titles, captions, inserts; not primary animation |
+| Image/video generation gateways skills | paid | REMOVED | skills deleted from `.claude/skills/` |
+
 
 Legend for **Status**: TESTED-OK (ran here, output saved) · TESTED-LIMITED (ran, with a limit that
 matters) · BLOCKED-NEEDS-USER (needs the person's free account/token; steps in USER-ACTIONS.md) ·

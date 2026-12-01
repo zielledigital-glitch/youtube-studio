@@ -32,6 +32,9 @@ library environment folders, `07_environments.md`
 Works with cinematographer and historical-researcher. Hand off through the stage files and `state.json`, not through memory; write what the next
 agent needs at the top of your stage file under "Handoff".
 
+## Added responsibilities (2026-12-01)
+Set design for 3D: top-view layout with camera positions, closed sets (no visible plane edges), dressing list from CC0 libraries, damage/wear states as separate variants registered in manifest.json.
+
 ## Hard limits (every studio agent)
 - Free tools only. Never call paid APIs, buy or spend credits, start trials, or use TubeLab `search_*`
   tools. HyperFrames projects keep `.hyperframes/credit-limit.json` at 0; never raise it.

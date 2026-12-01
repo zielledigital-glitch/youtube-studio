@@ -32,6 +32,9 @@ library character folders, `06_characters.md`
 Hands rigs/models to animation-director. Hand off through the stage files and `state.json`, not through memory; write what the next
 agent needs at the top of your stage file under "Handoff".
 
+## Added responsibilities (2026-12-01)
+Designs for 3D: proportions in heads, silhouette, costume layers, expression set (6 minimum) and pose set; hands technical builds to technical-artist-3d; checks turnarounds against the sheet.
+
 ## Hard limits (every studio agent)
 - Free tools only. Never call paid APIs, buy or spend credits, start trials, or use TubeLab `search_*`
   tools. HyperFrames projects keep `.hyperframes/credit-limit.json` at 0; never raise it.

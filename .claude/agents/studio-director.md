@@ -32,6 +32,9 @@ session plan (in chat or `studio/episodes/<slug>/PLAN.md`), updated STATUS.md
 You do not do the specialists' work. Subagents cannot launch other subagents: return the delegation plan so the main session (or the person) dispatches each agent in order. Hand off through the stage files and `state.json`, not through memory; write what the next
 agent needs at the top of your stage file under "Handoff".
 
+## Added responsibilities (2026-12-01)
+Run the review loops in studio/PIPELINE.md 'Collaboration protocol'. No shot goes to edit without an art-qa scorecard; no cut goes to the person with an art average under 8 or any critical defect, unless you report it as a known gap.
+
 ## Hard limits (every studio agent)
 - Free tools only. Never call paid APIs, buy or spend credits, start trials, or use TubeLab `search_*`
   tools. HyperFrames projects keep `.hyperframes/credit-limit.json` at 0; never raise it.

@@ -1,0 +1,19 @@
+# Test F assembly: Pipeline A alley sequence + narration + synced footsteps + flicker + ducked drone.
+aspect: "16:9"
+fps: 30
+out: ../../../tests/2026-12-01/out/tF_pipelineA_alley_1080p.mp4
+clips:
+  - {file: /opt/studio-tools/renders/alley_anim/alley.mp4, in: 0, out: 5.33}
+narration: {file: audio/narration.wav, at: 0.25}
+sfx:
+  - {file: audio/step_a.wav, at: 0.4, gain_db: -9}
+  - {file: audio/step_b.wav, at: 1.0, gain_db: -9}
+  - {file: audio/step_a.wav, at: 1.433, gain_db: -9}
+  - {file: audio/step_b.wav, at: 2.033, gain_db: -9}
+  - {file: audio/step_a.wav, at: 2.533, gain_db: -9}
+  - {file: audio/wind.wav, at: 0, gain_db: -20}
+  - {file: audio/hit.wav, at: 4.52, gain_db: -12}
+  - {file: audio/flicker.wav, at: 4.6, gain_db: -14}
+music: {file: audio/drone.wav, gain_db: -16, duck: true}
+edit_map: edit_map_testF.json
+captions: audio/captions.ass

@@ -3,7 +3,7 @@
 
 Not a replacement for recorded Foley; a free baseline layer for ambience, transitions and stingers.
 Usage: python3 sfx_synth.py <kind> <out.wav> [--dur S] [--seed N]
-kinds: ocean, wind, room_tone, whoosh, riser, hit, chime, heartbeat, drone, clock
+kinds: ocean, wind, room_tone, whoosh, riser, hit, chime, heartbeat, drone, clock, footstep, flicker
 """
 import argparse, wave, numpy as np
 
@@ -63,6 +63,16 @@ def gen(kind, dur, rng):
             tt = t - beat; m = tt >= 0
             out[m] += np.sin(2 * np.pi * (2400 if k % 2 else 2000) * tt[m]) * np.exp(-tt[m] * 120)
         return out
+    if kind == "footstep":  # one gritty heel-toe step on stone (~0.25 s); --dur ignored beyond 0.4 s
+        n = int(0.4 * SR); t = np.arange(n) / SR; w = rng.standard_normal(n)
+        heel = np.exp(-t * 60) * (_lp(w, 0.5) * 0.8 + np.sin(2 * np.pi * 90 * t) * 0.6)
+        toe = np.zeros(n); k = int(0.09 * SR); toe[k:] = np.exp(-t[:n - k] * 80) * _lp(w[:n - k], 0.3) * 0.5
+        grit = _lp(w, 0.1) * np.exp(-t * 25) * 0.15
+        return heel + toe + grit
+    if kind == "flicker":  # fluorescent/filament buzz with dropouts
+        hum = np.sin(2 * np.pi * 100 * t) * 0.3 + np.sin(2 * np.pi * 200 * t) * 0.15 + _lp(w, 0.7) * 0.2
+        gate = (np.sin(2 * np.pi * 7.3 * t) + np.sin(2 * np.pi * 2.1 * t + 1) > -0.4).astype(float)
+        return hum * _lp(gate, 0.98)
     raise SystemExit(f"unknown kind {kind}")
 
 def write(path, x, peak_db=-3.0):

@@ -12,6 +12,7 @@ Edit list (YAML):
   narration: {file: narr.wav, at: 0.5, gain_db: 0}
   sfx:   [{file: whoosh.wav, at: 3.9, gain_db: -6}]
   music: {file: drone.wav, gain_db: -18, duck: true}           # duck = sidechain under narration
+  edit_map: edit_map.json                                      # zoom punches + shakes (edit_map.py), before captions
   captions: captions.ass                                       # burned in (optional)
 Loudness is normalised to -14 LUFS integrated, -1 dBTP (YouTube reference level).
 Usage: assemble.py edit.yaml [--dry-run]
@@ -42,6 +43,10 @@ def main():
             fv.append(f"[{prev}][v{i}]concat=n=2:v=1:a=0[x{i}]"); t_total += d
         prev = f"x{i}"
     vlast = prev
+    if e.get("edit_map"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import edit_map, json as _j
+        m = _j.load(open(P(e["edit_map"]))); m["w"], m["h"] = W, H
+        fv.append(f"[{vlast}]{edit_map.vf(m)}[vem]"); vlast = "vem"
     if e.get("captions"):
         cap = P(e["captions"]).replace("\\", "/").replace(":", "\\:")
         fv.append(f"[{vlast}]ass='{cap}'[vout]"); vlast = "vout"

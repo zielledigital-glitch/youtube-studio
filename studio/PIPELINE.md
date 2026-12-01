@@ -30,14 +30,14 @@ storyboard, edit, monetization review, QA and approval. `approve` is the person'
 | 5 | visual_direction | creative-director | 01-04, library/styles | 05_visual_direction.md | visual-style-direction, lighting-direction | numbers for every adjective; original |
 | 6 | characters | character-designer | 05 | 06_characters.md, library/characters | character-design-continuity, 2d-character-rig-animation | source of truth exists (rig/model/refs) |
 | 7 | environments | environment-designer | 05 | 07_environments.md, library/environments | production-design-direction | layers/sets exist; no anachronism |
-| 8 | animation | animation-director | 04-07 | assets/shots/*, 08_animation.md | hyperframes, remotion-*, blender, alibaba-wan-video | every shot rendered 1080p/30, frames inspected |
+| 8 | animation | animation-director + technical-artist-3d | 04-07 | assets/shots/*, 08_animation.md, manifest.json | blender-3d-production, alibaba-wan-video (GPU) | every shot rendered 1080p/30; art-qa scorecard per shot |
 | 9 | narration | voice-director | narration.txt | assets/audio/narration*, words.json, 09_narration.md | kokoro-tts | listened/ASR-checked; timings saved |
 | 10 | audio | sound-designer | 04, 09 | assets/audio/*, 10_audio.md | sound-design-foley, audio-mixing-mastering | licence per sound; -14 LUFS, ≤ -1 dBTP |
 | 11 | edit | video-editor | 08-10 | assets/renders/*.mp4, 11_edit.md | editing-montage, ffmpeg-media-finishing, captions-overlay | spec verified with ffprobe; captions synced |
 | 12 | thumbnail | thumbnail-designer | renders | 12_thumbnail.md, assets/stills/thumb_* | yt-package | legible at 168x94; original |
 | 13 | title | youtube-growth-strategist | 02, 12 | 13_packaging.md | yt-package, yt-seo, yt-chapters | title+thumb one promise; truncation ok |
 | 14 | monetization_review | monetization-specialist | all | 14_monetization.md | media-provenance-rights | verdict ok against POLICY files |
-| 15 | qa | quality-assurance | all | 15_qa.md | generated-media-qa, media-qc-delivery | checklist all pass with evidence |
+| 15 | qa | quality-assurance (technical) + art-qa (artistic) | all | 15_qa.md, art_qa scorecard | generated-media-qa, media-qc-delivery, cinematic-story-method/art-qa | technical all pass; art average ≥ 8, no critical defect |
 | 16 | human_approval | **the person** | 15 + masters | 16_approval.md (by `approve`) | - | the person's decision; publishing stays manual |
 
 After publication (optional stage 17): performance-analyst writes `17_performance.md` from exports the
@@ -48,8 +48,26 @@ The `studio-director` agent reads the state and returns a plan; the main Claude 
 each specialist agent (subagents cannot launch other subagents). Agents hand off through stage files
 and a "Handoff" section at the top of each file.
 
+## Collaboration protocol (since 2026-12-01)
+| Step | Maker | Must review before moving on |
+|---|---|---|
+| Style formula + style key frame | creative-director | the person (approval of direction) |
+| Script | screenwriter / horror-and-suspense-writer | retention-analyst (hooks, pace) → historical-researcher (facts) |
+| Blocks + shot list | storyboard-artist | cinematographer (camera, light, lenses, 9:16 cameras) → retention-analyst |
+| Character / set sheets | character-designer, environment-designer | creative-director; technical-artist-3d builds them |
+| Builds (.blend), mocap, facial poses | technical-artist-3d | animation-director |
+| Stills of every shot (before long renders) | technical-artist-3d | cinematographer + **art-qa** (no long render on a failing still) |
+| Rendered shots | animation-director | **art-qa** scorecard |
+| Narration, beats | voice-director | video-editor uses the beat map |
+| Sound | sound-designer | video-editor |
+| Edit + edit map | video-editor | quality-assurance (technical) + **art-qa** (artistic) |
+| Packaging | thumbnail-designer, youtube-growth-strategist | monetization-specialist |
+| Final | studio-director | the person (`checkpoint.py approve`) |
+A shot or cut with an art average below 8 or any critical defect goes back, or is shown to the person
+only as a labelled known gap.
+
 ## Not slides
-Cinematic means motion inside the frame and camera grammar, not stills with zoom. The storyboard
+Cinematic means motion inside the frame and camera grammar, not stills with zoom. Since 2026-12-01 the primary production method is 3D (Pipeline A, Blender + MPFB humans + mocap, `blender-3d-production`) with generative video (Pipeline B/C) once a free GPU is available; HyperFrames/Remotion are for maps, titles, captions and inserts. The storyboard
 validator caps static shots (15% shorts, 25% long, never two in a row), and the routing table in
 `.claude/skills/cinematic-story-method/references/animation-routing.md` lists hybrid techniques
 (parallax layers, 3D sets with 2D rigs, AI clips for organic motion, animated graphics).

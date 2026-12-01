@@ -1,9 +1,9 @@
-# Status · 2026-11-30 (research done; studio infrastructure built)
+# Status · 2026-12-01 (quality rebuild: 3D pipeline, new QA, 27 creative directions)
 
 ## Phase
-**Niche and concept research is done** (three stages, merged into main). **Studio infrastructure is
-built** (2026-11-30, see below). No concept chosen, no channel, no official episode, nothing published.
-Next: the user approves a concept and a creative direction.
+Research done. Studio infrastructure built 2026-11-30. On 2026-12-01 the person judged the first
+animation tests artistically poor; the studio was rebuilt around 3D (Pipeline A) with a separate
+artistic QA. No concept chosen, no channel, no official episode, nothing published.
 
 User's current preferences (recorded 2026-11-30, not final; the other 33 concepts stay in play):
 One Shift, Fork in History, animated psychological horror, twist-ending stories, fictional mysteries,
@@ -67,13 +67,30 @@ The 42-concept scores in `research/runs/2026-11-30-stories/` were not changed to
     Prompt-only character consistency failed (Pollinations). EEVEE fails without GPU.
   - Studio tests 13/13 PASS (`studio/tests/test_studio.py`). TubeLab credits spent: 0.
 
+- Quality rebuild (2026-12-01, `studio/reports/2026-12-01/`):
+  - Audit of 2026-11-30 tests: artistic average 1.5/10 (no characters, narration not depicted, three
+    styles in 9 s, third-party watermark in a master, 95% static frames in the 2D test).
+  - Zack D Films study: 24-Short stratified sample (metadata, thumbnail frames, 6 transcripts); motion
+    not analysed (no video downloads by project rule).
+  - Reference skill adapted: cinematic-story-method v2 (8 phases + gates); 6 missing files re-implemented
+    as ours (scriptwriter, scene-planning, style-3d, worked example, edit_map.py, assemble.py edit maps).
+  - Pipeline A built and tested: MPFB human (CC0 assets) + CMU walk retarget (fixed T/A rest mismatch and
+    root drift) + Poly Haven CC0 alley + 4-camera sequence at 1080p (Cycles CPU ~30 s/frame).
+    Pipelines B and C untested (no GPU access); D partly (one still).
+  - 26 agents (new: technical-artist-3d, art-qa); 81 skill folders (new: blender-3d-production; removed
+    two paid-gateway skills); collaboration protocol in PIPELINE.md; art QA script; tests 21/21.
+  - 27 creative directions (9 concepts x 3) with moodboard prompts; artwork pending GPU access.
+  - Monetization re-check: July 2026 press reports on "inauthentic content" categories (official text
+    not re-read today).
+
 ## Open
 - Three verdicts sit exactly on the fading gate (history maps 6/12, EN what-if 6/12, ES what-if 4/7).
 - PT/ES discovery was smaller than EN (35 and 15 queries vs 68); several PT niches have under 5 channels.
 - Not measured: audience age and buying power (comments show interests only), Wan 2.2 real throughput on Kaggle/Colab.
 - Pending the user's free accounts (`studio/docs/USER-ACTIONS.md`): HF token (ZeroGPU), Kaggle with phone
   verification or Colab (Wan2GP notebook), optional Pollinations/Freesound keys. ChatGPT Images is manual only.
-- The Zack D Films reference file was not available; compare it with `cinematic-story-method/references/gap-map.md` when provided.
+- Art approval of directions and of the Pipeline A test is the person's (see 09_ART_QA.md, 10_VISUAL_REPORT.html).
+- Facial animation, hand interaction (test E) and the historical set (test B) are not yet done in Pipeline A.
 - PT narration: one word misrecognised in the Kokoro PT test; listen to PT/ES voices before any PT/ES launch.
 - YouTube announces YPP updates from 2027-02-01 (details not published); recheck thresholds.
 - 10 of ~96 single-video reads were bot-blocked from the cloud IP.
@@ -81,10 +98,9 @@ The 42-concept scores in `research/runs/2026-11-30-stories/` were not changed to
 - Python tools are not persistent in cloud sessions: run `bash scripts/setup.sh` each session.
 
 ## Next action (only when the user asks)
-1. `bash scripts/setup.sh` and, for production, `bash scripts/setup_studio.sh`.
-2. The user picks one or more concepts to pilot and approves a creative direction (style, narrator voice);
-   the `creative-director` agent drafts style options for approval.
-3. The user completes the free-account steps in `studio/docs/USER-ACTIONS.md` so AI video and
-   reference-based characters can be tested on a free GPU.
-4. Then a technical pilot per chosen concept through the pipeline (`checkpoint.py new ...`), still without
-   a channel and without publishing.
+1. `bash scripts/setup.sh` and `bash scripts/setup_studio.sh --3d`.
+2. The person reviews `studio/reports/2026-12-01/10_VISUAL_REPORT.html` and picks 1-3 creative directions.
+3. The person enables a free GPU (Kaggle with phone verification, or Colab; HF token) per USER-ACTIONS.md,
+   so Pipeline C (3D + Wan 2.2) and GPU Blender renders can be tested against Pipeline A.
+4. Then per chosen direction: style key, hero character sheet with expression set, one 15 s test with
+   face acting and an object interaction, art QA ≥ 8 before any pilot.

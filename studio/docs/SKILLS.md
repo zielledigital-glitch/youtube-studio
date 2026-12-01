@@ -1,6 +1,6 @@
 # Installed skills (2026-11-30)
 
-69 new skill folders in `.claude/skills/`, installed by `scripts/install_skills.sh` at pinned commits,
+67 third-party skill folders in `.claude/skills/` (69 installed on 2026-11-30, two paid-gateway skills removed on 2026-12-01), installed by `scripts/install_skills.sh` at pinned commits,
 plus the existing research skill and 11 `yt-*` skills. Each third-party folder carries
 `LICENSE.upstream` and `UPSTREAM.txt` (origin repo, commit, path).
 
@@ -8,8 +8,8 @@ plus the existing research skill and 11 `yt-*` skills. Each third-party folder c
 |---|---|---|---|---|
 | heygen-com/hyperframes | 0ccc108 | Apache-2.0 | 11 (7 published + 4 repo-internal doctrine: motion-doctrine, seam-craft, cut-the-curve, captions-overlay) | README, CLAUDE.md, SKILL.md files, plugin-installation.md |
 | remotion-dev/skills | 10b5cd0 | **no LICENSE file in the repo**; it mirrors `packages/skills` of the Remotion monorepo, so the Remotion License applies (free for individuals and organisations of up to 3 people, commercial use allowed; Company Licence above that) | 12 | README, package.json, remotion-license skill |
-| calesthio/generative-media-skills | 8c85352 | MIT | 45 (published form: SKILL.md + scripts/references/assets; EVAL.md and tests excluded as their contract says) | README, CLAUDE.md→AGENTS.md, SKILL_INDEX.md |
-| ours | - | - | 1: `cinematic-story-method` | - |
+| calesthio/generative-media-skills | 8c85352 | MIT | 43 (2 gateway skills removed 2026-12-01; published form: SKILL.md + scripts/references/assets; EVAL.md and tests excluded as their contract says) | README, CLAUDE.md→AGENTS.md, SKILL_INDEX.md |
+| ours | - | - | 2: `cinematic-story-method` (v2), `blender-3d-production` | - |
 
 ## Dependencies the skills need
 - HyperFrames: Node ≥ 22 and Chromium (present), FFmpeg; the CLI is fetched by
@@ -46,7 +46,6 @@ plus the existing research skill and 11 `yt-*` skills. Each third-party folder c
 | Transitions | seam-craft, cut-the-curve, hyperframes-registry, editing-montage |
 | Reverse-engineering reference videos | reverse-any-video, reference-media-analysis, precise-video-description, style-sampling |
 | AI video / image (free self-host routes) | alibaba-wan-video, ltx-2-video, tencent-hunyuanvideo, black-forest-labs-flux, comfyui-media-workflows |
-| Gateways (paid; read for comparison only) | video-generation-gateways, image-generation-gateways |
 | Rights, QA, delivery | media-provenance-rights, generated-media-qa, media-qc-delivery |
 
 `reverse-any-video` and `style-sampling` say they are HyperFrames Pro features in their own text; the

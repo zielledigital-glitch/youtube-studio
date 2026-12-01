@@ -47,5 +47,38 @@ open(os.path.join(d, "e.yaml"), "w").write("aspect: '9:16'\nout: o.mp4\nclips:\n
 rc, out = run(os.path.join(S, "assemble.py"), os.path.join(d, "e.yaml"))
 probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", os.path.join(d, "o.mp4")], capture_output=True, text=True).stdout.strip()
 check("assemble 9:16 with crossfade", rc == 0 and probe == "1080,1920", probe)
+# edit map: zoom punch measured on static bars (spacing grows ~amount), shake frequency below Nyquist
+import json as _json
+from PIL import Image
+subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "smptehdbars=s=1080x1920:r=30:d=2", "-pix_fmt", "yuv420p", os.path.join(d, "bars.mp4")], check=True)
+_json.dump({"w": 1080, "h": 1920, "punch": [{"t": 0.3, "dur": 0.3, "amount": 0.1, "hold": 0.6}], "shake": [{"t": 1.5, "dur": 0.3, "amp": 0.01}]}, open(os.path.join(d, "em.json"), "w"))
+rc, _ = run(os.path.join(S, "edit_map.py"), os.path.join(d, "em.json"), os.path.join(d, "bars.mp4"), os.path.join(d, "em.mp4"))
+def edges(n):
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(d, "em.mp4"), "-vf", f"select=eq(n\\,{n})", "-frames:v", "1", os.path.join(d, f"e{n}.png")], check=True)
+    im = Image.open(os.path.join(d, f"e{n}.png")).convert("RGB"); row = [im.getpixel((x, 300)) for x in range(1080)]
+    raw = [x for x in range(1, 1080) if sum(abs(a - b) for a, b in zip(row[x], row[x - 1])) > 120]
+    return [x for i, x in enumerate(raw) if i == 0 or x - raw[i - 1] > 3]  # one edge per boundary
+e0, e1 = edges(0), edges(24)
+check("edit map zoom punch ~1.10x", rc == 0 and 1.05 < (e1[1] - e1[0]) / (e0[1] - e0[0]) < 1.15, f"{e0[:2]} -> {e1[:2]}")
+xs = {edges(n)[0] for n in (46, 47, 48, 49, 50)}
+check("edit map shake moves frame to frame (no aliasing)", len(xs) >= 3, str(sorted(xs)))
+
+# manifest: asset gate, retry cap, timeline gaps
+M = os.path.join(S, "manifest.py"); ep = tempfile.mkdtemp()
+run(M, "init", ep, "--style", "F2")
+run(M, "asset", ep, "hero", "--kind", "character", "--source", "hero.blend", "--license", "CC0")
+rc, out = run(M, "block", ep, "b01", "--t0", "0", "--t1", "10", "--assets", "hero,ghost"); check("block refuses unregistered asset", rc == 1 and "ghost" in out)
+run(M, "block", ep, "b01", "--t0", "0", "--t1", "10", "--assets", "hero"); run(M, "block", ep, "b02", "--t0", "12", "--t1", "20")
+for _ in range(8): run(M, "attempt", ep, "b02", "--result", "failed")
+rc, out = run(M, "attempt", ep, "b02", "--result", "failed"); check("retry ladder stops after 8 failures", rc == 1 and "surface" in out)
+rc, out = run(M, "check", ep); check("manifest check finds gap and unfinished blocks", rc == 1 and "gap" in out)
+
+# art QA: incomplete, fail on critical defect, pass only at >= 8
+A = os.path.join(S, "art_qa.py"); card = _json.load(open(os.path.join(os.path.dirname(S), "templates", "art_qa.json")))
+f = os.path.join(ep, "card.json"); _json.dump(card, open(f, "w")); rc, _ = run(A, f); check("art QA refuses missing scores", rc == 2)
+for v in card["scores"].values(): v.update(score=8.5, evidence="frame 12")
+card["critical_defects"] = ["foot floating in S2"]; _json.dump(card, open(f, "w")); rc, _ = run(A, f); check("art QA fails on a critical defect", rc == 1)
+card["critical_defects"] = []; _json.dump(card, open(f, "w")); rc, _ = run(A, f); check("art QA passes at >= 8 without defects", rc == 0)
+shutil.rmtree(ep)
 shutil.rmtree(tmp); shutil.rmtree(d)
 print(f"{sum(results)}/{len(results)} PASS"); sys.exit(0 if all(results) else 1)
