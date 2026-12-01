@@ -1,0 +1,81 @@
+{
+ "clip": "studio/tests/2026-12-01/pipelineD/D_toon_S2.jpg (still)",
+ "reviewer": "art-qa (Claude, internal)",
+ "date": "2026-12-01",
+ "scores": {
+  "character_design": {
+   "score": 3,
+   "evidence": "ink lines on a realistic model read as a filter"
+  },
+  "anatomy": {
+   "score": 6,
+   "evidence": "same model"
+  },
+  "expressiveness": {
+   "score": 2,
+   "evidence": "blank grey face"
+  },
+  "motion_naturalness": {
+   "score": 0,
+   "evidence": "still only"
+  },
+  "visual_consistency": {
+   "score": 6,
+   "evidence": "same model"
+  },
+  "set_quality": {
+   "score": 4,
+   "evidence": "walls flattened by emission"
+  },
+  "materials_textures": {
+   "score": 2,
+   "evidence": "skin turned grey; textures without light"
+  },
+  "lighting": {
+   "score": 1,
+   "evidence": "emission shading removed night lighting"
+  },
+  "cinematic_direction": {
+   "score": 3,
+   "evidence": "same framing"
+  },
+  "composition": {
+   "score": 4,
+   "evidence": "same framing"
+  },
+  "physical_interaction": {
+   "score": 0,
+   "evidence": "none"
+  },
+  "narrative_continuity": {
+   "score": 0,
+   "evidence": "still only"
+  },
+  "rhythm": {
+   "score": 0,
+   "evidence": "still only"
+  },
+  "visual_identity": {
+   "score": 2,
+   "evidence": "no coherent style"
+  },
+  "immersion": {
+   "score": 1,
+   "evidence": "no mood"
+  },
+  "professional_finish": {
+   "score": 2,
+   "evidence": "looks like a broken shader"
+  }
+ },
+ "critical_defects": [
+  "skin material lost its colour (grey face)",
+  "night lighting removed by emission shading"
+ ],
+ "not_applicable": [
+  "motion_naturalness: still image",
+  "physical_interaction: still image",
+  "narrative_continuity: still image",
+  "rhythm: still image"
+ ]
+}

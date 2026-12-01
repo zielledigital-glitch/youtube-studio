@@ -1,0 +1,14 @@
+# Character: {{title}}  (id: {{id}}, created {{date}})
+- Role / function in stories:
+- One-line silhouette:
+- Proportions (heads tall, head:body):
+- Palette (3-5 hex):
+- Shape language / line / texture:
+- Costume, props and their possible states:
+- Expressions allowed: neutral, ...
+- Never changes: (e.g. eye count, antenna on the left, scar)
+- Source of truth: rig.svg | model.blend | refs/ (front, 3/4, profile, 3 expressions)
+- Engines it works in: hyperframes | remotion | blender | i2v (via refs)
+- Voice id (if speaking):
+- Originality check: not derived from any existing character (note what was checked)
+- Continuity log: episode -> changes

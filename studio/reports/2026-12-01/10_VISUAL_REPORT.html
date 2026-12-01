@@ -1,0 +1,167 @@
+<title>Studio Dailies 01·12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a screening-room dailies sheet. Slates per section, timecodes in mono, one amber "practical light" accent. */
+:root {
+  --bg: #eef0f2; --panel: #ffffff; --ink: #16191d; --muted: #59616b; --line: #d5d9de;
+  --accent: #c97a1c; --old: #8c96a1; --new: #c97a1c; --bad: #b23b31; --ok: #2f7d5b;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif; --body: "IBM Plex Sans", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121417; --panel: #1b1e23; --ink: #e9ecef; --muted: #9aa3ad; --line: #2c3138;
+  --accent: #e39a46; --old: #6d7782; --new: #e39a46; --bad: #e06a5f; --ok: #5fbf93; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #121417; --panel: #1b1e23; --ink: #e9ecef; --muted: #9aa3ad; --line: #2c3138;
+  --accent: #e39a46; --old: #6d7782; --new: #e39a46; --bad: #e06a5f; --ok: #5fbf93; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--body); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px }
+main { max-width: 1120px; margin: 0 auto; display: grid; gap: 40px }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0 }
+h1 { font-size: clamp(30px, 5vw, 46px); font-weight: 800; letter-spacing: -0.02em }
+h2 { font-size: 22px; font-weight: 700 }
+h3 { font-size: 16px; font-weight: 700 }
+p { margin: 0; max-width: 68ch } .muted { color: var(--muted) }
+.slate { font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent) }
+section { display: grid; gap: 16px }
+.lede { display: grid; gap: 14px }
+.meter { display: grid; gap: 8px; max-width: 640px }
+.bar { position: relative; height: 14px; background: var(--line); border-radius: 7px }
+.bar i { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 7px }
+.bar .target { position: absolute; top: -5px; bottom: -5px; width: 2px; background: var(--ink); left: 80% }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font: 13px var(--mono); color: var(--muted) }
+.legend b { color: var(--ink); font-weight: 500 }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px }
+figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: grid; min-width: 0 }
+figure video, figure img { width: 100%; display: block; background: #000 }
+figcaption { padding: 12px 14px; display: grid; gap: 4px; font-size: 14px }
+.score { font: 700 26px var(--display) } .score small { font: 400 13px var(--mono); color: var(--muted) }
+.crit { color: var(--bad); font-size: 13px }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel) }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14px }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted) }
+td.n { font: 500 14px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap }
+.pair { display: flex; align-items: center; gap: 6px }
+.pip { display: inline-block; height: 8px; border-radius: 4px }
+.steps { display: grid; gap: 20px }
+.status { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px }
+.st { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px }
+.tag { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em }
+.tag.ok { color: var(--ok) } .tag.bad { color: var(--bad) } .tag.part { color: var(--accent) }
+.filters { display: flex; flex-wrap: wrap; gap: 8px }
+.filters button { font: 500 13px var(--body); padding: 6px 12px; border-radius: 16px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer }
+.filters button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent) }
+.filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.dirs { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px }
+.dir { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 6px; min-width: 0 }
+.dir .id { font: 500 12px var(--mono); color: var(--accent) }
+.dir p { font-size: 14px } .dir .f { font-size: 12.5px; color: var(--muted) }
+ul.todo { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 72ch }
+</style>
+<main>
+  <header class="lede">
+    <span class="slate">Dailies · 2026-12-01 · neutral tests, not episodes</span>
+    <h1>Studio Dailies 01·12</h1>
+    <p>Artistic review of the first animation tests and the new 3D pipeline. Scores come from the studio's art QA (16 criteria, 0-10, frame evidence). 5 means basic, 8 means competitive. The target is 8 with no critical defect. Nothing here is approved: approval is yours.</p>
+    <div class="meter" aria-label="Average art score">
+      <div class="bar"><i style="width:13%;background:var(--old)"></i><span class="target" title="target 8"></span></div>
+      <div class="bar"><i style="width:49%;background:var(--new)"></i><span class="target" title="target 8"></span></div>
+      <div class="legend"><span><b>1.3</b> old tests (30 Nov)</span><span><b>4.9</b> Pipeline A (01 Dec)</span><span><b>8.0</b> target line</span></div>
+    </div>
+  </header>
+
+  <section>
+    <span class="slate">Screening · same length, before and after</span>
+    <h2>Old integration test vs Pipeline A sequence</h2>
+    <div class="grid2">
+      <figure><video src="media/old_integration.mp4" controls muted playsinline preload="metadata"></video>
+        <figcaption><span class="score">1.3 <small>/ 10 · 30 Nov</small></span><span>Untextured 3D, an AI still with a zoom, a vector robot. Three styles in 9 s.</span><span class="crit">Critical: third-party watermark 2.0-5.1 s · narrated keeper never shown · style break</span></figcaption></figure>
+      <figure><video src="media/new_pipelineA_testF.mp4" controls muted playsinline preload="metadata"></video>
+        <figcaption><span class="score">4.9 <small>/ 10 · 01 Dec</small></span><span>MPFB human, CMU walk, CC0 alley, 4 shots, narration, synced footsteps. Sound starts with the play button.</span><span class="crit">Critical: narration says the far lamp is on; last frames show it off (4.9-5.3 s)</span></figcaption></figure>
+    </div>
+    <div class="grid2">
+      <figure><img src="media/old_contact_4fps.jpg" alt="Old test sampled at 4 frames per second" loading="lazy"><figcaption class="muted">Old test, 4 frames per second. 43% near-static frames.</figcaption></figure>
+      <figure><img src="media/tF_contact_4fps.jpg" alt="New sequence sampled at 4 frames per second" loading="lazy"><figcaption class="muted">Pipeline A, 4 frames per second. 14% near-static frames.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <span class="slate">Scorecard · old → new</span>
+    <h2>Where it improved and where it still fails</h2>
+    <div class="tablewrap"><table><thead><tr><th>Criterion</th><th>Old</th><th>New</th><th>Evidence (new)</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+
+  <section>
+    <span class="slate">Fix log · stills checked before the long render</span>
+    <h2>Three passes on the same four shots</h2>
+    <div class="steps">
+      <figure><img src="media/A_stills_v1_broken_arms.jpg" alt="First pass with broken arms" loading="lazy"><figcaption><b>Pass 1.</b> Arms twisted behind the body: CMU T-pose vs MPFB A-pose. Sky visible as a pink-grey band.</figcaption></figure>
+      <figure><img src="media/A_stills_v2_head_down.jpg" alt="Second pass with head looking down" loading="lazy"><figcaption><b>Pass 2.</b> Arms fixed by aligning rest directions. Head now drops toward the floor; the close-up shows the back of the head.</figcaption></figure>
+      <figure><img src="media/A_stills_v3_fixed.jpg" alt="Third pass fixed" loading="lazy"><figcaption><b>Pass 3.</b> Neck and head driven by keyed look-around. Ankle data then showed the body floating 15 cm by the end; a ground lock fixed it before the final render.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <span class="slate">Continuity · one model, every angle</span>
+    <h2>Character sheet and a 2.5D attempt</h2>
+    <div class="grid2">
+      <figure><img src="media/A_turnaround.jpg" alt="Turnaround: front, three-quarter, profile, back" loading="lazy"><figcaption>Turnaround, 13 s per view on CPU. Consistency scored 9. Face generic, hair reads as a helmet.</figcaption></figure>
+      <figure><img src="media/A_vs_D.jpg" alt="Same frame in Pipeline A and in automatic toon shading" loading="lazy"><figcaption>Same frame, Pipeline A (left) and an automatic graphic-novel conversion (right): 3.0. Grey skin, night light lost. A 2.5D style needs art-directed shaders, not a filter.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <span class="slate">Pipelines · status on the same brief</span>
+    <h2>Four ways to make the shots</h2>
+    <div class="status">
+      <div class="st"><span class="tag part">Tested · 4.9</span><h3>A · 3D traditional</h3><p class="muted">Backbone. Perfect continuity and camera control. 27 s per 1080p frame on CPU.</p></div>
+      <div class="st"><span class="tag bad">Blocked</span><h3>B · Generative video</h3><p class="muted">Needs a free GPU (Kaggle, Colab or HF token). Not tested, no claim.</p></div>
+      <div class="st"><span class="tag bad">Blocked</span><h3>C · 3D + generative</h3><p class="muted">Most promising upgrade for skin, hair and cloth. Needs the same GPU.</p></div>
+      <div class="st"><span class="tag part">One still · 3.0</span><h3>D · 2.5D stylised</h3><p class="muted">Viable only as a designed style for a few concepts.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="slate">Directions · 9 concepts × 3, artwork pending GPU</span>
+    <h2>27 creative directions</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter by concept"></div>
+    <div class="dirs" id="dirs"></div>
+  </section>
+
+  <section>
+    <span class="slate">Your call</span>
+    <h2>Decisions that are yours</h2>
+    <ul class="todo">
+      <li>Pick 1-3 directions to develop (full prompts and specs are in 06_CREATIVE_DIRECTIONS.yaml).</li>
+      <li>Decide whether grounded 3D humans (Pipeline A) are worth pushing from 4.9 toward 8.</li>
+      <li>Enable a free GPU (steps in studio/docs/USER-ACTIONS.md) so B and C can run on this same brief.</li>
+    </ul>
+  </section>
+</main>
+<script>
+const DATA = {"rows": [{"k": "character design", "old": 2, "new": 5, "ev": "generic MPFB worker; readable silhouette but no designed identity (keyframes 1.0 s, 2.5 s)"}, {"k": "anatomy", "old": 0, "new": 6, "ev": "plausible adult proportions, natural arm hang after rest alignment; no visible breaks at normal speed"}, {"k": "expressiveness", "old": 1, "new": 3, "ev": "face static through the look-around (CU 2.9-4.5 s); no brow/eye/mouth change; reaction only a 7 deg chest lean"}, {"k": "motion naturalness", "old": 1, "new": 6, "ev": "real mocap walk with weight (0-2.6 s); keyed head turns are smooth but linear; walk stops abruptly into a hold"}, {"k": "visual consistency", "old": 0, "new": 9, "ev": "same model in all 4 shots; costume, hair, proportions identical"}, {"k": "set quality", "old": 1, "new": 5, "ev": "closed PBR alley with 8 props; still sparse: no pipes, puddles, trims, signage, rubbish"}, {"k": "materials textures", "old": 2, "new": 6, "ev": "brick/cobble PBR convincing; skin waxy in CU; hair cards read as a helmet"}, {"k": "lighting", "old": 3, "new": 6, "ev": "motivated warm practical + cold moon fill (S1, S2); S4 too dark to read the event"}, {"k": "cinematic direction", "old": 1, "new": 5, "ev": "sensible WS→MS→CU→OTS progression; S4 composition weak"}, {"k": "composition", "old": 3, "new": 5, "ev": "S1 good depth and leading lines; S4 foreground head is a blurred blob covering a third of the frame"}, {"k": "physical interaction", "old": 0, "new": 3, "ev": "no object interaction; footsteps synced to measured heel strikes"}, {"k": "narrative continuity", "old": 1, "new": 3, "ev": "narration says the far lamp is already on; the last frames show it off"}, {"k": "rhythm", "old": 2, "new": 5, "ev": "3 cuts in 5.3 s: too fast for dread; no stillness before the turn"}, {"k": "visual identity", "old": 1, "new": 3, "ev": "default MPFB + stock CC0 look; no series style formula applied"}, {"k": "immersion", "old": 2, "new": 5, "ev": "sound bed + practical light create some mood"}, {"k": "professional finish", "old": 1, "new": 4, "ev": "waxy skin, helmet hair, dark unreadable final shot"}], "dirs": [{"concept": "one-shift", "id": "OS-1 \"Lucid Shift\"", "look": "stylised-real 3D, warm daylight, believable workers, full period sets (F1)", "feas": "A now (CPU slow), better on GPU; period costumes need modelling or CC0 kits"}, {"concept": "one-shift", "id": "OS-2 \"Ink Shift\"", "look": "graphic-novel 2.5D: 3D blocking rendered with toon shading + ink outlines + halftone shadows", "feas": "D now (Cycles toon + Freestyle on CPU; EEVEE on GPU); tested as still in 2026-12-01 report"}, {"concept": "one-shift", "id": "OS-3 \"Miniature Shift\"", "look": "diorama/tilt-shift miniature world (F3)", "feas": "A now; very render-friendly (small sets)"}, {"concept": "fork-in-history", "id": "FH-1 \"Twin Timelines\"", "look": "stylised-real 3D; real timeline warm, fork timeline cool, same set dressed twice", "feas": "A (crowds need instancing); maps D"}, {"concept": "fork-in-history", "id": "FH-2 \"War-Room Table\"", "look": "tabletop strategy table with carved pieces that come alive as full scenes", "feas": "A; table scenes cheap, full-scale scenes moderate"}, {"concept": "fork-in-history", "id": "FH-3 \"Archive Footage That Never Was\"", "look": "period newsreel/photograph grain applied to 3D renders (clearly labelled as reconstruction)", "feas": "A; cheap renders (tight frames); must be labelled as reconstruction (YouTube altered/synthetic disclosure applies to realistic depictions of events)"}, {"concept": "psychological-horror", "id": "PH-1 \"Night Ledger\" (F2)", "look": "grounded realistic 3D, one warm practical, cold moonlight, haze", "feas": "A now; dark scenes hide less noise at low samples (render-friendly)"}, {"concept": "psychological-horror", "id": "PH-2 \"Expressionist\"", "look": "distorted architecture, raking shadows, desaturated with one colour", "feas": "A/D; low geometry, strong look"}, {"concept": "psychological-horror", "id": "PH-3 \"Found Monitor\"", "look": "CCTV / bodycam / old monitor renders of 3D scenes, labelled as fiction", "feas": "A; cheapest horror option; must avoid looking like real footage of real events"}, {"concept": "twist-endings", "id": "TW-1 \"Fable Real\"", "look": "stylised-real 3D storybook realism (F1 with softer palette)", "feas": "A"}, {"concept": "twist-endings", "id": "TW-2 \"Replay\"", "look": "the story is shown twice; second pass reveals hidden details with a scanning highlight", "feas": "A; cheap (reuse)"}, {"concept": "twist-endings", "id": "TW-3 \"Paper Theatre\"", "look": "2.5D layered paper cut-outs in 3D space with real light", "feas": "D now; very cheap renders"}, {"concept": "fictional-mysteries", "id": "FM-1 \"Case Lamp\"", "look": "noir-tinged stylised real (F1/F2 mix)", "feas": "A"}, {"concept": "fictional-mysteries", "id": "FM-2 \"Evidence Board\"", "look": "the mystery told through an animated corkboard that becomes the scene", "feas": "A/D"}, {"concept": "fictional-mysteries", "id": "FM-3 \"Snowglobe\"", "look": "each mystery is a closed miniature world inside a glass dome (F3)", "feas": "A; GPU recommended for refraction"}, {"concept": "night-shift-logs", "id": "NS-1 \"Log Entry\" (PH-1 base)", "look": "grounded real 3D + diegetic logbook inserts (handwritten entries modelled as paper)", "feas": "A now"}, {"concept": "night-shift-logs", "id": "NS-2 \"Monitor Wall\" (PH-3 base)", "look": "the worker watches monitors; scenes play on them", "feas": "A; cheap"}, {"concept": "night-shift-logs", "id": "NS-3 \"Graphic Night\" (OS-2 base)", "look": "inked graphic novel horror", "feas": "D now"}, {"concept": "wrong-century", "id": "WC-1 \"Out of Time\" (F1)", "look": "stylised-real; a modern object/person in a past setting, period-accurate world", "feas": "A (needs period sets; reuse via modules)"}, {"concept": "wrong-century", "id": "WC-2 \"Museum After Hours\" (F3 + PH-1 light)", "look": "museum exhibit that reveals its wrong-century object at night", "feas": "A"}, {"concept": "wrong-century", "id": "WC-3 \"Time-Lapse Room\"", "look": "one room across centuries in a single locked shot, the anachronism stays", "feas": "A (set variants; heavy prep, cheap shots)"}, {"concept": "rules-of-the-place", "id": "RP-1 \"Posted Rules\" (PH-1)", "look": "grounded realistic places with an in-world rules sign (modelled, legible only in edit insert)", "feas": "A"}, {"concept": "rules-of-the-place", "id": "RP-2 \"Blueprint\"", "look": "architectural plan that extrudes into the place; rules mapped to rooms", "feas": "A/D"}, {"concept": "rules-of-the-place", "id": "RP-3 \"Ink Rules\" (NS-3)", "look": "graphic-novel horror, rules as captions", "feas": "D"}, {"concept": "the-last-archivist", "id": "LA-1 \"Dust Light\" (F1/F3)", "look": "an archivist in a vast archive; stories emerge from objects", "feas": "A (archive set = instanced shelves, cheap)"}, {"concept": "the-last-archivist", "id": "LA-2 \"Object Diorama\" (F3)", "look": "each object opens into a miniature world of its story", "feas": "A"}, {"concept": "the-last-archivist", "id": "LA-3 \"Last Light Monochrome\"", "look": "near-monochrome, sepia archive world; colour only inside the stories", "feas": "A (grade-driven)"}]};
+const tb = document.getElementById("rows");
+for (const r of DATA.rows) {
+  const tr = document.createElement("tr");
+  const bar = (v, c) => '<span class="pair"><span class="pip" style="width:' + (v * 6) + 'px;background:var(' + c + ')"></span>' + v + '</span>';
+  tr.innerHTML = "<td>" + r.k + '</td><td class="n">' + bar(r.old, "--old") + '</td><td class="n">' + bar(r.new, "--new") + "</td><td>" + r.ev + "</td>";
+  tb.appendChild(tr);
+}
+const concepts = [...new Set(DATA.dirs.map(d => d.concept))];
+const fl = document.getElementById("filters"), box = document.getElementById("dirs");
+let current = "all";
+function draw() {
+  box.innerHTML = "";
+  for (const d of DATA.dirs.filter(d => current === "all" || d.concept === current)) {
+    const el = document.createElement("article"); el.className = "dir";
+    el.innerHTML = '<span class="id">' + d.id + '</span><p>' + d.look + '</p><span class="f">' + d.feas + "</span>";
+    box.appendChild(el);
+  }
+  for (const b of fl.children) b.setAttribute("aria-pressed", String(b.dataset.c === current));
+}
+for (const c of ["all", ...concepts]) {
+  const b = document.createElement("button"); b.type = "button"; b.dataset.c = c; b.textContent = c === "all" ? "All 27" : c.replace(/-/g, " ");
+  b.addEventListener("click", () => { current = c; draw(); }); fl.appendChild(b);
+}
+draw();
+</script>

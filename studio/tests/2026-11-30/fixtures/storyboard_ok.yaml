@@ -1,0 +1,9 @@
+# Fixture: a valid 9:16 short board (neutral content) used by the studio tests.
+format: short-9x16
+fps: 30
+duration: 9.0
+style: test
+shots:
+  - {id: s01, dur: 2.0, beat: hook, narration: "The light was on.", visual: "lighthouse at night, lamp lit", action: "beam sweeps", camera: {size: WS, angle: low, move: slow push-in, lens: 35mm}, lighting: "lamp key, cold moon fill", engine: blender, transition_out: cut}
+  - {id: s02, dur: 3.5, beat: loop, narration: "Nobody climbed the stairs.", visual: "empty spiral stairs", action: "dust falls through the beam", camera: {size: MS, angle: high, move: tilt down, lens: 24mm}, lighting: "lamp spill from above", engine: still_move, prompt: "spiral stone stairs inside a lighthouse, dust in a beam of light", transition_out: match_cut}
+  - {id: s03, dur: 3.5, beat: payoff, narration: "Then who lit it?", visual: "small robot waves from the gallery", action: "robot waves, antenna wobbles", camera: {size: MCU, angle: eye, move: static, lens: 50mm}, lighting: "warm lamp rim", engine: hyperframes, transition_out: cut}

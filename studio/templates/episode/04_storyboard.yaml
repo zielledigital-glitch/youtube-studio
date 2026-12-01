@@ -1,0 +1,22 @@
+# 04 Storyboard  (owner: storyboard-artist; cinematographer sets camera/lighting; validate with
+#   python3 studio/scripts/validate_storyboard.py <episode>/04_storyboard.yaml)
+format: short-9x16          # must match state.json
+fps: 30
+duration: 0                 # seconds, sum of shots
+style: ""                   # id from studio/library/styles/
+shots:
+  - id: s01
+    dur: 2.5
+    beat: hook              # hook | loop | escalation | turn | payoff | outro
+    narration: ""           # exact words spoken over this shot (from narration.txt)
+    visual: ""              # what we see, concrete nouns and actions
+    action: ""              # what MOVES inside the frame (character, object, light, weather)
+    camera: {size: MCU, angle: eye, move: slow push-in, lens: 35mm}
+    lighting: ""            # motivated source, key direction, colour temperature
+    characters: []          # ids from studio/library/characters/
+    environment: ""         # id from studio/library/environments/
+    engine: hyperframes     # hyperframes | remotion | blender | i2v | t2v | still_move
+    prompt: ""              # only for i2v / t2v / still generation
+    sfx: []                 # e.g. [wind, door_creak@1.2]
+    music: ""               # cue id or "none"
+    transition_out: cut     # cut | match_cut | whip | dissolve | dip_black | smash_cut

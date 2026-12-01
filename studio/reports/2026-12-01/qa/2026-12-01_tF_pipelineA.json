@@ -1,0 +1,75 @@
+{
+ "clip": "studio/tests/2026-12-01/out/tF_pipelineA_alley_1080p.mp4",
+ "reviewer": "art-qa (Claude, internal)",
+ "date": "2026-12-01",
+ "scores": {
+  "character_design": {
+   "score": 5,
+   "evidence": "generic MPFB worker; readable silhouette but no designed identity (keyframes 1.0 s, 2.5 s)"
+  },
+  "anatomy": {
+   "score": 6,
+   "evidence": "plausible adult proportions, natural arm hang after rest alignment; no visible breaks at normal speed"
+  },
+  "expressiveness": {
+   "score": 3,
+   "evidence": "face static through the look-around (CU 2.9-4.5 s); no brow/eye/mouth change; reaction only a 7 deg chest lean"
+  },
+  "motion_naturalness": {
+   "score": 6,
+   "evidence": "real mocap walk with weight (0-2.6 s); keyed head turns are smooth but linear; walk stops abruptly into a hold"
+  },
+  "visual_consistency": {
+   "score": 9,
+   "evidence": "same model in all 4 shots; costume, hair, proportions identical"
+  },
+  "set_quality": {
+   "score": 5,
+   "evidence": "closed PBR alley with 8 props; still sparse: no pipes, puddles, trims, signage, rubbish"
+  },
+  "materials_textures": {
+   "score": 6,
+   "evidence": "brick/cobble PBR convincing; skin waxy in CU; hair cards read as a helmet"
+  },
+  "lighting": {
+   "score": 6,
+   "evidence": "motivated warm practical + cold moon fill (S1, S2); S4 too dark to read the event"
+  },
+  "cinematic_direction": {
+   "score": 5,
+   "evidence": "sensible WS→MS→CU→OTS progression; S4 composition weak"
+  },
+  "composition": {
+   "score": 5,
+   "evidence": "S1 good depth and leading lines; S4 foreground head is a blurred blob covering a third of the frame"
+  },
+  "physical_interaction": {
+   "score": 3,
+   "evidence": "no object interaction; footsteps synced to measured heel strikes"
+  },
+  "narrative_continuity": {
+   "score": 3,
+   "evidence": "narration says the far lamp is already on; the last frames show it off"
+  },
+  "rhythm": {
+   "score": 5,
+   "evidence": "3 cuts in 5.3 s: too fast for dread; no stillness before the turn"
+  },
+  "visual_identity": {
+   "score": 3,
+   "evidence": "default MPFB + stock CC0 look; no series style formula applied"
+  },
+  "immersion": {
+   "score": 5,
+   "evidence": "sound bed + practical light create some mood"
+  },
+  "professional_finish": {
+   "score": 4,
+   "evidence": "waxy skin, helmet hair, dark unreadable final shot"
+  }
+ },
+ "critical_defects": [
+  "narrated event contradicted on screen (lamp off at 'already on', 4.9-5.3 s)"
+ ],
+ "not_applicable": []
+}

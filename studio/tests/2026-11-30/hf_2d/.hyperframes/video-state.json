@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "historyId": "9a4015b1-1234-43cd-8f51-9a9236b2a03c",
+  "currentRevision": "14817916-2619-43b1-8774-dd4647efd2e6",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "702ba4d15f65e84f582aaf5d214b2090a58cbc2ffd821d1e213a07b1081c25ee",
+      "content": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/70/702ba4d15f65e84f582aaf5d214b2090a58cbc2ffd821d1e213a07b1081c25ee"
+    },
+    "meta.json": {
+      "hash": "343c95b65b1e00befd1f8c91ac0fb54e3e466fa4be5bcdb38654a629a4742db8",
+      "content": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/34/343c95b65b1e00befd1f8c91ac0fb54e3e466fa4be5bcdb38654a629a4742db8"
+    },
+    "package.json": {
+      "hash": "424c85212b14cd80537f5e94333e41dec8eeca2fef2047936c34dc4f703910e3",
+      "content": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/42/424c85212b14cd80537f5e94333e41dec8eeca2fef2047936c34dc4f703910e3"
+    }
+  },
+  "revisions": {
+    "981051cb-b6c4-4730-8c24-abeccec109ec": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796079126613,
+      "endedAt": 1796079126614,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/1f/1fc94ba694cad8d8c9a90ba36d2d3b0de0b7da2ee48b876b44d4b2cf450eb767",
+          "after": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/0a/0a7570e78e95d13c22bb6637600d78a3531253d388ce3c0653ce30c4af12dbe8"
+        }
+      }
+    },
+    "14817916-2619-43b1-8774-dd4647efd2e6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796079161080,
+      "endedAt": 1796079161082,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/0a/0a7570e78e95d13c22bb6637600d78a3531253d388ce3c0653ce30c4af12dbe8",
+          "after": "/root/.cache/hyperframes/history/9a4015b1-1234-43cd-8f51-9a9236b2a03c/blobs/70/702ba4d15f65e84f582aaf5d214b2090a58cbc2ffd821d1e213a07b1081c25ee"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "70be6bf4-a438-4a19-8ba3-c9f1e390bbfe"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "70be6bf4-a438-4a19-8ba3-c9f1e390bbfe",
+        "scope": "project",
+        "report": "/home/user/youtube-studio/studio/tests/2026-11-30/hf_2d/.hyperframes/artifacts/checks/70be6bf4-a438-4a19-8ba3-c9f1e390bbfe.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796079116057,
+        "contentHash": "f9301b580b5f9b4392289c25e39048dfc8b3ed139a46272733229b4940dae08a",
+        "revision": null,
+        "inputFingerprint": "01ef6c600f2c957ee24067ab6e10c0e7b6bfc446494be40094079f09ac3d3bde",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "04558030-4c70-4d3f-ae14-4054b6e546ad",
+      "completedAt": 1796079218366,
+      "output": "/home/user/youtube-studio/studio/tests/2026-11-30/out/t04_hf_2d_1080p.mp4",
+      "status": "completed",
+      "revision": "14817916-2619-43b1-8774-dd4647efd2e6"
+    },
+    "retainedRevisions": [
+      "14817916-2619-43b1-8774-dd4647efd2e6",
+      "981051cb-b6c4-4730-8c24-abeccec109ec"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
