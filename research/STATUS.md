@@ -77,7 +77,7 @@ The 42-concept scores in `research/runs/2026-11-30-stories/` were not changed to
   - Pipeline A built and tested: MPFB human (CC0 assets) + CMU walk retarget (fixed T/A rest mismatch and
     root drift) + Poly Haven CC0 alley + 4-camera sequence at 1080p (Cycles CPU ~30 s/frame).
     Pipelines B and C untested (no GPU access); D partly (one still).
-  - 26 agents (new: technical-artist-3d, art-qa); 81 skill folders (new: blender-3d-production; removed
+  - 26 agents (new: technical-artist-3d, art-qa); 80 skills (new: blender-3d-production; removed
     two paid-gateway skills); collaboration protocol in PIPELINE.md; art QA script; tests 21/21.
   - 27 creative directions (9 concepts x 3) with moodboard prompts; artwork pending GPU access.
   - Monetization re-check: July 2026 press reports on "inauthentic content" categories (official text

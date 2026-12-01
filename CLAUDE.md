@@ -5,7 +5,7 @@ curiosities, science, mysteries, visual explainers, or whatever the data shows).
 
 ## Current phase: rebuilding audiovisual quality (2026-12-01); waiting for concept + creative direction
 - Research is finished (`research/STATUS.md`). All 42 concepts, ideas, raw data and reports stay in play.
-- Studio infrastructure exists (`studio/`, 26 agents, 81 skill folders). The 2026-11-30 animation tests
+- Studio infrastructure exists (`studio/`, 26 agents, 80 skills). The 2026-11-30 animation tests
   were judged artistically failed (audit: `studio/reports/2026-12-01/01_AUDIT_previous_tests.md`).
 - Since 2026-12-01 the **primary production method is 3D** (Pipeline A: Blender + MPFB humans + CMU
   mocap + Poly Haven CC0, skill `blender-3d-production`), with generative video (Pipelines B/C) to be
