@@ -83,6 +83,11 @@ The 42-concept scores in `research/runs/2026-11-30-stories/` were not changed to
   - Monetization re-check: July 2026 press reports on "inauthentic content" categories (official text
     not re-read today).
 
+- Pipeline A evolution (2026-12-02, `studio/reports/2026-12-02/`): build_human v2 (identity morphs, 34 expression
+  shape keys, brows/lashes follow the face, skin tuning), expressions.py, alley_set.py story set, IK lantern grip,
+  three style variants of one character (Ash). Still frames only, awaiting the person's style choice:
+  A 6.1 · B 6.2 · C 6.3 (from 4.9). Animated tests 1-5 not started (gated on approval).
+
 ## Open
 - Three verdicts sit exactly on the fading gate (history maps 6/12, EN what-if 6/12, ES what-if 4/7).
 - PT/ES discovery was smaller than EN (35 and 15 queries vs 68); several PT niches have under 5 channels.

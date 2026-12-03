@@ -11,6 +11,8 @@ curiosities, science, mysteries, visual explainers, or whatever the data shows).
   mocap + Poly Haven CC0, skill `blender-3d-production`), with generative video (Pipelines B/C) to be
   tested when a free GPU exists. HyperFrames/Remotion are only for maps, titles, captions and inserts.
   SVG puppets, still zooms and flat parallax are not acceptable as the main animation.
+- 2026-12-02: three style frames (A/B/C) of character Ash await the user's choice; render stills and get
+  approval before any animated sequence (`studio/reports/2026-12-02/01_STYLE_FRAMES.md`).
 - **Do not create a channel, publish anything or produce an official episode** until the user approves
   a concept and a creative direction (27 proposals in `studio/reports/2026-12-01/06_CREATIVE_DIRECTIONS.yaml`).
 - AI video/image on GPU and Blender GPU renders are pending the user's free accounts (`studio/docs/USER-ACTIONS.md`).
