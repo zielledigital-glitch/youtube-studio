@@ -1,0 +1,76 @@
+{
+ "clip": "studio/reports/2026-12-02/media/B_hero.jpg + B_cu.jpg",
+ "reviewer": "art-qa (Claude, internal)",
+ "date": "2026-12-02",
+ "scores": {
+  "character_design": {
+   "score": 6,
+   "evidence": "bigger head/eyes, smaller nose: reads as an animation-designed version of Ash"
+  },
+  "anatomy": {
+   "score": 6,
+   "evidence": "stylised but coherent"
+  },
+  "expressiveness": {
+   "score": 6.5,
+   "evidence": "surprise reads clearly in B_cu"
+  },
+  "motion_naturalness": {
+   "score": null,
+   "evidence": ""
+  },
+  "visual_consistency": {
+   "score": 8,
+   "evidence": "same model in both frames"
+  },
+  "set_quality": {
+   "score": 6,
+   "evidence": "same set, brighter; too similar to A"
+  },
+  "materials_textures": {
+   "score": 6,
+   "evidence": "smoother skin fits the style; environment textures too realistic for it"
+  },
+  "lighting": {
+   "score": 6,
+   "evidence": "brighter, warm key; teal rim barely visible"
+  },
+  "cinematic_direction": {
+   "score": 6,
+   "evidence": "same coverage as A"
+  },
+  "composition": {
+   "score": 6,
+   "evidence": "same tangent and hotspot issues"
+  },
+  "physical_interaction": {
+   "score": 5.5,
+   "evidence": "same lantern grip"
+  },
+  "narrative_continuity": {
+   "score": 7,
+   "evidence": "lamp ON"
+  },
+  "rhythm": {
+   "score": null,
+   "evidence": ""
+  },
+  "visual_identity": {
+   "score": 6,
+   "evidence": "character stylisation is real; environment not yet stylised to match"
+  },
+  "immersion": {
+   "score": 6,
+   "evidence": "pleasant, less tense"
+  },
+  "professional_finish": {
+   "score": 6,
+   "evidence": "cleaner, still CG"
+  }
+ },
+ "critical_defects": [],
+ "not_applicable": [
+  "motion_naturalness: still frames",
+  "rhythm: still frames"
+ ]
+}

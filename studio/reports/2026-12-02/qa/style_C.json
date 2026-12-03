@@ -1,0 +1,76 @@
+{
+ "clip": "studio/reports/2026-12-02/media/C_hero.jpg + C_cu.jpg",
+ "reviewer": "art-qa (Claude, internal)",
+ "date": "2026-12-02",
+ "scores": {
+  "character_design": {
+   "score": 6,
+   "evidence": "older, heavier Ash; civilian shirt; tired face"
+  },
+  "anatomy": {
+   "score": 6,
+   "evidence": "plausible"
+  },
+  "expressiveness": {
+   "score": 6.5,
+   "evidence": "fear reads (raised inner brows, neck tension)"
+  },
+  "motion_naturalness": {
+   "score": null,
+   "evidence": ""
+  },
+  "visual_consistency": {
+   "score": 8,
+   "evidence": "same model in both frames"
+  },
+  "set_quality": {
+   "score": 6.5,
+   "evidence": "haze adds depth; same dressing"
+  },
+  "materials_textures": {
+   "score": 6.5,
+   "evidence": "darker, wetter surfaces"
+  },
+  "lighting": {
+   "score": 6.5,
+   "evidence": "low-key, readable; sodium far lamp; haze glow"
+  },
+  "cinematic_direction": {
+   "score": 6,
+   "evidence": "same coverage"
+  },
+  "composition": {
+   "score": 6,
+   "evidence": "hotspot in CU, character small in hero"
+  },
+  "physical_interaction": {
+   "score": 5.5,
+   "evidence": "lantern grip"
+  },
+  "narrative_continuity": {
+   "score": 7,
+   "evidence": "lamp ON"
+  },
+  "rhythm": {
+   "score": null,
+   "evidence": ""
+  },
+  "visual_identity": {
+   "score": 6,
+   "evidence": "darkest, most coherent mood of the three"
+  },
+  "immersion": {
+   "score": 6.5,
+   "evidence": "best atmosphere"
+  },
+  "professional_finish": {
+   "score": 5.5,
+   "evidence": "CG skin in CU"
+  }
+ },
+ "critical_defects": [],
+ "not_applicable": [
+  "motion_naturalness: still frames",
+  "rhythm: still frames"
+ ]
+}

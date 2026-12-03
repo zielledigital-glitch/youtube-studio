@@ -1,0 +1,64 @@
+{
+ "macro": {
+  "gender": 1.0,
+  "age": 0.45,
+  "muscle": 0.6,
+  "weight": 0.5,
+  "height": 0.6,
+  "proportions": 1.0,
+  "race": {
+   "african": 0.15,
+   "asian": 0.15,
+   "caucasian": 0.7
+  }
+ },
+ "rig": "default",
+ "skin": "skins/young_caucasian_male2/young_caucasian_male2.mhmat",
+ "assets": [
+  [
+   "Eyebrows",
+   "eyebrows/eyebrow001/eyebrow001.mhclo"
+  ],
+  [
+   "Eyelashes",
+   "eyelashes/eyelashes02/eyelashes02.mhclo"
+  ],
+  [
+   "Hair",
+   "hair/short02/short02.mhclo"
+  ],
+  [
+   "Clothes",
+   "clothes/male_worksuit01/male_worksuit01.mhclo"
+  ],
+  [
+   "Clothes",
+   "clothes/shoes02/shoes02.mhclo"
+  ]
+ ],
+ "subdiv": 1,
+ "targets": {
+  "chin/chin-prominent-incr": 0.3,
+  "head/head-square": 0.3,
+  "nose/nose-hump-incr": 0.25,
+  "nose/nose-point-width-decr": 0.2,
+  "mouth/mouth-lowerlip-volume-incr": 0.2,
+  "cheek/l-cheek-bones-incr": 0.4,
+  "cheek/r-cheek-bones-incr": 0.4,
+  "head/head-scale-vert-incr": 0.35,
+  "head/head-scale-horiz-incr": 0.3,
+  "eyes/l-eye-scale-incr": 0.6,
+  "eyes/r-eye-scale-incr": 0.6,
+  "nose/nose-scale-horiz-decr": 0.3,
+  "nose/nose-scale-vert-decr": 0.2,
+  "chin/chin-width-decr": 0.2,
+  "neck/neck-scale-horiz-decr": 0.2
+ },
+ "expressions": "caucasian",
+ "skin_params": {
+  "Roughness": 0.58,
+  "Clearcoat": 0.0,
+  "Pore strength": 0.05,
+  "SSS strength": 0.5
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "clip": "studio/reports/2026-12-02/media/A_hero.jpg + A_cu.jpg",
+ "reviewer": "art-qa (Claude, internal)",
+ "date": "2026-12-02",
+ "scores": {
+  "character_design": {
+   "score": 5.5,
+   "evidence": "A_cu: generic MPFB face despite jaw/cheek morphs; slick hair reads OK"
+  },
+  "anatomy": {
+   "score": 6,
+   "evidence": "proportions plausible; shoulders under T-shirt blobby (A_hero)"
+  },
+  "expressiveness": {
+   "score": 5,
+   "evidence": "curiosity reads near-neutral in A_cu; the 6-expression sheet shows usable range (6)"
+  },
+  "motion_naturalness": {
+   "score": null,
+   "evidence": ""
+  },
+  "visual_consistency": {
+   "score": 8,
+   "evidence": "same model in hero and CU, same costume and lantern"
+  },
+  "set_quality": {
+   "score": 6.5,
+   "evidence": "door, deliveries, pipes, puddles, lit far lamp: the alley reads as a workplace; far wall still plain"
+  },
+  "materials_textures": {
+   "score": 6.5,
+   "evidence": "wet cobbles and brick convincing; skin better than 01-12 but still smooth; clothes lack seam detail"
+  },
+  "lighting": {
+   "score": 6.5,
+   "evidence": "motivated: sconce, far lamp, lantern, cool fill; CU key soft and readable"
+  },
+  "cinematic_direction": {
+   "score": 6,
+   "evidence": "OTS toward the story lamp + CU reaction is a clear pair"
+  },
+  "composition": {
+   "score": 6,
+   "evidence": "hero: red barrel tangent with the left hand; CU: blurred window hotspot top-left distracts"
+  },
+  "physical_interaction": {
+   "score": 5.5,
+   "evidence": "lantern held at the side by IK; grip not visible at this size"
+  },
+  "narrative_continuity": {
+   "score": 7,
+   "evidence": "the far lamp is ON in both frames, matching the narration"
+  },
+  "rhythm": {
+   "score": null,
+   "evidence": ""
+  },
+  "visual_identity": {
+   "score": 5.5,
+   "evidence": "look not yet distinctive"
+  },
+  "immersion": {
+   "score": 6,
+   "evidence": "night mood present"
+  },
+  "professional_finish": {
+   "score": 5.5,
+   "evidence": "plastic-ish skin in CU; hotspot"
+  }
+ },
+ "critical_defects": [],
+ "not_applicable": [
+  "motion_naturalness: still frames",
+  "rhythm: still frames"
+ ]
+}
